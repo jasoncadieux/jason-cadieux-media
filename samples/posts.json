@@ -1,0 +1,204 @@
+[
+ {
+  "id": "P01",
+  "tag": "HOUSING",
+  "headline": "Mortgage rates dipped this week, still nearly a point above last year",
+  "big": "7.21%",
+  "label": "Average 30-year fixed, week of Nov 25, 2026",
+  "bars": [
+   [
+    "A year ago (6.23%)",
+    2457.6681004619063
+   ],
+   [
+    "Now (7.21%)",
+    2717.86118187967
+   ]
+  ],
+  "meaning": "About $260 more per month, or $3,122 a year, than at last year's rate.",
+  "note": "Illustrative US$400,000 loan, 30-year fixed at 7.21%, principal and interest only. Excludes property taxes, insurance, PMI, HOA fees and closing costs. Not a lender quote. Comparison: same loan at 6.23%.",
+  "source": "Source: Freddie Mac PMMS, Nov 25, 2026",
+  "caption": "Freddie Mac's weekly average for a 30-year fixed mortgage eased to 7.21% (week of Nov 25), down from 7.28% the week before. A year ago it was 6.23%. On a $400,000 loan, that's about $2,718/month in principal and interest vs. about $2,458 at last year's rate: roughly $260 more each month. Already have a fixed-rate loan? Your payment doesn't change.\n\nSource: Freddie Mac PMMS, Nov 25, 2026.",
+  "first_comment": "Source: https://www.freddiemac.com/pmms",
+  "question": false,
+  "caption_words": 67
+ },
+ {
+  "id": "P02",
+  "tag": "HOUSING",
+  "headline": "Home sales just hit their slowest pace since 2010",
+  "big": "3.75M",
+  "label": "Existing-home sales, Oct 2026 (annual pace)",
+  "chips": [
+   "-5.5% vs. September",
+   "-8.8% vs. a year ago"
+  ],
+  "meaning": "Prices didn't drop: median $416,700 (+0.4% in a year). With 10% down at 7.21%, that's about $2,548/month.",
+  "note": "Illustrative US$375,030 loan (10% down on the median price), 30-year fixed at 7.21%, principal and interest only. Excludes property taxes, insurance, PMI, HOA fees and closing costs. Not a lender quote.",
+  "source": "Sources: NAR, Oct 2026; Freddie Mac PMMS, Nov 25, 2026",
+  "caption": "Sales of previously owned homes fell 5.5% in October to a 3.75 million annual pace, the slowest since 2010 in NAR's data. Yet the median price still rose 0.4% from a year earlier to $416,700, the 40th straight annual gain. Fewer sales, no price relief: with 10% down at this week's 7.21% average rate, the median home works out to about $2,548/month in principal and interest.\n\nSellers holding out or buyers waiting: what are you seeing where you live?\n\nSource: NAR, Oct 2026.",
+  "first_comment": "Source: https://www.nar.realtor/newsroom/existing-home-sales-decreased-5-5-percent-october-nar-report",
+  "question": true,
+  "caption_words": 83
+ },
+ {
+  "id": "P03",
+  "tag": "HOUSING",
+  "headline": "Rents rose year over year for the first time since mid-2023",
+  "big": "$1,692",
+  "label": "Median asking rent, 50 largest metros, Oct 2026",
+  "chips": [
+   "+$1 vs. a year ago",
+   "Studio to 2-bedroom"
+  ],
+  "meaning": "A small rise, but a turn after 3+ years of declines. A year of rent at this level: $20,304.",
+  "note": "",
+  "source": "Source: Realtor.com October 2026 Rent Report",
+  "caption": "The median asking rent for studio to two-bedroom units in the 50 largest US metros rose $1 from a year earlier to $1,692 in October, per Realtor.com: the first annual increase since June 2023. Tiny, but it's a turn. Realtor.com links it to a 26% drop in new apartment completions in the third quarter. At $1,692, a year of rent is about $20,304.\n\nSource: Realtor.com, Oct 2026 Rent Report.",
+  "first_comment": "Source: https://www.realtor.com/research/",
+  "question": false,
+  "caption_words": 69
+ },
+ {
+  "id": "P04",
+  "tag": "HOUSING",
+  "headline": "First-time buyers are getting squeezed out",
+  "big": "29%",
+  "label": "Share of October home sales to first-time buyers",
+  "chips": [
+   "32% a year ago",
+   "About 40% historically"
+  ],
+  "meaning": "Down payment on the $416,700 median home: 3.5% = $14,585, 10% = $41,670, 20% = $83,340.",
+  "note": "Before closing costs.",
+  "source": "Source: NAR, October 2026 Existing-Home Sales",
+  "caption": "First-time buyers made up 29% of existing-home sales in October, down from 31% in September and 32% a year earlier, per NAR. Historically they've been about 40%. The math explains part of it: on the $416,700 median home, 10% down is $41,670 and 20% is $83,340, before closing costs. Even 3.5% down is $14,585.\n\nSource: NAR, Oct 2026.",
+  "first_comment": "Source: https://www.nar.realtor/newsroom/existing-home-sales-decreased-5-5-percent-october-nar-report",
+  "question": false,
+  "caption_words": 58
+ },
+ {
+  "id": "P05",
+  "tag": "MONEY",
+  "headline": "Your 2027 Social Security raise, after Medicare takes its cut",
+  "big": "+$68.50",
+  "label": "Approx. average monthly gain after the Part B increase",
+  "bars": [
+   [
+    "3.6% COLA, average retiree",
+    75,
+    "+"
+   ],
+   [
+    "Medicare Part B increase",
+    6.5,
+    "-"
+   ]
+  ],
+  "bar_fmt": "money_plain",
+  "meaning": "About $822 more a year for a typical retiree paying standard Part B from their check.",
+  "note": "Higher-income retirees pay more for Part B.",
+  "source": "Sources: SSA, Oct 14, 2026; CMS, Nov 17, 2026",
+  "caption": "Social Security benefits rise 3.6% in January 2027, about $75 a month for the average retiree, per the SSA. But the standard Medicare Part B premium also rises $6.50, to $209.40 a month (CMS). For a typical retiree who pays Part B from their check, that leaves roughly $68.50 more per month, or about $822 a year. Higher earners pay more for Part B.\n\nHow far will your raise actually go this year?\n\nSources: SSA, CMS.",
+  "first_comment": "Sources: https://www.ssa.gov/news/en/mip/2026-10-01-f.html | https://public-inspection.federalregister.gov/2026-23601.pdf",
+  "question": true,
+  "caption_words": 76
+ },
+ {
+  "id": "P06",
+  "tag": "MONEY",
+  "headline": "Gas costs 37% more than a year ago",
+  "big": "+37.4%",
+  "label": "Gasoline prices, Oct 2026 vs. Oct 2025",
+  "chips": [
+   "All prices +0.4% in October",
+   "+0.6% in September"
+  ],
+  "meaning": "If you spent $200/month on gas last fall, the same driving now costs about $275: roughly $898 more a year.",
+  "note": "Hypothetical household. Not seasonally adjusted.",
+  "source": "Source: BLS, October 2026 CPI",
+  "caption": "Gasoline prices were up 37.4% in October from a year earlier, according to the Bureau of Labor Statistics. Overall consumer prices rose 0.4% for the month after 0.6% in September. There's no full annual inflation rate this time because BLS couldn't collect October 2025 data during last year's shutdown. If you spent $200/month on gas a year ago, the same driving now costs about $275: roughly $898 more a year.\n\nSource: BLS CPI, Oct 2026.",
+  "first_comment": "Source: https://www.bls.gov/news.release/cpi.nr0.htm",
+  "question": false,
+  "caption_words": 75
+ },
+ {
+  "id": "P07",
+  "tag": "MONEY",
+  "headline": "You can save $1,000 more in your 401(k) next year",
+  "big": "$25,500",
+  "label": "2027 401(k) contribution limit (was $24,500)",
+  "chips": [
+   "Age 50+: $34,000",
+   "Ages 60-63: $37,250",
+   "IRA: stays $7,500"
+  ],
+  "meaning": "To max it out: about $2,125 a month, or $980.77 per paycheck if paid every two weeks.",
+  "note": "",
+  "source": "Source: IRS, IR-2026-136, Nov 12, 2026",
+  "caption": "The IRS raised the 2027 401(k) employee contribution limit to $25,500, up $1,000. Workers 50 and older can add $8,500 in catch-up contributions ($34,000 total), and ages 60-63 get a higher $11,750 catch-up ($37,250 total). The IRA limit stays at $7,500. Maxing a 401(k) in 2027 means about $2,125 a month, or $980.77 per paycheck if you're paid every two weeks.\n\nSource: IRS, Nov 12, 2026.",
+  "first_comment": "Source: https://www.irs.gov/node/167581",
+  "question": false,
+  "caption_words": 66
+ },
+ {
+  "id": "P08",
+  "tag": "MONEY",
+  "headline": "Employers added 165,000 jobs in October",
+  "big": "165K",
+  "label": "Payroll jobs added, Oct 2026 (preliminary)",
+  "chips": [
+   "Unemployment: 4.1%",
+   "Avg. hourly pay: +$0.14"
+  ],
+  "meaning": "A 14-cent raise is about $291 more a year for someone working 40 hours a week, before taxes.",
+  "note": "",
+  "source": "Source: BLS Employment Situation, Oct 2026",
+  "caption": "US employers added 165,000 jobs in October (preliminary), per the Bureau of Labor Statistics, and the unemployment rate was 4.1%. Average hourly earnings rose 14 cents for the month. For a full-time worker at 40 hours a week, 14 cents an hour is about $291 more a year, before taxes.\n\nSource: BLS, October 2026 Employment Situation.",
+  "first_comment": "Source: https://www.bls.gov/cpi/",
+  "question": false,
+  "caption_words": 56
+ },
+ {
+  "id": "P09",
+  "tag": "EXPLAINER",
+  "headline": "What one percentage point on a mortgage really costs",
+  "big": "$95,540",
+  "label": "Extra interest over 30 years on $400K: 7.21% vs. 6.21%",
+  "bars": [
+   [
+    "At 6.21%",
+    2452.472123478251
+   ],
+   [
+    "At 7.21%",
+    2717.86118187967
+   ]
+  ],
+  "meaning": "One point = about $265 more every month. Even a quarter point is about $67/month.",
+  "note": "Illustrative US$400,000 loan, 30-year fixed at 7.21%, principal and interest only. Excludes property taxes, insurance, PMI, HOA fees and closing costs. Not a lender quote. Compared with 6.21%.",
+  "source": "Calculation: Jason Cadieux; rate: Freddie Mac PMMS, Nov 25, 2026",
+  "caption": "One percentage point sounds small. On a $400,000, 30-year loan it isn't: at 7.21% (this week's average) principal and interest is about $2,718/month; at 6.21% it's about $2,452. That's $265 a month and about $95,540 in extra interest over the life of the loan. Even a quarter point is roughly $67 a month, which is why comparing several rate quotes can pay off.\n\nRate source: Freddie Mac PMMS, Nov 25, 2026.",
+  "first_comment": "Rate source: https://www.freddiemac.com/pmms",
+  "question": false,
+  "caption_words": 71
+ },
+ {
+  "id": "P10",
+  "tag": "YOUR TAKE",
+  "headline": "Rates near 7.2%, sales at a 16-year low. Buy now or wait?",
+  "big": "7.21%",
+  "label": "Average 30-year fixed, week of Nov 25, 2026",
+  "chips": [
+   "Median home: $416,700",
+   "Sales: slowest since 2010"
+  ],
+  "meaning": "On the median home with 10% down, a half-point drop in rates would cut principal and interest by about $126/month.",
+  "note": "Illustrative US$375,030 loan (10% down on the median price), 30-year fixed at 7.21%, principal and interest only. Excludes property taxes, insurance, PMI, HOA fees and closing costs. Not a lender quote. Compared with 6.71%.",
+  "source": "Sources: Freddie Mac PMMS, Nov 25, 2026; NAR, Oct 2026",
+  "caption": "Rates eased slightly this week to 7.21%, home sales are at their slowest pace since 2010, and the median price is still $416,700. On the median home with 10% down, a half-point drop in rates would lower principal and interest by about $126 a month.\n\nWould you buy at today's rates, or wait? What's driving your decision?\n\nSources: Freddie Mac, NAR.",
+  "first_comment": "Sources: https://www.freddiemac.com/pmms | https://www.nar.realtor/newsroom/existing-home-sales-decreased-5-5-percent-october-nar-report",
+  "question": true,
+  "caption_words": 61
+ }
+]

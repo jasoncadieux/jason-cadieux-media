@@ -1,0 +1,13 @@
+{"_note": "Per dataset/series/endpoint. Classes: OPEN_DATA, FACT_ONLY, INTERNAL_ONLY, PROHIBITED, UNKNOWN, EXPIRED. Reviews expire after 90 days.",
+ "records": [
+  {"id":"bls.cpi.news_release","source":"BLS CPI news release","url":"https://www.bls.gov/news.release/cpi.nr0.htm","class":"UNKNOWN","uses":[],"review":null},
+  {"id":"bls.empsit.news_release","source":"BLS Employment Situation","url":"https://www.bls.gov/news.release/empsit.nr0.htm","class":"UNKNOWN","uses":[],"review":null},
+  {"id":"census.new_res_sales","source":"Census New Residential Sales","url":"https://www.census.gov/construction/nrs/","class":"UNKNOWN","uses":[],"review":null},
+  {"id":"irs.newsroom","source":"IRS newsroom","url":"https://www.irs.gov/newsroom","class":"UNKNOWN","uses":[],"review":null},
+  {"id":"ssa.press","source":"SSA press releases","url":"https://www.ssa.gov/news/","class":"UNKNOWN","uses":[],"review":null},
+  {"id":"cms.partb","source":"CMS Medicare Part B notice","url":"https://www.cms.gov/newsroom","class":"UNKNOWN","uses":[],"review":null},
+  {"id":"freddiemac.pmms","source":"Freddie Mac PMMS","url":"https://www.freddiemac.com/pmms","class":"UNKNOWN","uses":[],"review":null},
+  {"id":"nar.ehs","source":"NAR Existing-Home Sales","url":"https://www.nar.realtor/research-and-statistics/housing-statistics/existing-home-sales","class":"UNKNOWN","uses":[],"review":null},
+  {"id":"realtor.rent","source":"Realtor.com Rent Report","url":"https://www.realtor.com/research/","class":"UNKNOWN","uses":[],"review":null},
+  {"id":"fred.any","source":"FRED","url":"https://fred.stlouisfed.org","class":"INTERNAL_ONLY","uses":["internal_crosscheck"],"review":null}
+ ]}
