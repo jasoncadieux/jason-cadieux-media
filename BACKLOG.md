@@ -31,3 +31,6 @@
 
 ## Launch gates (all required)
 R4-01 done · all tests pass · shadow run passed · zero material errors · zero duplicates/unauthorized writes · canary passed · rights/privacy/checkout verified · pause+reconcile demonstrated · budget approved and Jason authorizes go-live
+
+## Pending design changes (need ChatGPT review ≥95 before adoption)
+- [ ] CR-01 (Jason, 2026-11-29): launch cadence 12-15 Facebook posts/day (spec v4 starts at 6 and ramps on evidence). Needs: gate/verifier capacity for ~15 items/day, G6 similarity at higher volume, release windows for 15 slots, shadow-run target rescaled. Review in Québec inc ChatGPT workspace (Extra High) before launch.
