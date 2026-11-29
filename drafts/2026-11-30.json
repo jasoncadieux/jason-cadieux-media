@@ -1,0 +1,433 @@
+{
+ "posts": [
+  {
+   "slot_id": "2026-11-30T07:30",
+   "platform": "facebook",
+   "tag": "HOUSING",
+   "headline": "New home sales jumped in October",
+   "big": "701,000",
+   "label": "New single-family home sales, Oct 2026 (annual rate)",
+   "chips": [
+    "+14.2% vs. September",
+    "+7.5% vs. a year ago"
+   ],
+   "meaning": "Census flags both changes as not statistically significant, so treat this as a better month, not a trend yet.",
+   "note": "",
+   "source": "Source: U.S. Census Bureau / HUD, Nov 25, 2026",
+   "caption": "Sales of new single-family homes ran at a 701,000 annual pace in October, up from 614,000 in September, per the Census Bureau and HUD. That's 14.2% higher on the month and 7.5% above a year earlier. One caution: Census says neither change is statistically significant, so one strong month doesn't make a trend.\n\nSource: U.S. Census Bureau, Oct 2026 New Residential Sales.",
+   "first_comment": "Source: https://www.census.gov/construction/nrs/current/index.html",
+   "originality_element": "who is affected / caution on significance",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "701,000 annual rate",
+     "type": "SOURCED",
+     "value": 701000,
+     "unit": "homes SAAR",
+     "period": "Oct 2026",
+     "source_id": "census.new_res_sales",
+     "evidence": "Sales of new single-family houses in October 2026 were at a seasonally-adjusted annual rate of 701,000",
+     "fetched_at": "2026-11-29T15:52:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "614,000 in September",
+     "type": "SOURCED",
+     "value": 614000,
+     "unit": "homes SAAR",
+     "period": "Sep 2026",
+     "source_id": "census.new_res_sales",
+     "evidence": "above the September 2026 rate of 614,000",
+     "fetched_at": "2026-11-29T15:52:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "+14.2% m/m, +7.5% y/y, not significant",
+     "type": "SOURCED",
+     "value": 14.2,
+     "unit": "%",
+     "period": "Oct 2026",
+     "source_id": "census.new_res_sales",
+     "evidence": "14.2 percent (\u00b122.6 percent)* above ... 7.5 percent (\u00b123.0 percent)* above the October 2025 rate of 652,000",
+     "fetched_at": "2026-11-29T15:52:00+00:00",
+     "status": "final"
+    }
+   ],
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS"
+   },
+   "question": false
+  },
+  {
+   "slot_id": "2026-11-30T10:00",
+   "platform": "facebook",
+   "tag": "HOUSING",
+   "headline": "What the median new home costs per month right now",
+   "big": "$391,300",
+   "label": "Median new-home price, Oct 2026",
+   "chips": [
+    "$404,200 a year ago",
+    "Avg. price: $459,900"
+   ],
+   "meaning": "With 10% down, at an assumed 7% rate, that's about $2,343/month in principal and interest.",
+   "note": "Illustrative US$352,170 loan (10% down on the median price, assumed rate), 30-year fixed at 7.00%, principal and interest only. Excludes property taxes, insurance, PMI, HOA fees and closing costs. Not a lender quote.",
+   "source": "Source: U.S. Census Bureau, Nov 25, 2026",
+   "caption": "The median new home sold for $391,300 in October, per the Census Bureau, below $404,200 a year earlier (Census says that drop isn't statistically significant). The average was $459,900. With 10% down and an assumed 7% rate, the median new home works out to about $2,343 a month in principal and interest, before taxes and insurance.\n\nSource: U.S. Census Bureau, Oct 2026.",
+   "first_comment": "Source: https://www.census.gov/construction/nrs/current/index.html",
+   "originality_element": "household scenario with stated assumptions",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "median $391,300",
+     "type": "SOURCED",
+     "value": 391300,
+     "unit": "USD",
+     "period": "Oct 2026",
+     "source_id": "census.new_res_sales",
+     "evidence": "The median sales price of new houses sold in October 2026 was $391,300",
+     "fetched_at": "2026-11-29T15:52:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "$404,200 a year ago",
+     "type": "SOURCED",
+     "value": 404200,
+     "unit": "USD",
+     "period": "Oct 2025",
+     "source_id": "census.new_res_sales",
+     "evidence": "below the October 2025 price of $404,200",
+     "fetched_at": "2026-11-29T15:52:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "average $459,900",
+     "type": "SOURCED",
+     "value": 459900,
+     "unit": "USD",
+     "period": "Oct 2026",
+     "source_id": "census.new_res_sales",
+     "evidence": "The average sales price of new houses sold in October 2026 was $459,900",
+     "fetched_at": "2026-11-29T15:52:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c4",
+     "text": "assumed 7% rate, 10% down",
+     "type": "HYPOTHETICAL",
+     "value": 7.0,
+     "assumptions": "Illustrative rate assumption, not a market quote"
+    },
+    {
+     "id": "c5",
+     "text": "about $2,343/month",
+     "type": "DERIVED",
+     "value": 2343.0,
+     "inputs": [
+      "c1",
+      "c4"
+     ],
+     "formula": "wallet.monthly_pi v1"
+    }
+   ],
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS",
+    "c5": "PASS"
+   },
+   "recompute": [
+    {
+     "fn": "monthly_pi",
+     "args": [
+      352170,
+      7.0
+     ],
+     "expect": 2343.0
+    }
+   ],
+   "question": false
+  },
+  {
+   "slot_id": "2026-11-30T12:30",
+   "platform": "facebook",
+   "tag": "MONEY",
+   "headline": "Grocery prices rose 0.4% in October",
+   "big": "+0.4%",
+   "label": "Food at home, Oct 2026 (monthly, seasonally adjusted)",
+   "chips": [
+    "All items +0.4%",
+    "Shelter +0.3%"
+   ],
+   "meaning": "If your grocery bill is $800 a month, a 0.4% rise is about $3.20 more a month, or $38.40 over a year.",
+   "note": "Hypothetical household.",
+   "source": "Source: U.S. Bureau of Labor Statistics, Oct 2026 CPI",
+   "caption": "Prices for food at home rose 0.4% in October, the same as overall consumer prices, per the Bureau of Labor Statistics. Shelter rose 0.3%. If your household spends $800 a month on groceries, a 0.4% rise adds about $3.20 a month, roughly $38 over a year if it holds. What are you cutting back on first?\n\nSource: U.S. Bureau of Labor Statistics, Oct 2026 CPI.",
+   "first_comment": "Source: https://www.bls.gov/news.release/cpi.nr0.htm",
+   "originality_element": "household scenario with stated assumptions",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "food at home +0.4%",
+     "type": "SOURCED",
+     "value": 0.4,
+     "unit": "% m/m SA",
+     "period": "Oct 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "The food at home index rose 0.4 percent",
+     "fetched_at": "2026-11-28T19:30:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "all items +0.4%",
+     "type": "SOURCED",
+     "value": 0.4,
+     "unit": "% m/m SA",
+     "period": "Oct 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "increased 0.4 percent on a seasonally adjusted basis in October",
+     "fetched_at": "2026-11-28T19:30:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "shelter +0.3%",
+     "type": "SOURCED",
+     "value": 0.3,
+     "unit": "% m/m SA",
+     "period": "Oct 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "The index for shelter rose 0.3 percent in October",
+     "fetched_at": "2026-11-28T19:30:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c4",
+     "text": "$800/month groceries",
+     "type": "HYPOTHETICAL",
+     "value": 800,
+     "assumptions": "Hypothetical household budget"
+    },
+    {
+     "id": "c5",
+     "text": "$3.20/month, $38.40/yr",
+     "type": "DERIVED",
+     "value": 3.2,
+     "inputs": [
+      "c1",
+      "c4"
+     ],
+     "formula": "800*0.004"
+    }
+   ],
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS",
+    "c5": "PASS"
+   },
+   "question": true
+  },
+  {
+   "slot_id": "2026-11-30T15:00",
+   "platform": "facebook",
+   "tag": "MONEY",
+   "headline": "Employers added 165,000 jobs in October",
+   "big": "165K",
+   "label": "Payroll jobs added, Oct 2026 (preliminary)",
+   "chips": [
+    "Unemployment: 4.1%",
+    "Avg. hourly pay: +$0.14"
+   ],
+   "meaning": "A 14-cent raise is about $291 more a year for someone working 40 hours a week, before taxes.",
+   "note": "",
+   "source": "Source: U.S. Bureau of Labor Statistics, Oct 2026",
+   "caption": "US employers added 165,000 jobs in October (preliminary), and the unemployment rate was 4.1%, per the Bureau of Labor Statistics. Average hourly earnings rose 14 cents. For a full-time worker at 40 hours a week, that's about $291 more a year before taxes.\n\nSource: U.S. Bureau of Labor Statistics, Oct 2026 Employment Situation.",
+   "first_comment": "Source: https://www.bls.gov/news.release/empsit.nr0.htm",
+   "originality_element": "household scenario",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "+165,000 jobs (p)",
+     "type": "SOURCED",
+     "value": 165000,
+     "unit": "jobs",
+     "period": "Oct 2026",
+     "source_id": "bls.empsit.news_release",
+     "evidence": "Total nonfarm payroll employment +165,000(p)",
+     "fetched_at": "2026-11-28T19:30:00+00:00",
+     "status": "preliminary"
+    },
+    {
+     "id": "c2",
+     "text": "unemployment 4.1%",
+     "type": "SOURCED",
+     "value": 4.1,
+     "unit": "%",
+     "period": "Oct 2026",
+     "source_id": "bls.empsit.news_release",
+     "evidence": "Unemployment rate 4.1",
+     "fetched_at": "2026-11-28T19:30:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "AHE +$0.14",
+     "type": "SOURCED",
+     "value": 0.14,
+     "unit": "USD/hour",
+     "period": "Oct 2026",
+     "source_id": "bls.empsit.news_release",
+     "evidence": "Average hourly earnings +$0.14(p)",
+     "fetched_at": "2026-11-28T19:30:00+00:00",
+     "status": "preliminary"
+    },
+    {
+     "id": "c4",
+     "text": "$291/yr",
+     "type": "DERIVED",
+     "value": 291.2,
+     "inputs": [
+      "c3"
+     ],
+     "formula": "0.14*40*52"
+    }
+   ],
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS"
+   },
+   "question": false
+  },
+  {
+   "slot_id": "2026-11-30T17:30",
+   "platform": "facebook",
+   "tag": "EXPLAINER",
+   "headline": "How much to save per paycheck to max your 401(k) in 2027",
+   "big": "$980.77",
+   "label": "Per paycheck, paid every two weeks (26 pays)",
+   "chips": [
+    "2027 limit: $25,500",
+    "Age 50+: $34,000"
+   ],
+   "meaning": "That's $25,500 divided by 26 paychecks. Paid monthly, it's $2,125 a month.",
+   "note": "",
+   "source": "Source: IRS, Nov 12, 2026",
+   "caption": "The IRS set the 2027 401(k) employee limit at $25,500. To max it out, that's $980.77 per paycheck if you're paid every two weeks, or $2,125 a month if you're paid monthly. Workers 50 and older can contribute up to $34,000 in total with catch-up contributions.\n\nSource: IRS, Nov 12, 2026.",
+   "first_comment": "Source: https://www.irs.gov/newsroom",
+   "originality_element": "new quantitative comparison",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "$25,500 limit",
+     "type": "SOURCED",
+     "value": 25500,
+     "unit": "USD",
+     "period": "2027",
+     "source_id": "irs.newsroom",
+     "evidence": "401(k) employee contribution limit $25,500 for 2027",
+     "fetched_at": "2026-11-28T19:30:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "$34,000 age 50+",
+     "type": "SOURCED",
+     "value": 34000,
+     "unit": "USD",
+     "period": "2027",
+     "source_id": "irs.newsroom",
+     "evidence": "catch-up contribution $8,500",
+     "fetched_at": "2026-11-28T19:30:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "$980.77 per paycheck",
+     "type": "DERIVED",
+     "value": 980.77,
+     "inputs": [
+      "c1"
+     ],
+     "formula": "25500/26"
+    }
+   ],
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS"
+   },
+   "question": false
+  },
+  {
+   "slot_id": "2026-11-30T20:00",
+   "platform": "facebook",
+   "tag": "MONEY",
+   "headline": "Social Security checks rise 3.6% in January",
+   "big": "+3.6%",
+   "label": "2027 cost-of-living adjustment",
+   "chips": [
+    "About +$75/month average",
+    "Starts January 2027"
+   ],
+   "meaning": "For the average retiree, about $75 more a month is roughly $900 more over 2027.",
+   "note": "Average retired-worker benefit; individual amounts vary.",
+   "source": "Source: Social Security Administration, Oct 2026",
+   "caption": "Social Security benefits rise 3.6% starting in January 2027, about $75 a month more for the average retired worker, per the Social Security Administration. Over a year, that's roughly $900. Individual amounts vary with each person's benefit. How will you use the extra?\n\nSource: Social Security Administration.",
+   "first_comment": "Source: https://www.ssa.gov/news/",
+   "originality_element": "annualized household impact",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "3.6% COLA",
+     "type": "SOURCED",
+     "value": 3.6,
+     "unit": "%",
+     "period": "Jan 2027",
+     "source_id": "ssa.press",
+     "evidence": "3.6 percent cost-of-living adjustment",
+     "fetched_at": "2026-11-28T19:30:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "about $75/month",
+     "type": "SOURCED",
+     "value": 75,
+     "unit": "USD/month",
+     "period": "Jan 2027",
+     "source_id": "ssa.press",
+     "evidence": "about $75 per month",
+     "fetched_at": "2026-11-28T19:30:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "about $900/yr",
+     "type": "DERIVED",
+     "value": 900,
+     "inputs": [
+      "c2"
+     ],
+     "formula": "75*12"
+    }
+   ],
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS"
+   },
+   "question": true
+  }
+ ]
+}

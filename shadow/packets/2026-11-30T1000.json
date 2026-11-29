@@ -1,0 +1,133 @@
+{
+ "slot_id": "2026-11-30T10:00",
+ "platform": "facebook",
+ "tag": "HOUSING",
+ "headline": "What the median new home costs per month right now",
+ "big": "$391,300",
+ "label": "Median new-home price, Oct 2026",
+ "chips": [
+  "$404,200 a year ago",
+  "Avg. price: $459,900"
+ ],
+ "meaning": "With 10% down, at an assumed 7% rate, that's about $2,343/month in principal and interest.",
+ "note": "Illustrative US$352,170 loan (10% down on the median price, assumed rate), 30-year fixed at 7.00%, principal and interest only. Excludes property taxes, insurance, PMI, HOA fees and closing costs. Not a lender quote.",
+ "source": "Source: U.S. Census Bureau, Nov 25, 2026",
+ "caption": "The median new home sold for $391,300 in October, per the Census Bureau, below $404,200 a year earlier (Census says that drop isn't statistically significant). The average was $459,900. With 10% down and an assumed 7% rate, the median new home works out to about $2,343 a month in principal and interest, before taxes and insurance.\n\nSource: U.S. Census Bureau, Oct 2026.",
+ "first_comment": "Source: https://www.census.gov/construction/nrs/current/index.html",
+ "originality_element": "household scenario with stated assumptions",
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "c4": "PASS",
+  "c5": "PASS"
+ },
+ "recompute": [
+  {
+   "fn": "monthly_pi",
+   "args": [
+    352170,
+    7.0
+   ],
+   "expect": 2343.0
+  }
+ ],
+ "question": false,
+ "id": "2026-11-30T1000",
+ "image": "shadow/packets/2026-11-30T1000.png",
+ "rendered_from_claims": true,
+ "card_text": "What the median new home costs per month right now $391,300 Median new-home price, Oct 2026 With 10% down, at an assumed 7% rate, that's about $2,343/month in principal and interest.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "median $391,300",
+   "type": "SOURCED",
+   "value": 391300,
+   "unit": "USD",
+   "period": "Oct 2026",
+   "source_id": "census.new_res_sales",
+   "evidence": "The median sales price of new houses sold in October 2026 was $391,300",
+   "fetched_at": "2026-11-29T15:52:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "$404,200 a year ago",
+   "type": "SOURCED",
+   "value": 404200,
+   "unit": "USD",
+   "period": "Oct 2025",
+   "source_id": "census.new_res_sales",
+   "evidence": "below the October 2025 price of $404,200",
+   "fetched_at": "2026-11-29T15:52:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "average $459,900",
+   "type": "SOURCED",
+   "value": 459900,
+   "unit": "USD",
+   "period": "Oct 2026",
+   "source_id": "census.new_res_sales",
+   "evidence": "The average sales price of new houses sold in October 2026 was $459,900",
+   "fetched_at": "2026-11-29T15:52:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c4",
+   "text": "assumed 7% rate, 10% down",
+   "type": "HYPOTHETICAL",
+   "value": 7.0,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [],
+   "formula": "",
+   "assumptions": "Illustrative rate assumption, not a market quote"
+  },
+  {
+   "id": "c5",
+   "text": "about $2,343/month",
+   "type": "DERIVED",
+   "value": 2343.0,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "c4"
+   ],
+   "formula": "wallet.monthly_pi v1",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "2cb380ce97a9b8bafa4e088a4f7331b7dacd6b6261dd6b266ebcd13fa4bb7838"
+}

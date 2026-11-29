@@ -1,0 +1,90 @@
+{
+ "slot_id": "2026-11-30T20:00",
+ "platform": "facebook",
+ "tag": "MONEY",
+ "headline": "Social Security checks rise 3.6% in January",
+ "big": "+3.6%",
+ "label": "2027 cost-of-living adjustment",
+ "chips": [
+  "About +$75/month average",
+  "Starts January 2027"
+ ],
+ "meaning": "For the average retiree, about $75 more a month is roughly $900 more over 2027.",
+ "note": "Average retired-worker benefit; individual amounts vary.",
+ "source": "Source: Social Security Administration, Oct 2026",
+ "caption": "Social Security benefits rise 3.6% starting in January 2027, about $75 a month more for the average retired worker, per the Social Security Administration. Over a year, that's roughly $900. Individual amounts vary with each person's benefit. How will you use the extra?\n\nSource: Social Security Administration.",
+ "first_comment": "Source: https://www.ssa.gov/news/",
+ "originality_element": "annualized household impact",
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS"
+ },
+ "question": true,
+ "id": "2026-11-30T2000",
+ "image": "shadow/packets/2026-11-30T2000.png",
+ "rendered_from_claims": true,
+ "card_text": "Social Security checks rise 3.6% in January +3.6% 2027 cost-of-living adjustment For the average retiree, about $75 more a month is roughly $900 more over 2027.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "3.6% COLA",
+   "type": "SOURCED",
+   "value": 3.6,
+   "unit": "%",
+   "period": "Jan 2027",
+   "source_id": "ssa.press",
+   "evidence": "3.6 percent cost-of-living adjustment",
+   "fetched_at": "2026-11-28T19:30:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "about $75/month",
+   "type": "SOURCED",
+   "value": 75,
+   "unit": "USD/month",
+   "period": "Jan 2027",
+   "source_id": "ssa.press",
+   "evidence": "about $75 per month",
+   "fetched_at": "2026-11-28T19:30:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "about $900/yr",
+   "type": "DERIVED",
+   "value": 900,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c2"
+   ],
+   "formula": "75*12",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "d2d51248f2b99f68ea063f01e26fab95ae1d16b889bf0d87c9f3c752210dda51"
+}

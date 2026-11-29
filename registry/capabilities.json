@@ -1,3 +1,37 @@
-{"_note":"Probe each before enabling. Missing safety-critical capability blocks the operation.","platforms":["facebook","instagram","threads"],
- "operations":["publish_image","publish_carousel","publish_reel","scheduled_lookup","publication_status","cancel","first_comment","disclosure_render","edit","delete","restriction_monitor","moderation_audit","token_renewal","analytics_fields"],
- "results":{}}
+{
+ "_note": "Probe each before enabling. Missing safety-critical capability blocks the operation.",
+ "platforms": [
+  "facebook",
+  "instagram",
+  "threads"
+ ],
+ "operations": [
+  "publish_image",
+  "publish_carousel",
+  "publish_reel",
+  "scheduled_lookup",
+  "publication_status",
+  "cancel",
+  "first_comment",
+  "disclosure_render",
+  "edit",
+  "delete",
+  "restriction_monitor",
+  "moderation_audit",
+  "token_renewal",
+  "analytics_fields"
+ ],
+ "results": {
+  "source_fetch": {
+   "census.gov": "curl OK",
+   "bls.gov": "curl blocked (bot protection) - use WebFetch/browser",
+   "ssa.gov": "curl blocked",
+   "irs.gov": "curl blocked",
+   "fred": "curl OK (internal only)"
+  },
+  "publishing": {
+   "metricool": "not used (owner decision 2026-11-29)",
+   "meta_graph_api": "pending: Meta developer app needs owner terms + phone verification"
+  }
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "slot_id": "2026-11-30T12:30",
+ "platform": "facebook",
+ "tag": "MONEY",
+ "headline": "Grocery prices rose 0.4% in October",
+ "big": "+0.4%",
+ "label": "Food at home, Oct 2026 (monthly, seasonally adjusted)",
+ "chips": [
+  "All items +0.4%",
+  "Shelter +0.3%"
+ ],
+ "meaning": "If your grocery bill is $800 a month, a 0.4% rise is about $3.20 more a month, or $38.40 over a year.",
+ "note": "Hypothetical household.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Oct 2026 CPI",
+ "caption": "Prices for food at home rose 0.4% in October, the same as overall consumer prices, per the Bureau of Labor Statistics. Shelter rose 0.3%. If your household spends $800 a month on groceries, a 0.4% rise adds about $3.20 a month, roughly $38 over a year if it holds. What are you cutting back on first?\n\nSource: U.S. Bureau of Labor Statistics, Oct 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.nr0.htm",
+ "originality_element": "household scenario with stated assumptions",
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "c4": "PASS",
+  "c5": "PASS"
+ },
+ "question": true,
+ "id": "2026-11-30T1230",
+ "image": "shadow/packets/2026-11-30T1230.png",
+ "rendered_from_claims": true,
+ "card_text": "Grocery prices rose 0.4% in October +0.4% Food at home, Oct 2026 (monthly, seasonally adjusted) If your grocery bill is $800 a month, a 0.4% rise is about $3.20 more a month, or $38.40 over a year.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "food at home +0.4%",
+   "type": "SOURCED",
+   "value": 0.4,
+   "unit": "% m/m SA",
+   "period": "Oct 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "The food at home index rose 0.4 percent",
+   "fetched_at": "2026-11-28T19:30:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "all items +0.4%",
+   "type": "SOURCED",
+   "value": 0.4,
+   "unit": "% m/m SA",
+   "period": "Oct 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "increased 0.4 percent on a seasonally adjusted basis in October",
+   "fetched_at": "2026-11-28T19:30:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "shelter +0.3%",
+   "type": "SOURCED",
+   "value": 0.3,
+   "unit": "% m/m SA",
+   "period": "Oct 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "The index for shelter rose 0.3 percent in October",
+   "fetched_at": "2026-11-28T19:30:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c4",
+   "text": "$800/month groceries",
+   "type": "HYPOTHETICAL",
+   "value": 800,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [],
+   "formula": "",
+   "assumptions": "Hypothetical household budget"
+  },
+  {
+   "id": "c5",
+   "text": "$3.20/month, $38.40/yr",
+   "type": "DERIVED",
+   "value": 3.2,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "c4"
+   ],
+   "formula": "800*0.004",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "51312ff14f22ba69d6e09a429ac07938d5161a68809325e6f3bf7ee8c1595aed"
+}

@@ -1,0 +1,106 @@
+{
+ "slot_id": "2026-11-30T15:00",
+ "platform": "facebook",
+ "tag": "MONEY",
+ "headline": "Employers added 165,000 jobs in October",
+ "big": "165K",
+ "label": "Payroll jobs added, Oct 2026 (preliminary)",
+ "chips": [
+  "Unemployment: 4.1%",
+  "Avg. hourly pay: +$0.14"
+ ],
+ "meaning": "A 14-cent raise is about $291 more a year for someone working 40 hours a week, before taxes.",
+ "note": "",
+ "source": "Source: U.S. Bureau of Labor Statistics, Oct 2026",
+ "caption": "US employers added 165,000 jobs in October (preliminary), and the unemployment rate was 4.1%, per the Bureau of Labor Statistics. Average hourly earnings rose 14 cents. For a full-time worker at 40 hours a week, that's about $291 more a year before taxes.\n\nSource: U.S. Bureau of Labor Statistics, Oct 2026 Employment Situation.",
+ "first_comment": "Source: https://www.bls.gov/news.release/empsit.nr0.htm",
+ "originality_element": "household scenario",
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "c4": "PASS"
+ },
+ "question": false,
+ "id": "2026-11-30T1500",
+ "image": "shadow/packets/2026-11-30T1500.png",
+ "rendered_from_claims": true,
+ "card_text": "Employers added 165,000 jobs in October 165K Payroll jobs added, Oct 2026 (preliminary) A 14-cent raise is about $291 more a year for someone working 40 hours a week, before taxes.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "+165,000 jobs (p)",
+   "type": "SOURCED",
+   "value": 165000,
+   "unit": "jobs",
+   "period": "Oct 2026",
+   "source_id": "bls.empsit.news_release",
+   "evidence": "Total nonfarm payroll employment +165,000(p)",
+   "fetched_at": "2026-11-28T19:30:00+00:00",
+   "status": "preliminary",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "unemployment 4.1%",
+   "type": "SOURCED",
+   "value": 4.1,
+   "unit": "%",
+   "period": "Oct 2026",
+   "source_id": "bls.empsit.news_release",
+   "evidence": "Unemployment rate 4.1",
+   "fetched_at": "2026-11-28T19:30:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "AHE +$0.14",
+   "type": "SOURCED",
+   "value": 0.14,
+   "unit": "USD/hour",
+   "period": "Oct 2026",
+   "source_id": "bls.empsit.news_release",
+   "evidence": "Average hourly earnings +$0.14(p)",
+   "fetched_at": "2026-11-28T19:30:00+00:00",
+   "status": "preliminary",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c4",
+   "text": "$291/yr",
+   "type": "DERIVED",
+   "value": 291.2,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c3"
+   ],
+   "formula": "0.14*40*52",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "46f0b551a383b92a7518fa627d142f5b8af66ba85b06ac13913a447935d70eed"
+}

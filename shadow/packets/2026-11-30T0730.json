@@ -1,0 +1,88 @@
+{
+ "slot_id": "2026-11-30T07:30",
+ "platform": "facebook",
+ "tag": "HOUSING",
+ "headline": "New home sales jumped in October",
+ "big": "701,000",
+ "label": "New single-family home sales, Oct 2026 (annual rate)",
+ "chips": [
+  "+14.2% vs. September",
+  "+7.5% vs. a year ago"
+ ],
+ "meaning": "Census flags both changes as not statistically significant, so treat this as a better month, not a trend yet.",
+ "note": "",
+ "source": "Source: U.S. Census Bureau / HUD, Nov 25, 2026",
+ "caption": "Sales of new single-family homes ran at a 701,000 annual pace in October, up from 614,000 in September, per the Census Bureau and HUD. That's 14.2% higher on the month and 7.5% above a year earlier. One caution: Census says neither change is statistically significant, so one strong month doesn't make a trend.\n\nSource: U.S. Census Bureau, Oct 2026 New Residential Sales.",
+ "first_comment": "Source: https://www.census.gov/construction/nrs/current/index.html",
+ "originality_element": "who is affected / caution on significance",
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS"
+ },
+ "question": false,
+ "id": "2026-11-30T0730",
+ "image": "shadow/packets/2026-11-30T0730.png",
+ "rendered_from_claims": true,
+ "card_text": "New home sales jumped in October 701,000 New single-family home sales, Oct 2026 (annual rate) Census flags both changes as not statistically significant, so treat this as a better month, not a trend yet.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "701,000 annual rate",
+   "type": "SOURCED",
+   "value": 701000,
+   "unit": "homes SAAR",
+   "period": "Oct 2026",
+   "source_id": "census.new_res_sales",
+   "evidence": "Sales of new single-family houses in October 2026 were at a seasonally-adjusted annual rate of 701,000",
+   "fetched_at": "2026-11-29T15:52:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "614,000 in September",
+   "type": "SOURCED",
+   "value": 614000,
+   "unit": "homes SAAR",
+   "period": "Sep 2026",
+   "source_id": "census.new_res_sales",
+   "evidence": "above the September 2026 rate of 614,000",
+   "fetched_at": "2026-11-29T15:52:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "+14.2% m/m, +7.5% y/y, not significant",
+   "type": "SOURCED",
+   "value": 14.2,
+   "unit": "%",
+   "period": "Oct 2026",
+   "source_id": "census.new_res_sales",
+   "evidence": "14.2 percent (\u00b122.6 percent)* above ... 7.5 percent (\u00b123.0 percent)* above the October 2025 rate of 652,000",
+   "fetched_at": "2026-11-29T15:52:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "cfa2d5dcbd02927806c32faa4a674a18af31904df1bf7dab8897358db92e71ad"
+}

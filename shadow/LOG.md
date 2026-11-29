@@ -1,0 +1,1 @@
+- 2026-11-29 run for 2026-11-30: 6/6 VALIDATED, 0 rejected. Sources: Census (fetched this run), BLS/IRS/SSA evidence from 2026-11-28 fetch (within 72 h). Finding: bls.gov, ssa.gov and irs.gov block plain scripted fetches; producer must fetch through WebFetch/browser. Housing posts use Census only until Freddie Mac/NAR rights are reviewed.
