@@ -1,13 +1,147 @@
-{"_note": "Per dataset/series/endpoint. Classes: OPEN_DATA, FACT_ONLY, INTERNAL_ONLY, PROHIBITED, UNKNOWN, EXPIRED. Reviews expire after 90 days.",
+{
+ "_note": "Per dataset/series/endpoint. Classes: OPEN_DATA, FACT_ONLY, INTERNAL_ONLY, PROHIBITED, UNKNOWN, EXPIRED. Reviews expire after 90 days.",
  "records": [
-  {"id":"bls.cpi.news_release","source":"BLS CPI news release","url":"https://www.bls.gov/news.release/cpi.nr0.htm","class":"UNKNOWN","uses":[],"review":null},
-  {"id":"bls.empsit.news_release","source":"BLS Employment Situation","url":"https://www.bls.gov/news.release/empsit.nr0.htm","class":"UNKNOWN","uses":[],"review":null},
-  {"id":"census.new_res_sales","source":"Census New Residential Sales","url":"https://www.census.gov/construction/nrs/","class":"UNKNOWN","uses":[],"review":null},
-  {"id":"irs.newsroom","source":"IRS newsroom","url":"https://www.irs.gov/newsroom","class":"UNKNOWN","uses":[],"review":null},
-  {"id":"ssa.press","source":"SSA press releases","url":"https://www.ssa.gov/news/","class":"UNKNOWN","uses":[],"review":null},
-  {"id":"cms.partb","source":"CMS Medicare Part B notice","url":"https://www.cms.gov/newsroom","class":"UNKNOWN","uses":[],"review":null},
-  {"id":"freddiemac.pmms","source":"Freddie Mac PMMS","url":"https://www.freddiemac.com/pmms","class":"UNKNOWN","uses":[],"review":null},
-  {"id":"nar.ehs","source":"NAR Existing-Home Sales","url":"https://www.nar.realtor/research-and-statistics/housing-statistics/existing-home-sales","class":"UNKNOWN","uses":[],"review":null},
-  {"id":"realtor.rent","source":"Realtor.com Rent Report","url":"https://www.realtor.com/research/","class":"UNKNOWN","uses":[],"review":null},
-  {"id":"fred.any","source":"FRED","url":"https://fred.stlouisfed.org","class":"INTERNAL_ONLY","uses":["internal_crosscheck"],"review":null}
- ]}
+  {
+   "id": "bls.cpi.news_release",
+   "source": "BLS CPI news release",
+   "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+   "class": "OPEN_DATA",
+   "uses": [
+    "factual_sentence",
+    "calculation_input",
+    "chart",
+    "summary"
+   ],
+   "review": {
+    "date": "2026-11-29",
+    "expires": "2027-02-27",
+    "evidence": "https://www.bls.gov/opub/copyright-information.htm",
+    "attribution": "Source: U.S. Bureau of Labor Statistics",
+    "notes": "Public domain except copyrighted photos/illustrations; cite BLS. Do not use BLS emblem. If BLS API is used, include its secondary-use statement.",
+    "access": "public news-release pages at normal request rates"
+   }
+  },
+  {
+   "id": "bls.empsit.news_release",
+   "source": "BLS Employment Situation",
+   "url": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "class": "OPEN_DATA",
+   "uses": [
+    "factual_sentence",
+    "calculation_input",
+    "chart",
+    "summary"
+   ],
+   "review": {
+    "date": "2026-11-29",
+    "expires": "2027-02-27",
+    "evidence": "https://www.bls.gov/opub/copyright-information.htm",
+    "attribution": "Source: U.S. Bureau of Labor Statistics",
+    "notes": "Same as CPI release.",
+    "access": "public news-release pages at normal request rates"
+   }
+  },
+  {
+   "id": "census.new_res_sales",
+   "source": "Census New Residential Sales",
+   "url": "https://www.census.gov/construction/nrs/",
+   "class": "OPEN_DATA",
+   "uses": [
+    "factual_sentence",
+    "calculation_input",
+    "chart",
+    "summary"
+   ],
+   "review": {
+    "date": "2026-11-29",
+    "expires": "2027-02-27",
+    "evidence": "https://www.census.gov/about/policies/citation.html",
+    "attribution": "Source: U.S. Census Bureau",
+    "notes": "Public-use data; cite Census Bureau; our own estimates cite Census as source of original data only.",
+    "access": "public news-release pages at normal request rates"
+   }
+  },
+  {
+   "id": "irs.newsroom",
+   "source": "IRS newsroom",
+   "url": "https://www.irs.gov/newsroom",
+   "class": "OPEN_DATA",
+   "uses": [
+    "factual_sentence",
+    "calculation_input",
+    "chart",
+    "summary"
+   ],
+   "review": {
+    "date": "2026-11-29",
+    "expires": "2027-02-27",
+    "evidence": "https://www.irs.gov/about-irs/use-of-content-from-irsgov",
+    "attribution": "Source: IRS",
+    "notes": "Federal-employee content not subject to copyright; credit requested; no IRS/Treasury seals or symbols.",
+    "access": "public news-release pages at normal request rates"
+   }
+  },
+  {
+   "id": "ssa.press",
+   "source": "SSA press releases",
+   "url": "https://www.ssa.gov/news/",
+   "class": "OPEN_DATA",
+   "uses": [
+    "factual_sentence",
+    "calculation_input",
+    "chart",
+    "summary"
+   ],
+   "review": {
+    "date": "2026-11-29",
+    "expires": "2027-02-27",
+    "evidence": "https://www.ssa.gov/policy/accessibility.html",
+    "attribution": "Source: Social Security Administration",
+    "notes": "Public domain; citing SSA customary.",
+    "access": "public news-release pages at normal request rates"
+   }
+  },
+  {
+   "id": "cms.partb",
+   "source": "CMS Medicare Part B notice",
+   "url": "https://www.cms.gov/newsroom",
+   "class": "UNKNOWN",
+   "uses": [],
+   "review": null
+  },
+  {
+   "id": "freddiemac.pmms",
+   "source": "Freddie Mac PMMS",
+   "url": "https://www.freddiemac.com/pmms",
+   "class": "UNKNOWN",
+   "uses": [],
+   "review": null
+  },
+  {
+   "id": "nar.ehs",
+   "source": "NAR Existing-Home Sales",
+   "url": "https://www.nar.realtor/research-and-statistics/housing-statistics/existing-home-sales",
+   "class": "UNKNOWN",
+   "uses": [],
+   "review": null
+  },
+  {
+   "id": "realtor.rent",
+   "source": "Realtor.com Rent Report",
+   "url": "https://www.realtor.com/research/",
+   "class": "UNKNOWN",
+   "uses": [],
+   "review": null
+  },
+  {
+   "id": "fred.any",
+   "source": "FRED",
+   "url": "https://fred.stlouisfed.org",
+   "class": "INTERNAL_ONLY",
+   "uses": [
+    "internal_crosscheck"
+   ],
+   "review": null
+  }
+ ]
+}
