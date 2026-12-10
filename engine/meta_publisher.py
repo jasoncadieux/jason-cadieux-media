@@ -1,0 +1,86 @@
+"""MetaGraphPublisher (spec A1/B2 backend) and a read-only health check.
+
+Safety:
+- The token comes only from the environment (GitHub Actions secret META_PAGE_TOKEN). It is never
+  printed, logged, written to disk or put in a URL query string (sent in the POST body / header).
+- Live publishing is refused unless BOTH the env flag PUBLISH_ENABLED=1 is set AND the ledger
+  operating_state is RUNNING. Until launch gates pass, the dispatcher keeps using ShadowPublisher.
+"""
+import json, os, urllib.request, urllib.parse
+import ledger
+
+GRAPH = "https://graph.facebook.com/v21.0"
+DEFAULT_PAGE_ID = "1408862238987005"  # Jason Cadieux Page (asset id in the Québec inc portfolio)
+
+
+class PublishRefused(Exception):
+    pass
+
+
+def _http(method, path, token, params=None, opener=urllib.request.urlopen):
+    url = f"{GRAPH}/{path}"
+    data = None
+    params = dict(params or {})
+    if method == "GET":
+        if params:
+            url += "?" + urllib.parse.urlencode(params)
+    else:
+        data = urllib.parse.urlencode(params).encode()
+    req = urllib.request.Request(url, data=data, method=method,
+                                 headers={"Authorization": f"Bearer {token}"})
+    try:
+        with opener(req, timeout=30) as r:
+            return json.loads(r.read().decode())
+    except urllib.error.HTTPError as e:
+        body = e.read().decode(errors="replace")
+        try:
+            err = json.loads(body).get("error", {})
+            msg = f"{err.get('type')} {err.get('code')}: {err.get('message')}"
+        except Exception:
+            msg = body[:200]
+        raise RuntimeError(f"Graph {method} {path.split('?')[0]} failed: HTTP {e.code} {msg}") from None
+
+
+class MetaGraphPublisher:
+    def __init__(self, token=None, page_id=None, http=_http):
+        self.token = token or os.environ.get("META_PAGE_TOKEN", "")
+        self.page_id = page_id or os.environ.get("META_PAGE_ID", DEFAULT_PAGE_ID)
+        self.http = http
+        self._page_token = None
+        if not self.token:
+            raise PublishRefused("META_PAGE_TOKEN missing")
+
+    def page_token(self):
+        if not self._page_token:
+            r = self.http("GET", self.page_id, self.token, {"fields": "access_token"})
+            self._page_token = r.get("access_token") or self.token
+        return self._page_token
+
+    def healthcheck(self):
+        """Read-only: confirms the key can see the Page and which permissions it holds. Posts nothing."""
+        page = self.http("GET", self.page_id, self.page_token(), {"fields": "id,name,followers_count"})
+        perms = self.http("GET", "me/permissions", self.token)
+        granted = sorted(p["permission"] for p in perms.get("data", []) if p.get("status") == "granted")
+        return {"page_id": page.get("id"), "page_name": page.get("name"),
+                "followers": page.get("followers_count"), "permissions": granted,
+                "can_post": "pages_manage_posts" in granted}
+
+    def _live_allowed(self):
+        st = ledger.load()
+        return os.environ.get("PUBLISH_ENABLED") == "1" and st.get("operating_state") == "RUNNING"
+
+    def publish(self, packet):
+        if not self._live_allowed():
+            raise PublishRefused("live publishing disabled (needs PUBLISH_ENABLED=1 and ledger RUNNING)")
+        params = {"message": packet["caption"]}
+        if packet.get("image_url"):
+            params["url"] = packet["image_url"]
+            r = self.http("POST", f"{self.page_id}/photos", self.page_token(), params)
+            return r.get("post_id") or r.get("id")
+        r = self.http("POST", f"{self.page_id}/feed", self.page_token(), params)
+        return r.get("id")
+
+
+if __name__ == "__main__":
+    pub = MetaGraphPublisher()
+    print(json.dumps(pub.healthcheck(), indent=1))

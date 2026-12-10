@@ -2,9 +2,9 @@
 
 ## Phase 0 — setup (Jason / Claude)
 - [x] Private repo
-- [ ] Facebook Page "Jason Cadieux" (@jasoncadieuxofficial), unpublished, owned via company Business Portfolio, 2FA
-- [ ] Instagram Business @jasoncadieuxofficial + Threads, linked (needs Jason: password + phone/email code)
-- [ ] Publishing route chosen by capability probe: Meta app (Graph + Threads API) or Metricool Advanced
+- [x] Facebook Page "Jason Cadieux" owned by the 9521-9846 Québec inc portfolio (2026-12-10); Jason's personal profile has full access
+- [x] Instagram @jasoncadieuxofficial linked to the Page and owned by the Québec inc portfolio (2026-12-10); Threads still open
+- [x] Publishing route: Meta app "Jason Cadieux Publisher" + system user "Jason Cadieux Publisher bot"; never-expiring key in GitHub secret META_PAGE_TOKEN (Facebook Page scopes only; Instagram use case still to add)
 - [ ] Newsletter provider (API test: create + send + suppression) — Buttondown / Kit / beehiiv
 - [ ] Gumroad (or alt MoR) + Québec French-terms checkout test
 - [ ] Monthly cash limit approved by Jason (default $0)

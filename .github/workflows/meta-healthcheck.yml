@@ -1,0 +1,19 @@
+name: Meta healthcheck (read-only)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Unit tests
+        run: pip install -q pytest pillow && python -m pytest -q tests
+      - name: Read-only Graph check (posts nothing)
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+        run: cd engine && python meta_publisher.py
