@@ -54,3 +54,21 @@ def test_publish_when_allowed(monkeypatch):
     monkeypatch.setattr(mp.ledger, "load", lambda: {"operating_state": "RUNNING"})
     assert p.publish({"caption": "hello"}) == "post_1"
     assert ("POST", "1/feed", {"message": "hello"}) in h.calls
+
+
+def test_publish_due_window(tmp_path, monkeypatch):
+    import json, datetime as dt
+    import publish_due as pdue
+    from zoneinfo import ZoneInfo
+    q = tmp_path / "queue"; q.mkdir(); pub = tmp_path / "pub"
+    monkeypatch.setattr(pdue, "QUEUE", str(q)); monkeypatch.setattr(pdue, "PUB", str(pub))
+    monkeypatch.setattr(pdue, "LOG", str(pub / "log.jsonl")); monkeypatch.setattr(pdue, "HIST", str(pub / "h.jsonl"))
+    for s in ("2026-12-11T07:30", "2026-12-11T10:00", "2026-12-11T05:00"):
+        (q / (s.replace(":", "") + ".json")).write_text(json.dumps({"slot_id": s, "platform": "facebook", "status": "VALIDATED", "caption": "c " + s}))
+    monkeypatch.setattr(pdue.ledger, "load", lambda: {"operating_epoch": 2})
+    sent = []
+    monkeypatch.setattr(pdue.dispatcher, "dispatch", lambda pk, a, s, n, p: sent.append(pk["slot_id"]) or "fbid_1")
+    now = dt.datetime(2026, 12, 11, 7, 35, tzinfo=ZoneInfo("America/Toronto"))
+    r = dict(pdue.run(now=now, publisher=object()))
+    assert r == {"2026-12-11T05:00": "SACRIFICED_LATE", "2026-12-11T07:30": "fbid_1"}
+    assert dict(pdue.run(now=now, publisher=object())) == {}  # never twice

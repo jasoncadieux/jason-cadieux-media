@@ -8,17 +8,27 @@ from claims import Claim
 import gates, render, dispatcher
 
 ROOT = os.path.join(os.path.dirname(__file__), "..")
-OUT = os.path.join(ROOT, "shadow", "packets")
+SHADOW_OUT = os.path.join(ROOT, "shadow", "packets")
+LIVE_OUT = os.path.join(ROOT, "queue", "packets")
+OUT = SHADOW_OUT
+PUBLISHED_HISTORY = os.path.join(ROOT, "published", "history.jsonl")
 
 
 def history():
     caps = []
-    for f in glob.glob(os.path.join(OUT, "*.json")):
-        caps.append(json.load(open(f))["caption"])
+    for d in (SHADOW_OUT, LIVE_OUT):
+        for f in glob.glob(os.path.join(d, "*.json")):
+            caps.append(json.load(open(f))["caption"])
+    if os.path.exists(PUBLISHED_HISTORY):
+        for line in open(PUBLISHED_HISTORY):
+            if line.strip():
+                caps.append(json.loads(line)["caption"])
     return caps
 
 
-def build(draft_path):
+def build(draft_path, live=False):
+    global OUT
+    OUT = LIVE_OUT if live else SHADOW_OUT
     os.makedirs(OUT, exist_ok=True)
     d = json.load(open(draft_path))
     hist = history()
@@ -43,5 +53,6 @@ def build(draft_path):
 
 
 if __name__ == "__main__":
-    for row in build(sys.argv[1]):
+    live = "--live" in sys.argv
+    for row in build(sys.argv[1], live=live):
         print(*row)

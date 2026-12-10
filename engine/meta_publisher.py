@@ -41,11 +41,32 @@ def _http(method, path, token, params=None, opener=urllib.request.urlopen):
         raise RuntimeError(f"Graph {method} {path.split('?')[0]} failed: HTTP {e.code} {msg}") from None
 
 
+def _upload(path, token, fields, file_path, opener=urllib.request.urlopen):
+    """multipart/form-data POST (photo upload). Token goes in the Authorization header only."""
+    import uuid as _uuid
+    boundary = "----jc" + _uuid.uuid4().hex
+    body = b""
+    for k, v in fields.items():
+        body += (f"--{boundary}\r\nContent-Disposition: form-data; name=\"{k}\"\r\n\r\n{v}\r\n").encode()
+    with open(file_path, "rb") as f:
+        data = f.read()
+    body += (f"--{boundary}\r\nContent-Disposition: form-data; name=\"source\"; filename=\"card.png\"\r\n"
+             "Content-Type: image/png\r\n\r\n").encode() + data + f"\r\n--{boundary}--\r\n".encode()
+    req = urllib.request.Request(f"{GRAPH}/{path}", data=body, method="POST", headers={
+        "Authorization": f"Bearer {token}", "Content-Type": f"multipart/form-data; boundary={boundary}"})
+    try:
+        with opener(req, timeout=60) as r:
+            return json.loads(r.read().decode())
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"Graph upload {path} failed: HTTP {e.code} {e.read().decode(errors='replace')[:200]}") from None
+
+
 class MetaGraphPublisher:
-    def __init__(self, token=None, page_id=None, http=_http):
+    def __init__(self, token=None, page_id=None, http=_http, upload=_upload):
         self.token = token or os.environ.get("META_PAGE_TOKEN", "")
         self.page_id = page_id or os.environ.get("META_PAGE_ID", DEFAULT_PAGE_ID)
         self.http = http
+        self.upload = upload
         self._page_token = None
         if not self.token:
             raise PublishRefused("META_PAGE_TOKEN missing")
@@ -73,6 +94,9 @@ class MetaGraphPublisher:
         if not self._live_allowed():
             raise PublishRefused("live publishing disabled (needs PUBLISH_ENABLED=1 and ledger RUNNING)")
         params = {"message": packet["caption"]}
+        if packet.get("image_file"):
+            r = self.upload(f"{self.page_id}/photos", self.page_token(), params, packet["image_file"])
+            return r.get("post_id") or r.get("id")
         if packet.get("image_url"):
             params["url"] = packet["image_url"]
             r = self.http("POST", f"{self.page_id}/photos", self.page_token(), params)

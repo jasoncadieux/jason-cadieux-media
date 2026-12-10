@@ -1,0 +1,29 @@
+name: Publish due posts
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: publisher
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Publish packets whose slot has arrived
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          PUBLISH_ENABLED: "1"
+        run: cd engine && python publish_due.py
+      - name: Save log
+        run: |
+          git config user.name "jc-publisher"
+          git config user.email "jc-publisher@users.noreply.github.com"
+          git add published ledger || true
+          git diff --cached --quiet || (git commit -m "publisher: log $(date -u +%FT%TZ)" && git pull --rebase -q && git push)

@@ -29,6 +29,9 @@
 - [ ] 17-day shadow run (>=100/102 qualified, zero material errors)
 - [ ] End-to-end tests on test accounts + owner-approved public canary
 
+## Go-live
+- 2026-12-10: Jason authorized automatic Facebook publishing at 6 posts/day ("switch on now") before every launch gate below was met. Publisher = .github/workflows/publish.yml (every 10 min, window slot..+20 min). Kill switch: set ledger/state.json operating_state to PAUSE_REQUESTED or delete secret META_PAGE_TOKEN.
+
 ## Launch gates (all required)
 R4-01 done · all tests pass · shadow run passed · zero material errors · zero duplicates/unauthorized writes · canary passed · rights/privacy/checkout verified · pause+reconcile demonstrated · budget approved and Jason authorizes go-live
 

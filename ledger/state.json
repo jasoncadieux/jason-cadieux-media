@@ -1,1 +1,6 @@
-{"operating_state":"RECOVERY","operating_epoch":1,"note":"Not live. Build and private testing only.","slots":{}}
+{
+ "operating_state": "RUNNING",
+ "operating_epoch": 2,
+ "note": "LIVE: Jason authorized automatic publishing on 2026-12-10 (6 posts/day, Facebook) with some launch gates still open.",
+ "slots": {}
+}
