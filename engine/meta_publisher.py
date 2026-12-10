@@ -82,7 +82,13 @@ class MetaGraphPublisher:
         page = self.http("GET", self.page_id, self.page_token(), {"fields": "id,name,followers_count"})
         perms = self.http("GET", "me/permissions", self.token)
         granted = sorted(p["permission"] for p in perms.get("data", []) if p.get("status") == "granted")
-        return {"page_id": page.get("id"), "page_name": page.get("name"),
+        ig = None
+        try:
+            ig = self.instagram_id()
+        except Exception:
+            pass
+        return {"instagram_id": ig, "can_post_instagram": bool(ig) and "instagram_content_publish" in granted,
+                "page_id": page.get("id"), "page_name": page.get("name"),
                 "followers": page.get("followers_count"), "permissions": granted,
                 "can_post": "pages_manage_posts" in granted}
 
@@ -102,6 +108,39 @@ class MetaGraphPublisher:
             r = self.http("POST", f"{self.page_id}/photos", self.page_token(), params)
             return r.get("post_id") or r.get("id")
         r = self.http("POST", f"{self.page_id}/feed", self.page_token(), params)
+        return r.get("id")
+
+    def instagram_id(self):
+        r = self.http("GET", self.page_id, self.page_token(), {"fields": "instagram_business_account"})
+        ig = (r.get("instagram_business_account") or {}).get("id")
+        if not ig:
+            raise RuntimeError("no Instagram business account linked to the Page")
+        return ig
+
+    def publish_instagram(self, packet, wait=None):
+        """IG needs a public image URL: upload the card to the Page as an UNPUBLISHED photo, read its CDN URL,
+        then create + publish the IG media container."""
+        import time
+        wait = wait or time.sleep
+        if not self._live_allowed():
+            raise PublishRefused("live publishing disabled (needs PUBLISH_ENABLED=1 and ledger RUNNING)")
+        if not packet.get("image_file"):
+            raise PublishRefused("Instagram needs an image")
+        ig = self.instagram_id()
+        ph = self.upload(f"{self.page_id}/photos", self.page_token(), {"published": "false"}, packet["image_file"])
+        imgs = self.http("GET", ph["id"], self.page_token(), {"fields": "images"}).get("images", [])
+        if not imgs:
+            raise RuntimeError("could not read the uploaded image URL")
+        url = max(imgs, key=lambda i: i.get("width", 0))["source"]
+        c = self.http("POST", f"{ig}/media", self.token, {"image_url": url, "caption": packet["caption"]})
+        for _ in range(12):
+            st = self.http("GET", c["id"], self.token, {"fields": "status_code"}).get("status_code")
+            if st == "FINISHED":
+                break
+            if st == "ERROR":
+                raise RuntimeError("Instagram rejected the media container")
+            wait(5)
+        r = self.http("POST", f"{ig}/media_publish", self.token, {"creation_id": c["id"]})
         return r.get("id")
 
 

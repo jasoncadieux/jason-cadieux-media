@@ -57,6 +57,14 @@ def run(now=None, publisher=None):
             with open(HIST, "a") as h:
                 h.write(json.dumps({"slot_id": slot_id, "caption": pk["caption"]}) + "\n")
         results.append((slot_id, out))
+        ok_fb = isinstance(out, str) and not out.startswith(("REFUSED", "ERROR", "WAIT", "REVERIFY", "DENIED", "AMBIGUOUS", "SACRIFICE"))
+        if ok_fb and os.environ.get("IG_ENABLED") == "1" and pk.get("image_file"):
+            try:
+                ig_out = publisher.publish_instagram(pk)
+            except Exception as e:
+                ig_out = f"ERROR: {e}"
+            log({"slot_id": slot_id + "#ig", "outcome": ig_out, "at": now.isoformat()})
+            results.append((slot_id + "#ig", ig_out))
     return results
 
 

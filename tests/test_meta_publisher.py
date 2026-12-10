@@ -72,3 +72,21 @@ def test_publish_due_window(tmp_path, monkeypatch):
     r = dict(pdue.run(now=now, publisher=object()))
     assert r == {"2026-12-11T05:00": "SACRIFICED_LATE", "2026-12-11T07:30": "fbid_1"}
     assert dict(pdue.run(now=now, publisher=object())) == {}  # never twice
+
+
+def test_publish_instagram_flow(monkeypatch, tmp_path):
+    img = tmp_path / "c.png"; img.write_bytes(b"x")
+    calls = []
+    def http(method, path, token, params=None):
+        calls.append((method, path))
+        if params == {"fields": "access_token"}: return {"access_token": "P"}
+        if params == {"fields": "instagram_business_account"}: return {"instagram_business_account": {"id": "IG"}}
+        if params == {"fields": "images"}: return {"images": [{"width": 100, "source": "u1"}, {"width": 1080, "source": "u2"}]}
+        if params == {"fields": "status_code"}: return {"status_code": "FINISHED"}
+        if path == "IG/media": assert params["image_url"] == "u2"; return {"id": "C"}
+        if path == "IG/media_publish": return {"id": "IGPOST"}
+    up = lambda path, token, fields, f: {"id": "PH"} if fields == {"published": "false"} else {"id": "x"}
+    p = mp.MetaGraphPublisher(token="T", page_id="1", http=http, upload=up)
+    monkeypatch.setenv("PUBLISH_ENABLED", "1")
+    monkeypatch.setattr(mp.ledger, "load", lambda: {"operating_state": "RUNNING"})
+    assert p.publish_instagram({"caption": "c", "image_file": str(img)}, wait=lambda s: None) == "IGPOST"
