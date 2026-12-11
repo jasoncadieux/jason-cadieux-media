@@ -20,6 +20,7 @@ jobs:
         env:
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
           PUBLISH_ENABLED: "1"
+          IG_ENABLED: "1"
         run: cd engine && python publish_due.py
       - name: Save log
         run: |
