@@ -1,0 +1,107 @@
+{
+ "slot_id": "2026-12-11T07:30",
+ "platform": "facebook",
+ "tag": "HOUSING",
+ "headline": "Average new-home price fell 12% in a year",
+ "big": "$459,900",
+ "label": "Average price of a new home sold, Oct 2026",
+ "chips": [
+  "$523,400 in Oct 2025",
+  "-12.1% in a year"
+ ],
+ "meaning": "That's $63,500 below a year earlier. Census says this drop is statistically significant, unlike most changes in the report.",
+ "note": "",
+ "source": "Source: U.S. Census Bureau / HUD, Nov 25, 2026",
+ "caption": "The average price of a new home sold in October was $459,900, according to the Census Bureau and HUD. A year earlier it was $523,400, so that's $63,500 lower, a 12.1% drop. Census marks this change as statistically significant, which most of the changes in this report are not. The median price fell a smaller 3.2% over the same year, and Census says that one isn't significant.\n\nSource: U.S. Census Bureau / HUD, New Residential Sales, Oct 2026.",
+ "first_comment": "Source: https://www.census.gov/construction/nrs/current/index.html",
+ "originality_element": "new quantitative comparison (dollar gap) + who is affected caution on significance",
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "c4": "PASS"
+ },
+ "id": "2026-12-11T0730",
+ "image": "queue/packets/2026-12-11T0730.png",
+ "rendered_from_claims": true,
+ "card_text": "Average new-home price fell 12% in a year $459,900 Average price of a new home sold, Oct 2026 That's $63,500 below a year earlier. Census says this drop is statistically significant, unlike most changes in the report.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "average $459,900",
+   "type": "SOURCED",
+   "value": 459900,
+   "unit": "USD",
+   "period": "Oct 2026",
+   "source_id": "census.new_res_sales",
+   "evidence": "The average sales price of new houses sold in October 2026 was $459,900.",
+   "fetched_at": "2026-12-11T10:45:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "$523,400 a year ago, -12.1% (significant)",
+   "type": "SOURCED",
+   "value": 523400,
+   "unit": "USD",
+   "period": "Oct 2025",
+   "source_id": "census.new_res_sales",
+   "evidence": "is 12.1 percent (\u00b18.1 percent) below the October 2025 price of $523,400",
+   "fetched_at": "2026-12-11T10:45:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "median -3.2% y/y, not significant",
+   "type": "SOURCED",
+   "value": 3.2,
+   "unit": "%",
+   "period": "Oct 2026",
+   "source_id": "census.new_res_sales",
+   "evidence": "is 3.2 percent (\u00b19.2 percent)* below the October 2025 price of $404,200",
+   "fetched_at": "2026-12-11T10:45:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c4",
+   "text": "$63,500 lower",
+   "type": "DERIVED",
+   "value": 63500,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "c2"
+   ],
+   "formula": "523400-459900",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "ed9a8d2c4caca4cd1a81b8040dacfb75f6a631f44b15e486219688c3509957cb"
+}

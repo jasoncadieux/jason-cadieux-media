@@ -1,0 +1,134 @@
+{
+ "slot_id": "2026-12-11T12:30",
+ "platform": "facebook",
+ "tag": "HOUSING",
+ "headline": "Shelter costs are up 3.7% from a year ago",
+ "big": "+3.7%",
+ "label": "Shelter prices, 12 months to Nov 2026",
+ "chips": [
+  "Nov: +0.4%",
+  "Rent: +0.2%",
+  "Owners' equiv. rent: +0.3%"
+ ],
+ "meaning": "If you paid $1,500 a month a year ago and your cost rose at that pace, you'd pay about $55.50 more a month now.",
+ "note": "Hypothetical household. Your own housing cost depends on your lease or home.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "Shelter prices rose 0.4% in November and are up 3.7% from a year ago, per the Bureau of Labor Statistics. Rent rose 0.2% on the month and owners' equivalent rent 0.3%. To put 3.7% in dollars: if you paid $1,500 a month a year ago and your cost rose at that pace, you'd be paying about $55.50 more a month now.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.nr0.htm",
+ "originality_element": "household scenario with stated assumptions",
+ "recompute": [
+  {
+   "fn": "pct_of",
+   "args": [
+    1500,
+    3.7
+   ],
+   "expect": 55.5
+  }
+ ],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "c4": "PASS",
+  "c5": "PASS"
+ },
+ "id": "2026-12-11T1230",
+ "image": "queue/packets/2026-12-11T1230.png",
+ "rendered_from_claims": true,
+ "card_text": "Shelter costs are up 3.7% from a year ago +3.7% Shelter prices, 12 months to Nov 2026 If you paid $1,500 a month a year ago and your cost rose at that pace, you'd pay about $55.50 more a month now.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "shelter +0.4% m/m",
+   "type": "SOURCED",
+   "value": 0.4,
+   "unit": "% m/m SA",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "The shelter index rose 0.4 percent over the month.",
+   "fetched_at": "2026-12-11T10:58:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "shelter +3.7% y/y",
+   "type": "SOURCED",
+   "value": 3.7,
+   "unit": "% 12-mo",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "The shelter index increased 3.7 percent over the last year.",
+   "fetched_at": "2026-12-11T10:58:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "OER +0.3%, rent +0.2%",
+   "type": "SOURCED",
+   "value": 0.2,
+   "unit": "% m/m SA",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "The index for owners' equivalent rent rose 0.3 percent in November, and the index for rent increased 0.2 percent.",
+   "fetched_at": "2026-12-11T10:58:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c4",
+   "text": "$1,500/month",
+   "type": "HYPOTHETICAL",
+   "value": 1500,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [],
+   "formula": "",
+   "assumptions": "Hypothetical household housing cost, labelled in caption"
+  },
+  {
+   "id": "c5",
+   "text": "about $55.50 more a month",
+   "type": "DERIVED",
+   "value": 55.5,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c2",
+    "c4"
+   ],
+   "formula": "wallet.pct_of v1",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "e651c3fbc6ba40d20a2ac5613691e7ebc4a48862855f66820d6df742410d6340"
+}

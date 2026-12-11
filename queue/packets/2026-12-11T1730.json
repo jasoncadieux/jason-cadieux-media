@@ -1,0 +1,100 @@
+{
+ "slot_id": "2026-12-11T17:30",
+ "platform": "facebook",
+ "tag": "MONEY",
+ "headline": "The 2027 standard deduction, by how you file",
+ "big": "$33,200",
+ "label": "Married filing jointly, tax year 2027 (up $1,000)",
+ "bars": [
+  [
+   "Single / married filing separately",
+   16600
+  ],
+  [
+   "Head of household",
+   24925
+  ],
+  [
+   "Married filing jointly",
+   33200
+  ]
+ ],
+ "bar_fmt": "money_plain",
+ "meaning": "These apply to 2027 income, so they show up on returns filed in early 2028, not the ones due this coming April.",
+ "note": "",
+ "source": "Source: IRS, IR-2026-133, Nov 5, 2026",
+ "caption": "Here's where the standard deduction lands for tax year 2027, per the IRS: $16,600 for single filers and married people filing separately, $24,925 for heads of household and $33,200 for married couples filing jointly. The joint figure is up $1,000 from 2026. These apply to 2027 income, so they show up on returns filed in early 2028. Do you usually itemize or take the standard deduction?\n\nSource: IRS, IR-2026-133, Nov. 5, 2026.",
+ "first_comment": "Source: https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+ "originality_element": "chart comparison across filing statuses",
+ "chart_source": "irs.newsroom",
+ "question": true,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS"
+ },
+ "id": "2026-12-11T1730",
+ "image": "queue/packets/2026-12-11T1730.png",
+ "rendered_from_claims": true,
+ "card_text": "The 2027 standard deduction, by how you file $33,200 Married filing jointly, tax year 2027 (up $1,000) These apply to 2027 income, so they show up on returns filed in early 2028, not the ones due this coming April.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "MFJ $33,200, up $1,000",
+   "type": "SOURCED",
+   "value": 33200,
+   "unit": "USD",
+   "period": "TY2027",
+   "source_id": "irs.newsroom",
+   "evidence": "For tax year 2027, the standard deduction increases to $33,200 for married couples filing jointly, up $1,000 from 2026.",
+   "fetched_at": "2026-12-11T11:00:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "single/MFS $16,600",
+   "type": "SOURCED",
+   "value": 16600,
+   "unit": "USD",
+   "period": "TY2027",
+   "source_id": "irs.newsroom",
+   "evidence": "For single taxpayers and married individuals filing separately, the standard deduction rises to $16,600 for tax year 2027",
+   "fetched_at": "2026-12-11T11:00:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "HoH $24,925",
+   "type": "SOURCED",
+   "value": 24925,
+   "unit": "USD",
+   "period": "TY2027",
+   "source_id": "irs.newsroom",
+   "evidence": "and for heads of households, the standard deduction will be $24,925.",
+   "fetched_at": "2026-12-11T11:00:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "111f66e35afcbeb30458035ede7972b435baa528f406ddf77ba95a5669de3506"
+}

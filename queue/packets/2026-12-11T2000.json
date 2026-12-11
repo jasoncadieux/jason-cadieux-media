@@ -1,0 +1,122 @@
+{
+ "slot_id": "2026-12-11T20:00",
+ "platform": "facebook",
+ "tag": "MONEY",
+ "headline": "SSI payments with the 3.6% raise start Dec. 31",
+ "big": "+3.6%",
+ "label": "2027 cost-of-living increase, Social Security and SSI",
+ "chips": [
+  "SSI: starts Dec 31",
+  "Avg retiree: +$75/mo"
+ ],
+ "meaning": "About 7.3 million people on SSI get the higher amount starting Dec. 31. For the average retiree, $75 a month is about $900 over 2027.",
+ "note": "Average retirement benefit; individual amounts vary.",
+ "source": "Source: Social Security Administration, Oct 14, 2026",
+ "caption": "If you get SSI, the higher 2027 payment starts showing up on December 31, the Social Security Administration says. About 7.3 million people receive SSI, and the 3.6% cost-of-living increase applies to them and to nearly 72 million Social Security beneficiaries. For retirees, benefits rise by $75 a month on average, which works out to about $900 over the year. Individual amounts vary.\n\nSource: Social Security Administration, Oct. 14, 2026.",
+ "first_comment": "Source: https://www.ssa.gov/news/en/press/releases/2026-10-14.html",
+ "originality_element": "who is affected + annualized household impact",
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "c4": "PASS",
+  "c5": "PASS"
+ },
+ "id": "2026-12-11T2000",
+ "image": "queue/packets/2026-12-11T2000.png",
+ "rendered_from_claims": true,
+ "card_text": "SSI payments with the 3.6% raise start Dec. 31 +3.6% 2027 cost-of-living increase, Social Security and SSI About 7.3 million people on SSI get the higher amount starting Dec. 31. For the average retiree, $75 a month is about $900 over 2027.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "3.6% increase",
+   "type": "SOURCED",
+   "value": 3.6,
+   "unit": "%",
+   "period": "2027",
+   "source_id": "ssa.press",
+   "evidence": "The Social Security Administration (SSA) today announced a 3.6 percent benefit increase for 2027.",
+   "fetched_at": "2026-12-11T10:58:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "SSI ~7.3M, begins Dec 31, 2026",
+   "type": "SOURCED",
+   "value": 7300000,
+   "unit": "people",
+   "period": "Dec 2026",
+   "source_id": "ssa.press",
+   "evidence": "Increased payments to about 7.3 million people receiving SSI will begin on December 31, 2026.",
+   "fetched_at": "2026-12-11T10:58:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "nearly 72M beneficiaries",
+   "type": "SOURCED",
+   "value": 72000000,
+   "unit": "people",
+   "period": "2027",
+   "source_id": "ssa.press",
+   "evidence": "Nearly 72 million Social Security beneficiaries will see a 3.6 percent cost-of-living adjustment",
+   "fetched_at": "2026-12-11T10:58:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c4",
+   "text": "avg retirement +$75/month",
+   "type": "SOURCED",
+   "value": 75,
+   "unit": "USD/month",
+   "period": "2027",
+   "source_id": "ssa.press",
+   "evidence": "On average, Social Security retirement benefits will increase by $75 per month.",
+   "fetched_at": "2026-12-11T10:58:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c5",
+   "text": "about $900/year",
+   "type": "DERIVED",
+   "value": 900,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c4"
+   ],
+   "formula": "75*12",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "b5dca7affc074c54431bbda8234465b0f70171fa8637a9132d981efc1f1030d3"
+}
