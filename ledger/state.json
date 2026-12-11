@@ -2,5 +2,16 @@
  "operating_state": "RUNNING",
  "operating_epoch": 2,
  "note": "LIVE: Jason authorized automatic publishing on 2026-12-10 (6 posts/day, Facebook) with some launch gates still open.",
- "slots": {}
+ "slots": {},
+ "attempts": [
+  {
+   "attempt_id": "5e22c1c5e079491498151c2e665d02a9",
+   "op": "publish_news",
+   "slot": "2026-12-11T10:00",
+   "content_hash": "50874359f2e16d77ccfebdbb70eb73d672c41803094356c173436e6fe51c809e",
+   "epoch": 2,
+   "status": "SCHEDULED"
+  }
+ ],
+ "version": 3
 }
