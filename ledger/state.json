@@ -67,7 +67,15 @@
    "content_hash": "9ec44e5c206767d785afd4446f71b88ab82681acc0f59a5bf33585fe7f811d3b",
    "epoch": 2,
    "status": "SCHEDULED"
+  },
+  {
+   "attempt_id": "f092f83e8a144407bdbd3fcbf7c96402",
+   "op": "publish_news",
+   "slot": "2026-12-12T15:00",
+   "content_hash": "d5e9d956ffbf6138376690da87e54ca47066dbe70565dc3fd80e5d396077f128",
+   "epoch": 2,
+   "status": "SCHEDULED"
   }
  ],
- "version": 24
+ "version": 27
 }
