@@ -1,0 +1,144 @@
+{
+ "slot_id": "2026-12-12T17:30",
+ "platform": "facebook",
+ "tag": "MONEY",
+ "headline": "Social Security tax will reach more pay in 2027",
+ "big": "$192,300",
+ "label": "Most earnings taxed for Social Security, 2027",
+ "bars": [
+  [
+   "2026",
+   184500
+  ],
+  [
+   "2027",
+   192300
+  ]
+ ],
+ "bar_fmt": "money_plain",
+ "meaning": "The cap rises $7,800. At the 6.2% employee rate, that's up to $483.60 more for people earning at least the new cap.",
+ "note": "",
+ "source": "Source: Social Security Administration, 2027 COLA Fact Sheet",
+ "chart_source": "ssa.press",
+ "caption": "The most pay that can be taxed for Social Security goes to $192,300 in 2027, up from $184,500 this year, per the Social Security Administration. Employees pay 6.2% on wages up to that cap. So someone earning $192,300 or more would see up to $483.60 more taken out over the year. If you earn under $184,500, this change doesn't affect your Social Security tax.\n\nSource: Social Security Administration, 2027 COLA Fact Sheet.",
+ "first_comment": "Source: https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+ "originality_element": "chart + dollar impact of the cap change + who is not affected",
+ "recompute": [
+  {
+   "fn": "pct_of",
+   "args": [
+    7800,
+    6.2
+   ],
+   "expect": 483.6
+  }
+ ],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "c4": "PASS",
+  "c5": "PASS"
+ },
+ "id": "2026-12-12T1730",
+ "image": "queue/packets/2026-12-12T1730.png",
+ "rendered_from_claims": true,
+ "card_text": "Social Security tax will reach more pay in 2027 $192,300 Most earnings taxed for Social Security, 2027 The cap rises $7,800. At the 6.2% employee rate, that's up to $483.60 more for people earning at least the new cap.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "2027 max taxable $192,300",
+   "type": "SOURCED",
+   "value": 192300,
+   "unit": "USD",
+   "period": "2027",
+   "source_id": "ssa.press",
+   "evidence": "Maximum Taxable Earnings, Social Security (OASDI only): 2027 $192,300",
+   "fetched_at": "2026-12-12T10:50:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "2026 max taxable $184,500",
+   "type": "SOURCED",
+   "value": 184500,
+   "unit": "USD",
+   "period": "2026",
+   "source_id": "ssa.press",
+   "evidence": "Maximum Taxable Earnings, Social Security (OASDI only): 2026 $184,500",
+   "fetched_at": "2026-12-12T10:50:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "6.2% employee OASDI",
+   "type": "SOURCED",
+   "value": 6.2,
+   "unit": "%",
+   "period": "2027",
+   "source_id": "ssa.press",
+   "evidence": "The Social Security portion (OASDI) is 6.2 percent on earnings up to the applicable taxable maximum amount",
+   "fetched_at": "2026-12-12T10:50:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c4",
+   "text": "cap up $7,800",
+   "type": "DERIVED",
+   "value": 7800,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "c2"
+   ],
+   "formula": "192300-184500",
+   "assumptions": ""
+  },
+  {
+   "id": "c5",
+   "text": "up to $483.60 more",
+   "type": "DERIVED",
+   "value": 483.6,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c3",
+    "c4"
+   ],
+   "formula": "wallet.pct_of(7800,6.2)",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "a404a2159c597a6bae3dc806f4889840c1ca65a1470102c0fed6c021b302b846"
+}

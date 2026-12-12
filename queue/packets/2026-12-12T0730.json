@@ -1,0 +1,88 @@
+{
+ "slot_id": "2026-12-12T07:30",
+ "platform": "facebook",
+ "tag": "HOUSING",
+ "headline": "New-home sales picked up in October",
+ "big": "701,000",
+ "label": "New single-family homes sold, annual pace, Oct 2026",
+ "chips": [
+  "614,000 in Sept 2026",
+  "652,000 in Oct 2025"
+ ],
+ "meaning": "Higher than both, but Census says neither change is statistically significant, so read it as a rough signal.",
+ "note": "",
+ "source": "Source: U.S. Census Bureau / HUD, Nov 25, 2026",
+ "caption": "New single-family homes sold at a seasonally adjusted annual pace of 701,000 in October, according to the Census Bureau and HUD. That's up from 614,000 in September and 652,000 a year earlier. Before reading too much into it, Census says neither change is statistically significant. The margin of error on the yearly change alone is about plus or minus 23 percentage points.\n\nSource: U.S. Census Bureau / HUD, New Residential Sales, Oct 2026.",
+ "first_comment": "Source: https://www.census.gov/construction/nrs/current/index.html",
+ "originality_element": "caution on significance + margin of error in plain words",
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS"
+ },
+ "id": "2026-12-12T0730",
+ "image": "queue/packets/2026-12-12T0730.png",
+ "rendered_from_claims": true,
+ "card_text": "New-home sales picked up in October 701,000 New single-family homes sold, annual pace, Oct 2026 Higher than both, but Census says neither change is statistically significant, so read it as a rough signal.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "701,000 annual rate",
+   "type": "SOURCED",
+   "value": 701000,
+   "unit": "homes/yr SAAR",
+   "period": "Oct 2026",
+   "source_id": "census.new_res_sales",
+   "evidence": "Sales of new single-family houses in October 2026 were at a seasonally-adjusted annual rate of 701,000",
+   "fetched_at": "2026-12-12T10:47:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "614,000 in Sept, change not significant",
+   "type": "SOURCED",
+   "value": 614000,
+   "unit": "homes/yr SAAR",
+   "period": "Sep 2026",
+   "source_id": "census.new_res_sales",
+   "evidence": "This is 14.2 percent (\u00b122.6 percent)* above the September 2026 rate of 614,000",
+   "fetched_at": "2026-12-12T10:47:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "652,000 a year earlier, +/-23.0 pts, not significant",
+   "type": "SOURCED",
+   "value": 652000,
+   "unit": "homes/yr SAAR",
+   "period": "Oct 2025",
+   "source_id": "census.new_res_sales",
+   "evidence": "is 7.5 percent (\u00b123.0 percent)* above the October 2025 rate of 652,000",
+   "fetched_at": "2026-12-12T10:47:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "8afbb1e109327b8006766601e8b3b3f1a57f03b8c104d7ab3f85704d1ebbf2e1"
+}

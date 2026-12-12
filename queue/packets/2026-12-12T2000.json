@@ -1,0 +1,72 @@
+{
+ "slot_id": "2026-12-12T20:00",
+ "platform": "facebook",
+ "tag": "MONEY",
+ "headline": "The yearly gift exclusion goes to $20,000 in 2027",
+ "big": "$20,000",
+ "label": "Annual exclusion for gifts, calendar year 2027",
+ "chips": [
+  "$19,000 in 2026",
+  "Max EITC 2027: $8,496"
+ ],
+ "meaning": "Both are 2027 numbers. Gifts made this month still fall under the $19,000 figure for 2026.",
+ "note": "",
+ "source": "Source: IRS, IR-2026-133, Nov 5, 2026",
+ "caption": "A note for next year's giving: the IRS says the annual exclusion for gifts rises to $20,000 for calendar year 2027, up from $19,000 in 2026. The same release puts the maximum Earned Income Tax Credit for 2027 at $8,496, for qualifying taxpayers with three or more qualifying children. Both are 2027 numbers, so gifts made this month still go by the 2026 figure.\n\nSource: IRS, IR-2026-133, Nov. 5, 2026.",
+ "first_comment": "Source: https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+ "originality_element": "timing caution (2026 vs 2027) + second figure from same release",
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS"
+ },
+ "id": "2026-12-12T2000",
+ "image": "queue/packets/2026-12-12T2000.png",
+ "rendered_from_claims": true,
+ "card_text": "The yearly gift exclusion goes to $20,000 in 2027 $20,000 Annual exclusion for gifts, calendar year 2027 Both are 2027 numbers. Gifts made this month still fall under the $19,000 figure for 2026.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "gift exclusion $20,000 (2027), $19,000 (2026)",
+   "type": "SOURCED",
+   "value": 20000,
+   "unit": "USD",
+   "period": "2027",
+   "source_id": "irs.newsroom",
+   "evidence": "For calendar year 2027, the annual exclusion for gifts increases to $20,000, up from $19,000 for calendar year 2026.",
+   "fetched_at": "2026-12-12T10:50:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "max EITC $8,496 (3+ children)",
+   "type": "SOURCED",
+   "value": 8496,
+   "unit": "USD",
+   "period": "TY2027",
+   "source_id": "irs.newsroom",
+   "evidence": "maximum Earned Income Tax Credit (EITC) amount is $8,496 for qualifying taxpayers who have three or more qualifying children",
+   "fetched_at": "2026-12-12T10:50:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "53fbb90662b3324248760e331070bfaed2881f79d00a377f1ae50cf81d5cb495"
+}

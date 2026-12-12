@@ -1,0 +1,534 @@
+{
+ "posts": [
+  {
+   "slot_id": "2026-12-12T07:30",
+   "platform": "facebook",
+   "tag": "HOUSING",
+   "headline": "New-home sales picked up in October",
+   "big": "701,000",
+   "label": "New single-family homes sold, annual pace, Oct 2026",
+   "chips": [
+    "614,000 in Sept 2026",
+    "652,000 in Oct 2025"
+   ],
+   "meaning": "Higher than both, but Census says neither change is statistically significant, so read it as a rough signal.",
+   "note": "",
+   "source": "Source: U.S. Census Bureau / HUD, Nov 25, 2026",
+   "caption": "New single-family homes sold at a seasonally adjusted annual pace of 701,000 in October, according to the Census Bureau and HUD. That's up from 614,000 in September and 652,000 a year earlier. Before reading too much into it, Census says neither change is statistically significant. The margin of error on the yearly change alone is about plus or minus 23 percentage points.\n\nSource: U.S. Census Bureau / HUD, New Residential Sales, Oct 2026.",
+   "first_comment": "Source: https://www.census.gov/construction/nrs/current/index.html",
+   "originality_element": "caution on significance + margin of error in plain words",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "701,000 annual rate",
+     "type": "SOURCED",
+     "value": 701000,
+     "unit": "homes/yr SAAR",
+     "period": "Oct 2026",
+     "source_id": "census.new_res_sales",
+     "evidence": "Sales of new single-family houses in October 2026 were at a seasonally-adjusted annual rate of 701,000",
+     "fetched_at": "2026-12-12T10:47:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "614,000 in Sept, change not significant",
+     "type": "SOURCED",
+     "value": 614000,
+     "unit": "homes/yr SAAR",
+     "period": "Sep 2026",
+     "source_id": "census.new_res_sales",
+     "evidence": "This is 14.2 percent (±22.6 percent)* above the September 2026 rate of 614,000",
+     "fetched_at": "2026-12-12T10:47:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "652,000 a year earlier, +/-23.0 pts, not significant",
+     "type": "SOURCED",
+     "value": 652000,
+     "unit": "homes/yr SAAR",
+     "period": "Oct 2025",
+     "source_id": "census.new_res_sales",
+     "evidence": "is 7.5 percent (±23.0 percent)* above the October 2025 rate of 652,000",
+     "fetched_at": "2026-12-12T10:47:00+00:00",
+     "status": "final"
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS"
+   }
+  },
+  {
+   "slot_id": "2026-12-12T10:00",
+   "platform": "facebook",
+   "tag": "MONEY",
+   "headline": "Grocery prices are up 3.1% from a year ago",
+   "big": "+3.1%",
+   "label": "Food at home, 12 months to Nov 2026",
+   "chips": [
+    "+0.6% in November alone",
+    "Eating out: +3.9%"
+   ],
+   "meaning": "Example: a grocery bill of $800 a month a year ago would be about $24.80 higher now at that pace.",
+   "note": "Hypothetical household; your costs depend on what you buy.",
+   "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+   "caption": "Grocery prices rose 0.6% in November and are up 3.1% from a year ago, the Bureau of Labor Statistics says. Eating out went up faster, 3.9% over the year. In dollars, a household whose groceries ran $800 a month a year ago would be paying about $24.80 more for the same cart now. Are you feeling it more at the store or at restaurants?\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+   "first_comment": "Source: https://www.bls.gov/news.release/cpi.nr0.htm",
+   "originality_element": "grocery vs restaurant comparison + hypothetical dollar impact",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "food at home +0.6% m/m",
+     "type": "SOURCED",
+     "value": 0.6,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "The food at home index increased 0.6 percent over the month.",
+     "fetched_at": "2026-12-12T10:50:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "food at home +3.1% y/y",
+     "type": "SOURCED",
+     "value": 3.1,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "The food at home index rose 3.1 percent over the 12 months ending in November.",
+     "fetched_at": "2026-12-12T10:50:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "food away from home +3.9% y/y",
+     "type": "SOURCED",
+     "value": 3.9,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "The food away from home index rose 3.9 percent over the last year.",
+     "fetched_at": "2026-12-12T10:50:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c4",
+     "text": "$800/month grocery bill",
+     "type": "HYPOTHETICAL",
+     "value": 800,
+     "unit": "USD",
+     "assumptions": "Hypothetical household spending $800 a month on groceries a year ago, same items"
+    },
+    {
+     "id": "c5",
+     "text": "$24.80 more a month",
+     "type": "DERIVED",
+     "value": 24.8,
+     "inputs": [
+      "c2",
+      "c4"
+     ],
+     "formula": "wallet.pct_of(800,3.1)"
+    }
+   ],
+   "recompute": [
+    {
+     "fn": "pct_of",
+     "args": [
+      800,
+      3.1
+     ],
+     "expect": 24.8
+    }
+   ],
+   "question": true,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS",
+    "c5": "PASS"
+   }
+  },
+  {
+   "slot_id": "2026-12-12T12:30",
+   "platform": "facebook",
+   "tag": "HOUSING",
+   "headline": "Home electricity prices are up 3.7% in a year",
+   "big": "+3.7%",
+   "label": "Electricity prices, 12 months to Nov 2026",
+   "chips": [
+    "+0.7% in November",
+    "Utility gas: +3.5%"
+   ],
+   "meaning": "On $1,800 a year of power ($150 a month), that pace adds about $66.60 a year for the same usage.",
+   "note": "Hypothetical household; bills vary by utility and usage.",
+   "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+   "caption": "Electricity prices went up 0.7% in November and are 3.7% higher than a year ago, according to the Bureau of Labor Statistics. Utility gas service is up 3.5% over the same stretch. Going into winter, that adds up: a home spending $150 a month on power, about $1,800 a year, would pay roughly $66.60 more a year at that rate for the same usage. Real bills depend on your utility and how much you use.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+   "first_comment": "Source: https://www.bls.gov/news.release/cpi.nr0.htm",
+   "originality_element": "annualized dollar impact on a home energy bill",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "electricity +0.7% m/m",
+     "type": "SOURCED",
+     "value": 0.7,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "In contrast, the electricity index increased 0.7 percent in November.",
+     "fetched_at": "2026-12-12T10:50:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "electricity +3.7% y/y",
+     "type": "SOURCED",
+     "value": 3.7,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table A row 'Electricity': 0.6 | -1.0 | 0.1 | -0.2 | 0.2 | 0.9 | 0.7 | 3.7 (last column = unadjusted 12-mos. ended Nov 2026); text: 'the electricity index rose 3.7 percent'",
+     "fetched_at": "2026-12-12T11:00:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "utility (piped) gas +3.5% y/y",
+     "type": "SOURCED",
+     "value": 3.5,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table A row 'Utility (piped) gas service': -0.5 | 0.5 | 0.7 | -1.1 | -0.3 | -0.8 | -1.7 | 3.5 (last column = unadjusted 12-mos. ended Nov 2026)",
+     "fetched_at": "2026-12-12T10:50:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c4",
+     "text": "$150/month electric spending",
+     "type": "HYPOTHETICAL",
+     "value": 150,
+     "unit": "USD",
+     "assumptions": "Hypothetical home spending $150 a month ($1,800 a year) on electricity, same usage"
+    },
+    {
+     "id": "c5",
+     "text": "$1,800 a year",
+     "type": "DERIVED",
+     "value": 1800,
+     "inputs": [
+      "c4"
+     ],
+     "formula": "150*12"
+    },
+    {
+     "id": "c6",
+     "text": "$66.60 more a year",
+     "type": "DERIVED",
+     "value": 66.6,
+     "inputs": [
+      "c2",
+      "c5"
+     ],
+     "formula": "wallet.pct_of(1800,3.7)"
+    }
+   ],
+   "recompute": [
+    {
+     "fn": "pct_of",
+     "args": [
+      1800,
+      3.7
+     ],
+     "expect": 66.6
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS",
+    "c5": "PASS",
+    "c6": "PASS"
+   }
+  },
+  {
+   "slot_id": "2026-12-12T15:00",
+   "platform": "facebook",
+   "tag": "EXPLAINER",
+   "headline": "Working while collecting Social Security early: the 2027 limit",
+   "big": "$25,560",
+   "label": "2027 earnings limit before full retirement age",
+   "chips": [
+    "$1 withheld per $2 over",
+    "Year you reach FRA: $67,920"
+   ],
+   "meaning": "Example: earn $35,560 in 2027. That's $10,000 over the limit, so $5,000 in benefits would be withheld.",
+   "note": "Hypothetical earnings, for illustration only.",
+   "source": "Source: Social Security Administration, 2027 COLA Fact Sheet",
+   "caption": "If you claim Social Security before full retirement age and keep working, there's an earnings limit. For 2027 it's $25,560, up from $24,480, the Social Security Administration says. Above it, $1 in benefits is withheld for every $2 you earn. Say you earn $35,560 next year: that's $10,000 over, so $5,000 would be withheld. In the year you reach full retirement age, the limit is $67,920 and it's $1 for every $3.\n\nSource: Social Security Administration, 2027 COLA Fact Sheet.",
+   "first_comment": "Source: https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "originality_element": "worked example of the withholding rule",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "2027 limit $25,560",
+     "type": "SOURCED",
+     "value": 25560,
+     "unit": "USD/yr",
+     "period": "2027",
+     "source_id": "ssa.press",
+     "evidence": "Under full retirement age: 2027 $25,560/yr. ($2,130/mo.)",
+     "fetched_at": "2026-12-12T10:50:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "2026 limit $24,480",
+     "type": "SOURCED",
+     "value": 24480,
+     "unit": "USD/yr",
+     "period": "2026",
+     "source_id": "ssa.press",
+     "evidence": "Under full retirement age: 2026 $24,480/yr. ($2,040/mo.)",
+     "fetched_at": "2026-12-12T10:50:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "$1 per $2 over",
+     "type": "SOURCED",
+     "value": 2,
+     "unit": "USD",
+     "period": "2027",
+     "source_id": "ssa.press",
+     "evidence": "One dollar in benefits will be withheld for every $2 in earnings above the limit.",
+     "fetched_at": "2026-12-12T10:50:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c4",
+     "text": "FRA-year limit $67,920, $1 per $3",
+     "type": "SOURCED",
+     "value": 67920,
+     "unit": "USD/yr",
+     "period": "2027",
+     "source_id": "ssa.press",
+     "evidence": "The year an individual reaches full retirement age: 2027 $67,920/yr. ($5,660/mo.) ... One dollar in benefits will be withheld for every $3 in earnings above the limit.",
+     "fetched_at": "2026-12-12T10:50:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c5",
+     "text": "earn $35,560",
+     "type": "HYPOTHETICAL",
+     "value": 35560,
+     "unit": "USD",
+     "assumptions": "Hypothetical worker under full retirement age all of 2027 earning $35,560"
+    },
+    {
+     "id": "c6",
+     "text": "$10,000 over",
+     "type": "DERIVED",
+     "value": 10000,
+     "inputs": [
+      "c1",
+      "c5"
+     ],
+     "formula": "35560-25560"
+    },
+    {
+     "id": "c7",
+     "text": "$5,000 withheld",
+     "type": "DERIVED",
+     "value": 5000,
+     "inputs": [
+      "c3",
+      "c6"
+     ],
+     "formula": "wallet.pct_of(10000,50)"
+    }
+   ],
+   "recompute": [
+    {
+     "fn": "pct_of",
+     "args": [
+      10000,
+      50
+     ],
+     "expect": 5000
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS",
+    "c5": "PASS",
+    "c6": "PASS",
+    "c7": "PASS"
+   }
+  },
+  {
+   "slot_id": "2026-12-12T17:30",
+   "platform": "facebook",
+   "tag": "MONEY",
+   "headline": "Social Security tax will reach more pay in 2027",
+   "big": "$192,300",
+   "label": "Most earnings taxed for Social Security, 2027",
+   "bars": [
+    [
+     "2026",
+     184500
+    ],
+    [
+     "2027",
+     192300
+    ]
+   ],
+   "bar_fmt": "money_plain",
+   "meaning": "The cap rises $7,800. At the 6.2% employee rate, that's up to $483.60 more for people earning at least the new cap.",
+   "note": "",
+   "source": "Source: Social Security Administration, 2027 COLA Fact Sheet",
+   "chart_source": "ssa.press",
+   "caption": "The most pay that can be taxed for Social Security goes to $192,300 in 2027, up from $184,500 this year, per the Social Security Administration. Employees pay 6.2% on wages up to that cap. So someone earning $192,300 or more would see up to $483.60 more taken out over the year. If you earn under $184,500, this change doesn't affect your Social Security tax.\n\nSource: Social Security Administration, 2027 COLA Fact Sheet.",
+   "first_comment": "Source: https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "originality_element": "chart + dollar impact of the cap change + who is not affected",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "2027 max taxable $192,300",
+     "type": "SOURCED",
+     "value": 192300,
+     "unit": "USD",
+     "period": "2027",
+     "source_id": "ssa.press",
+     "evidence": "Maximum Taxable Earnings, Social Security (OASDI only): 2027 $192,300",
+     "fetched_at": "2026-12-12T10:50:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "2026 max taxable $184,500",
+     "type": "SOURCED",
+     "value": 184500,
+     "unit": "USD",
+     "period": "2026",
+     "source_id": "ssa.press",
+     "evidence": "Maximum Taxable Earnings, Social Security (OASDI only): 2026 $184,500",
+     "fetched_at": "2026-12-12T10:50:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "6.2% employee OASDI",
+     "type": "SOURCED",
+     "value": 6.2,
+     "unit": "%",
+     "period": "2027",
+     "source_id": "ssa.press",
+     "evidence": "The Social Security portion (OASDI) is 6.2 percent on earnings up to the applicable taxable maximum amount",
+     "fetched_at": "2026-12-12T10:50:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c4",
+     "text": "cap up $7,800",
+     "type": "DERIVED",
+     "value": 7800,
+     "inputs": [
+      "c1",
+      "c2"
+     ],
+     "formula": "192300-184500"
+    },
+    {
+     "id": "c5",
+     "text": "up to $483.60 more",
+     "type": "DERIVED",
+     "value": 483.6,
+     "inputs": [
+      "c3",
+      "c4"
+     ],
+     "formula": "wallet.pct_of(7800,6.2)"
+    }
+   ],
+   "recompute": [
+    {
+     "fn": "pct_of",
+     "args": [
+      7800,
+      6.2
+     ],
+     "expect": 483.6
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS",
+    "c5": "PASS"
+   }
+  },
+  {
+   "slot_id": "2026-12-12T20:00",
+   "platform": "facebook",
+   "tag": "MONEY",
+   "headline": "The yearly gift exclusion goes to $20,000 in 2027",
+   "big": "$20,000",
+   "label": "Annual exclusion for gifts, calendar year 2027",
+   "chips": [
+    "$19,000 in 2026",
+    "Max EITC 2027: $8,496"
+   ],
+   "meaning": "Both are 2027 numbers. Gifts made this month still fall under the $19,000 figure for 2026.",
+   "note": "",
+   "source": "Source: IRS, IR-2026-133, Nov 5, 2026",
+   "caption": "A note for next year's giving: the IRS says the annual exclusion for gifts rises to $20,000 for calendar year 2027, up from $19,000 in 2026. The same release puts the maximum Earned Income Tax Credit for 2027 at $8,496, for qualifying taxpayers with three or more qualifying children. Both are 2027 numbers, so gifts made this month still go by the 2026 figure.\n\nSource: IRS, IR-2026-133, Nov. 5, 2026.",
+   "first_comment": "Source: https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+   "originality_element": "timing caution (2026 vs 2027) + second figure from same release",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "gift exclusion $20,000 (2027), $19,000 (2026)",
+     "type": "SOURCED",
+     "value": 20000,
+     "unit": "USD",
+     "period": "2027",
+     "source_id": "irs.newsroom",
+     "evidence": "For calendar year 2027, the annual exclusion for gifts increases to $20,000, up from $19,000 for calendar year 2026.",
+     "fetched_at": "2026-12-12T10:50:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "max EITC $8,496 (3+ children)",
+     "type": "SOURCED",
+     "value": 8496,
+     "unit": "USD",
+     "period": "TY2027",
+     "source_id": "irs.newsroom",
+     "evidence": "maximum Earned Income Tax Credit (EITC) amount is $8,496 for qualifying taxpayers who have three or more qualifying children",
+     "fetched_at": "2026-12-12T10:50:00+00:00",
+     "status": "final"
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS"
+   }
+  }
+ ]
+}

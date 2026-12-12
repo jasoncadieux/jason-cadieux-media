@@ -1,0 +1,151 @@
+{
+ "slot_id": "2026-12-12T12:30",
+ "platform": "facebook",
+ "tag": "HOUSING",
+ "headline": "Home electricity prices are up 3.7% in a year",
+ "big": "+3.7%",
+ "label": "Electricity prices, 12 months to Nov 2026",
+ "chips": [
+  "+0.7% in November",
+  "Utility gas: +3.5%"
+ ],
+ "meaning": "On $1,800 a year of power ($150 a month), that pace adds about $66.60 a year for the same usage.",
+ "note": "Hypothetical household; bills vary by utility and usage.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "Electricity prices went up 0.7% in November and are 3.7% higher than a year ago, according to the Bureau of Labor Statistics. Utility gas service is up 3.5% over the same stretch. Going into winter, that adds up: a home spending $150 a month on power, about $1,800 a year, would pay roughly $66.60 more a year at that rate for the same usage. Real bills depend on your utility and how much you use.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.nr0.htm",
+ "originality_element": "annualized dollar impact on a home energy bill",
+ "recompute": [
+  {
+   "fn": "pct_of",
+   "args": [
+    1800,
+    3.7
+   ],
+   "expect": 66.6
+  }
+ ],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "c4": "PASS",
+  "c5": "PASS",
+  "c6": "PASS"
+ },
+ "id": "2026-12-12T1230",
+ "image": "queue/packets/2026-12-12T1230.png",
+ "rendered_from_claims": true,
+ "card_text": "Home electricity prices are up 3.7% in a year +3.7% Electricity prices, 12 months to Nov 2026 On $1,800 a year of power ($150 a month), that pace adds about $66.60 a year for the same usage.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "electricity +0.7% m/m",
+   "type": "SOURCED",
+   "value": 0.7,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "In contrast, the electricity index increased 0.7 percent in November.",
+   "fetched_at": "2026-12-12T10:50:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "electricity +3.7% y/y",
+   "type": "SOURCED",
+   "value": 3.7,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table A row 'Electricity': 0.6 | -1.0 | 0.1 | -0.2 | 0.2 | 0.9 | 0.7 | 3.7 (last column = unadjusted 12-mos. ended Nov 2026); text: 'the electricity index rose 3.7 percent'",
+   "fetched_at": "2026-12-12T11:00:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "utility (piped) gas +3.5% y/y",
+   "type": "SOURCED",
+   "value": 3.5,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table A row 'Utility (piped) gas service': -0.5 | 0.5 | 0.7 | -1.1 | -0.3 | -0.8 | -1.7 | 3.5 (last column = unadjusted 12-mos. ended Nov 2026)",
+   "fetched_at": "2026-12-12T10:50:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c4",
+   "text": "$150/month electric spending",
+   "type": "HYPOTHETICAL",
+   "value": 150,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [],
+   "formula": "",
+   "assumptions": "Hypothetical home spending $150 a month ($1,800 a year) on electricity, same usage"
+  },
+  {
+   "id": "c5",
+   "text": "$1,800 a year",
+   "type": "DERIVED",
+   "value": 1800,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c4"
+   ],
+   "formula": "150*12",
+   "assumptions": ""
+  },
+  {
+   "id": "c6",
+   "text": "$66.60 more a year",
+   "type": "DERIVED",
+   "value": 66.6,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c2",
+    "c5"
+   ],
+   "formula": "wallet.pct_of(1800,3.7)",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "9ec44e5c206767d785afd4446f71b88ab82681acc0f59a5bf33585fe7f811d3b"
+}

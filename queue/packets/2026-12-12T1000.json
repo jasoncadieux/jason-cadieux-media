@@ -1,0 +1,133 @@
+{
+ "slot_id": "2026-12-12T10:00",
+ "platform": "facebook",
+ "tag": "MONEY",
+ "headline": "Grocery prices are up 3.1% from a year ago",
+ "big": "+3.1%",
+ "label": "Food at home, 12 months to Nov 2026",
+ "chips": [
+  "+0.6% in November alone",
+  "Eating out: +3.9%"
+ ],
+ "meaning": "Example: a grocery bill of $800 a month a year ago would be about $24.80 higher now at that pace.",
+ "note": "Hypothetical household; your costs depend on what you buy.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "Grocery prices rose 0.6% in November and are up 3.1% from a year ago, the Bureau of Labor Statistics says. Eating out went up faster, 3.9% over the year. In dollars, a household whose groceries ran $800 a month a year ago would be paying about $24.80 more for the same cart now. Are you feeling it more at the store or at restaurants?\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.nr0.htm",
+ "originality_element": "grocery vs restaurant comparison + hypothetical dollar impact",
+ "recompute": [
+  {
+   "fn": "pct_of",
+   "args": [
+    800,
+    3.1
+   ],
+   "expect": 24.8
+  }
+ ],
+ "question": true,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "c4": "PASS",
+  "c5": "PASS"
+ },
+ "id": "2026-12-12T1000",
+ "image": "queue/packets/2026-12-12T1000.png",
+ "rendered_from_claims": true,
+ "card_text": "Grocery prices are up 3.1% from a year ago +3.1% Food at home, 12 months to Nov 2026 Example: a grocery bill of $800 a month a year ago would be about $24.80 higher now at that pace.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "food at home +0.6% m/m",
+   "type": "SOURCED",
+   "value": 0.6,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "The food at home index increased 0.6 percent over the month.",
+   "fetched_at": "2026-12-12T10:50:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "food at home +3.1% y/y",
+   "type": "SOURCED",
+   "value": 3.1,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "The food at home index rose 3.1 percent over the 12 months ending in November.",
+   "fetched_at": "2026-12-12T10:50:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "food away from home +3.9% y/y",
+   "type": "SOURCED",
+   "value": 3.9,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "The food away from home index rose 3.9 percent over the last year.",
+   "fetched_at": "2026-12-12T10:50:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c4",
+   "text": "$800/month grocery bill",
+   "type": "HYPOTHETICAL",
+   "value": 800,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [],
+   "formula": "",
+   "assumptions": "Hypothetical household spending $800 a month on groceries a year ago, same items"
+  },
+  {
+   "id": "c5",
+   "text": "$24.80 more a month",
+   "type": "DERIVED",
+   "value": 24.8,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c2",
+    "c4"
+   ],
+   "formula": "wallet.pct_of(800,3.1)",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "538a757d6f2eedbf18a0d39251dde3002d2f91ebcb7d9dbeadb04d906826132c"
+}
