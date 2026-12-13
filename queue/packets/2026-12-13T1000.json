@@ -1,0 +1,136 @@
+{
+ "slot_id": "2026-12-13T10:00",
+ "platform": "facebook",
+ "tag": "MONEY",
+ "headline": "Airfares are up 29.7% from a year ago",
+ "big": "+29.7%",
+ "label": "Airline fares, 12 months to Nov 2026",
+ "chips": [
+  "Unchanged in November",
+  "Example: $400 ticket now about $518.80"
+ ],
+ "meaning": "A round trip that cost $400 a year ago would run about $118.80 more at that pace.",
+ "note": "Hypothetical ticket; fares vary by route and date.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "Flying home for the holidays costs more this year. Airline fares didn't move in November, but they're 29.7% higher than a year ago, the Bureau of Labor Statistics says. So a round trip that cost $400 a year ago would be about $518.80 now at that pace. Your route and dates will make a big difference. Are you flying this year or driving?\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.nr0.htm",
+ "originality_element": "holiday travel angle + hypothetical ticket math",
+ "recompute": [
+  {
+   "fn": "pct_of",
+   "args": [
+    400,
+    29.7
+   ],
+   "expect": 118.8
+  }
+ ],
+ "question": true,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "c4": "PASS",
+  "c5": "PASS"
+ },
+ "id": "2026-12-13T1000",
+ "image": "queue/packets/2026-12-13T1000.png",
+ "rendered_from_claims": true,
+ "card_text": "Airfares are up 29.7% from a year ago +29.7% Airline fares, 12 months to Nov 2026 A round trip that cost $400 a year ago would run about $118.80 more at that pace.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "airline fares +29.7% y/y",
+   "type": "SOURCED",
+   "value": 29.7,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "airline fares (+29.7 percent)",
+   "fetched_at": "2026-12-13T10:48:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "airline fares unchanged Nov",
+   "type": "SOURCED",
+   "value": 0,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "The index for airline fares was unchanged in November.",
+   "fetched_at": "2026-12-13T10:48:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "$400 round trip a year ago",
+   "type": "HYPOTHETICAL",
+   "value": 400,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [],
+   "formula": "",
+   "assumptions": "Hypothetical round-trip ticket that cost $400 a year ago"
+  },
+  {
+   "id": "c4",
+   "text": "$118.80 more",
+   "type": "DERIVED",
+   "value": 118.8,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "c3"
+   ],
+   "formula": "wallet.pct_of(400,29.7)",
+   "assumptions": ""
+  },
+  {
+   "id": "c5",
+   "text": "about $518.80",
+   "type": "DERIVED",
+   "value": 518.8,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c3",
+    "c4"
+   ],
+   "formula": "400+118.80",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "FAIL",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": false
+ },
+ "status": "REJECTED",
+ "content_hash": "c9e7a06f16b716b7d71fd9dacd8da3cc38c304444834811f7a8a27b97fb5580f"
+}

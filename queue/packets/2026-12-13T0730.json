@@ -1,0 +1,133 @@
+{
+ "slot_id": "2026-12-13T07:30",
+ "platform": "facebook",
+ "tag": "HOUSING",
+ "headline": "Heating oil costs a lot more than a year ago",
+ "big": "+51.9%",
+ "label": "Fuel oil prices, 12 months to Nov 2026",
+ "chips": [
+  "-12.0% in November alone",
+  "Energy overall: -4.6% in Nov"
+ ],
+ "meaning": "Example: a home that spent $2,000 on fuel oil a year ago would pay about $1,038 more for the same amount at that 12-month change.",
+ "note": "Hypothetical household; your bill depends on usage and when you fill up.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "If your house heats with oil, this one's for you. Fuel oil prices are up 51.9% from a year ago, according to the Bureau of Labor Statistics, and that's even after a 12.0% drop in November. To put it in dollars, a home that spent $2,000 on fuel oil a year ago would pay about $1,038 more for the same amount now at that rate. What you actually pay depends on how much you burn and when you fill the tank.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.nr0.htm",
+ "originality_element": "12-month vs one-month change + hypothetical winter dollar impact",
+ "recompute": [
+  {
+   "fn": "pct_of",
+   "args": [
+    2000,
+    51.9
+   ],
+   "expect": 1038
+  }
+ ],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "c4": "PASS",
+  "c5": "PASS"
+ },
+ "id": "2026-12-13T0730",
+ "image": "queue/packets/2026-12-13T0730.png",
+ "rendered_from_claims": true,
+ "card_text": "Heating oil costs a lot more than a year ago +51.9% Fuel oil prices, 12 months to Nov 2026 Example: a home that spent $2,000 on fuel oil a year ago would pay about $1,038 more for the same amount at that 12-month change.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "fuel oil +51.9% y/y",
+   "type": "SOURCED",
+   "value": 51.9,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table A, Fuel oil: 3.8, -9.2, -1.7, 10.1, 15.3, 2.0, -12.0; unadjusted 12-mos. ended Nov 2026: 51.9",
+   "fetched_at": "2026-12-13T10:48:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "fuel oil -12.0% m/m",
+   "type": "SOURCED",
+   "value": -12.0,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table A, Fuel oil, seasonally adjusted change Nov 2026: -12.0",
+   "fetched_at": "2026-12-13T10:48:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "energy -4.6% m/m",
+   "type": "SOURCED",
+   "value": -4.6,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "The energy index declined 4.6 percent over the month following a 0.7-percent increase in October.",
+   "fetched_at": "2026-12-13T10:48:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c4",
+   "text": "$2,000 fuel oil a year ago",
+   "type": "HYPOTHETICAL",
+   "value": 2000,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [],
+   "formula": "",
+   "assumptions": "Hypothetical household that spent $2,000 on fuel oil a year ago, same quantity now"
+  },
+  {
+   "id": "c5",
+   "text": "about $1,038 more",
+   "type": "DERIVED",
+   "value": 1038,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "c4"
+   ],
+   "formula": "wallet.pct_of(2000,51.9)",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "FAIL",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": false
+ },
+ "status": "REJECTED",
+ "content_hash": "6b6596fc77123a2c1022d2a49ec2be3dce8be0f4cc758216ab1dbc57b1a447f2"
+}

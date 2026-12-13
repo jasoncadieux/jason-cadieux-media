@@ -1,0 +1,562 @@
+{
+ "posts": [
+  {
+   "slot_id": "2026-12-13T07:30",
+   "platform": "facebook",
+   "tag": "HOUSING",
+   "headline": "Heating oil costs a lot more than a year ago",
+   "big": "+51.9%",
+   "label": "Fuel oil prices, 12 months to Nov 2026",
+   "chips": [
+    "-12.0% in November alone",
+    "Energy overall: -4.6% in Nov"
+   ],
+   "meaning": "Example: a home that spent $2,000 on fuel oil a year ago would pay about $1,038 more for the same amount at that 12-month change.",
+   "note": "Hypothetical household; your bill depends on usage and when you fill up.",
+   "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+   "caption": "If your house heats with oil, this one's for you. Fuel oil prices are up 51.9% from a year ago, according to the Bureau of Labor Statistics, and that's even after a 12.0% drop in November. To put it in dollars, a home that spent $2,000 on fuel oil a year ago would pay about $1,038 more for the same amount now at that rate. What you actually pay depends on how much you burn and when you fill the tank.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+   "first_comment": "Source: https://www.bls.gov/news.release/cpi.nr0.htm",
+   "originality_element": "12-month vs one-month change + hypothetical winter dollar impact",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "fuel oil +51.9% y/y",
+     "type": "SOURCED",
+     "value": 51.9,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table A, Fuel oil: 3.8, -9.2, -1.7, 10.1, 15.3, 2.0, -12.0; unadjusted 12-mos. ended Nov 2026: 51.9",
+     "fetched_at": "2026-12-13T10:48:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "fuel oil -12.0% m/m",
+     "type": "SOURCED",
+     "value": -12.0,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table A, Fuel oil, seasonally adjusted change Nov 2026: -12.0",
+     "fetched_at": "2026-12-13T10:48:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "energy -4.6% m/m",
+     "type": "SOURCED",
+     "value": -4.6,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "The energy index declined 4.6 percent over the month following a 0.7-percent increase in October.",
+     "fetched_at": "2026-12-13T10:48:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c4",
+     "text": "$2,000 fuel oil a year ago",
+     "type": "HYPOTHETICAL",
+     "value": 2000,
+     "unit": "USD",
+     "assumptions": "Hypothetical household that spent $2,000 on fuel oil a year ago, same quantity now"
+    },
+    {
+     "id": "c5",
+     "text": "about $1,038 more",
+     "type": "DERIVED",
+     "value": 1038,
+     "inputs": [
+      "c1",
+      "c4"
+     ],
+     "formula": "wallet.pct_of(2000,51.9)"
+    }
+   ],
+   "recompute": [
+    {
+     "fn": "pct_of",
+     "args": [
+      2000,
+      51.9
+     ],
+     "expect": 1038
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS",
+    "c5": "PASS"
+   }
+  },
+  {
+   "slot_id": "2026-12-13T10:00",
+   "platform": "facebook",
+   "tag": "MONEY",
+   "headline": "Airfares are up 29.7% from a year ago",
+   "big": "+29.7%",
+   "label": "Airline fares, 12 months to Nov 2026",
+   "chips": [
+    "Unchanged in November",
+    "Example: $400 ticket now about $518.80"
+   ],
+   "meaning": "A round trip that cost $400 a year ago would run about $118.80 more at that pace.",
+   "note": "Hypothetical ticket; fares vary by route and date.",
+   "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+   "caption": "Flying home for the holidays costs more this year. Airline fares didn't move in November, but they're 29.7% higher than a year ago, the Bureau of Labor Statistics says. So a round trip that cost $400 a year ago would be about $518.80 now at that pace. Your route and dates will make a big difference. Are you flying this year or driving?\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+   "first_comment": "Source: https://www.bls.gov/news.release/cpi.nr0.htm",
+   "originality_element": "holiday travel angle + hypothetical ticket math",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "airline fares +29.7% y/y",
+     "type": "SOURCED",
+     "value": 29.7,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "airline fares (+29.7 percent)",
+     "fetched_at": "2026-12-13T10:48:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "airline fares unchanged Nov",
+     "type": "SOURCED",
+     "value": 0,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "The index for airline fares was unchanged in November.",
+     "fetched_at": "2026-12-13T10:48:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "$400 round trip a year ago",
+     "type": "HYPOTHETICAL",
+     "value": 400,
+     "unit": "USD",
+     "assumptions": "Hypothetical round-trip ticket that cost $400 a year ago"
+    },
+    {
+     "id": "c4",
+     "text": "$118.80 more",
+     "type": "DERIVED",
+     "value": 118.8,
+     "inputs": [
+      "c1",
+      "c3"
+     ],
+     "formula": "wallet.pct_of(400,29.7)"
+    },
+    {
+     "id": "c5",
+     "text": "about $518.80",
+     "type": "DERIVED",
+     "value": 518.8,
+     "inputs": [
+      "c3",
+      "c4"
+     ],
+     "formula": "400+118.80"
+    }
+   ],
+   "recompute": [
+    {
+     "fn": "pct_of",
+     "args": [
+      400,
+      29.7
+     ],
+     "expect": 118.8
+    }
+   ],
+   "question": true,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS",
+    "c5": "PASS"
+   }
+  },
+  {
+   "slot_id": "2026-12-13T12:30",
+   "platform": "facebook",
+   "tag": "HOUSING",
+   "headline": "Most new homes are selling in the South",
+   "big": "515,000",
+   "label": "New homes sold in the South, annual pace, Oct 2026",
+   "chips": [
+    "West: 94,000",
+    "Midwest: 77,000",
+    "Northeast: 15,000"
+   ],
+   "meaning": "That's about 73% of the 701,000 national pace. Regional numbers jump around a lot from month to month.",
+   "note": "",
+   "source": "Source: U.S. Census Bureau / HUD, Nov 25, 2026",
+   "caption": "Where are new homes actually selling? Mostly in the South. Of the 701,000 annual sales pace Census and HUD reported for October, 515,000 was in the South, about 73% of the total. The West came in at 94,000, the Midwest at 77,000 and the Northeast at just 15,000. These regional estimates are noisy, so one month is a snapshot, not a trend.\n\nSource: U.S. Census Bureau / HUD, New Residential Sales, Oct 2026.",
+   "first_comment": "Source: https://www.census.gov/construction/nrs/current/index.html",
+   "originality_element": "regional split of the national number + share of total",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "South 515,000",
+     "type": "SOURCED",
+     "value": 515000,
+     "unit": "homes/yr SAAR",
+     "period": "Oct 2026",
+     "source_id": "census.new_res_sales",
+     "evidence": "Table 1a, Sold during period, October (p): United States 701, Northeast 15, Midwest 77, South 515, West 94 (thousands, SAAR)",
+     "fetched_at": "2026-12-13T10:50:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "US 701,000",
+     "type": "SOURCED",
+     "value": 701000,
+     "unit": "homes/yr SAAR",
+     "period": "Oct 2026",
+     "source_id": "census.new_res_sales",
+     "evidence": "Sales of new single-family houses in October 2026 were at a seasonally-adjusted annual rate of 701,000",
+     "fetched_at": "2026-12-13T10:50:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "West 94,000",
+     "type": "SOURCED",
+     "value": 94000,
+     "unit": "homes/yr SAAR",
+     "period": "Oct 2026",
+     "source_id": "census.new_res_sales",
+     "evidence": "Table 1a, October (p): West 94 (thousands)",
+     "fetched_at": "2026-12-13T10:50:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c4",
+     "text": "Midwest 77,000",
+     "type": "SOURCED",
+     "value": 77000,
+     "unit": "homes/yr SAAR",
+     "period": "Oct 2026",
+     "source_id": "census.new_res_sales",
+     "evidence": "Table 1a, October (p): Midwest 77 (thousands)",
+     "fetched_at": "2026-12-13T10:50:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c5",
+     "text": "Northeast 15,000",
+     "type": "SOURCED",
+     "value": 15000,
+     "unit": "homes/yr SAAR",
+     "period": "Oct 2026",
+     "source_id": "census.new_res_sales",
+     "evidence": "Table 1a, October (p): Northeast 15 (thousands)",
+     "fetched_at": "2026-12-13T10:50:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c6",
+     "text": "about 73%",
+     "type": "DERIVED",
+     "value": 73.5,
+     "inputs": [
+      "c1",
+      "c2"
+     ],
+     "formula": "515000/701000*100 = 73.47"
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS",
+    "c5": "PASS",
+    "c6": "PASS"
+   }
+  },
+  {
+   "slot_id": "2026-12-13T15:00",
+   "platform": "facebook",
+   "tag": "EXPLAINER",
+   "headline": "What the IRS charges on unpaid tax starting Jan. 1",
+   "big": "8%",
+   "label": "IRS interest rate on individual underpayments, Q1 2027",
+   "chips": [
+    "Same 8% paid on overpayments",
+    "Compounded daily"
+   ],
+   "meaning": "Example: $2,000 left unpaid for a full year comes to about $160 in interest, a bit more with daily compounding.",
+   "note": "Hypothetical balance, for illustration only. Rates reset every quarter.",
+   "source": "Source: IRS, IR-2026-144, Nov. 24, 2026",
+   "caption": "Starting Jan. 1, the IRS interest rate on unpaid individual taxes goes up to 8% a year, compounded daily. It's the same 8% the IRS pays when it owes you money on an overpayment. The rate is reset every quarter, set at the federal short-term rate plus 3 points. Here's what that looks like: $2,000 left unpaid for a full year works out to about $160 at 8%, and a little more once the daily compounding kicks in.\n\nSource: IRS, IR-2026-144, Nov. 24, 2026.",
+   "first_comment": "Source: https://www.irs.gov/newsroom/interest-rates-increase-for-the-first-quarter-of-2027",
+   "originality_element": "plain-words formula + worked dollar example",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "8% underpayments, compounded daily",
+     "type": "SOURCED",
+     "value": 8,
+     "unit": "%/yr",
+     "period": "Q1 2027",
+     "source_id": "irs.newsroom",
+     "evidence": "For individuals, the rate for overpayments and underpayments will be 8% per year, compounded daily.",
+     "fetched_at": "2026-12-13T10:50:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "rates increase from Jan 1 2027",
+     "type": "SOURCED",
+     "value": 8,
+     "unit": "%/yr",
+     "period": "Q1 2027",
+     "source_id": "irs.newsroom",
+     "evidence": "interest rates will increase for the calendar quarter beginning January 1, 2027",
+     "fetched_at": "2026-12-13T10:50:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "short-term rate plus 3 points, set quarterly",
+     "type": "SOURCED",
+     "value": 3,
+     "unit": "pct points",
+     "period": "Q1 2027",
+     "source_id": "irs.newsroom",
+     "evidence": "the rate of interest is determined on a quarterly basis ... the overpayment and underpayment rate is the federal short-term rate plus 3 percentage points.",
+     "fetched_at": "2026-12-13T10:50:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c4",
+     "text": "$2,000 unpaid one year",
+     "type": "HYPOTHETICAL",
+     "value": 2000,
+     "unit": "USD",
+     "assumptions": "Hypothetical $2,000 individual tax balance unpaid for all of 2027 at a constant 8%"
+    },
+    {
+     "id": "c5",
+     "text": "about $160 before compounding",
+     "type": "DERIVED",
+     "value": 160,
+     "inputs": [
+      "c1",
+      "c4"
+     ],
+     "formula": "wallet.pct_of(2000,8)"
+    }
+   ],
+   "recompute": [
+    {
+     "fn": "pct_of",
+     "args": [
+      2000,
+      8
+     ],
+     "expect": 160
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS",
+    "c5": "PASS"
+   }
+  },
+  {
+   "slot_id": "2026-12-13T17:30",
+   "platform": "facebook",
+   "tag": "MONEY",
+   "headline": "The biggest Social Security check at full retirement age in 2027",
+   "big": "$4,188",
+   "label": "Maximum monthly benefit, worker retiring at full retirement age, 2027",
+   "bars": [
+    [
+     "2026",
+     4152
+    ],
+    [
+     "2027",
+     4188
+    ]
+   ],
+   "meaning": "Up $36 a month. The estimated average for all retired workers in January 2027 is $2,170, about half the maximum.",
+   "note": "",
+   "source": "Source: Social Security Administration, 2027 COLA Fact Sheet",
+   "chart_source": "ssa.press",
+   "caption": "The largest Social Security benefit for someone retiring at full retirement age goes to $4,188 a month in 2027, up from $4,152 this year, per the Social Security Administration. That's $36 more a month, or $432 over the year. The average check is much smaller: SSA's estimated average for all retired workers in January 2027 is $2,170, about half of it.\n\nSource: Social Security Administration, 2027 COLA Fact Sheet.",
+   "first_comment": "Source: https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "originality_element": "chart + maximum vs average comparison",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "2027 max $4,188/mo",
+     "type": "SOURCED",
+     "value": 4188,
+     "unit": "USD/mo",
+     "period": "2027",
+     "source_id": "ssa.press",
+     "evidence": "Maximum Social Security Benefit: Worker Retiring at Full Retirement Age | $4,152/mo. | $4,188/mo.",
+     "fetched_at": "2026-12-13T10:49:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "2026 max $4,152/mo",
+     "type": "SOURCED",
+     "value": 4152,
+     "unit": "USD/mo",
+     "period": "2026",
+     "source_id": "ssa.press",
+     "evidence": "Maximum Social Security Benefit: Worker Retiring at Full Retirement Age | $4,152/mo. | $4,188/mo.",
+     "fetched_at": "2026-12-13T10:49:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "avg retired worker $2,170 Jan 2027",
+     "type": "SOURCED",
+     "value": 2170,
+     "unit": "USD/mo",
+     "period": "Jan 2027",
+     "source_id": "ssa.press",
+     "evidence": "Estimated Average Monthly Social Security Benefits Payable in January 2027 ... All Retired Workers | $2,095 | $2,170 (After 3.6% COLA)",
+     "fetched_at": "2026-12-13T10:49:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c4",
+     "text": "$36 more",
+     "type": "DERIVED",
+     "value": 36,
+     "inputs": [
+      "c1",
+      "c2"
+     ],
+     "formula": "4188-4152"
+    },
+    {
+     "id": "c5",
+     "text": "$432 a year",
+     "type": "DERIVED",
+     "value": 432,
+     "inputs": [
+      "c4"
+     ],
+     "formula": "36*12"
+    },
+    {
+     "id": "c6",
+     "text": "about half",
+     "type": "DERIVED",
+     "value": 51.8,
+     "inputs": [
+      "c1",
+      "c3"
+     ],
+     "formula": "2170/4188*100 = 51.8"
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS",
+    "c5": "PASS",
+    "c6": "PASS"
+   }
+  },
+  {
+   "slot_id": "2026-12-13T20:00",
+   "platform": "facebook",
+   "tag": "MONEY",
+   "headline": "A charity deduction even if you don't itemize",
+   "big": "$1,000",
+   "label": "Cash gifts deductible without itemizing, starting tax year 2026",
+   "chips": [
+    "$2,000 married filing jointly",
+    "Cash only"
+   ],
+   "meaning": "Noncash gifts don't count, and neither does cash given to a donor-advised fund or a supporting organization.",
+   "note": "",
+   "source": "Source: IRS, IR-2026-135, Nov. 10, 2026",
+   "caption": "If you take the standard deduction, giving to charity can still lower your taxable income starting with tax year 2026. The IRS says people who don't itemize can deduct up to $1,000 of qualifying cash contributions, or $2,000 for married couples filing jointly. It's cash only. Donated goods don't count, and neither does cash put into a donor-advised fund or given to a supporting organization. The IRS also says to keep records like receipts, canceled checks or bank records.\n\nSource: IRS, IR-2026-135, Nov. 10, 2026.",
+   "first_comment": "Source: https://www.irs.gov/newsroom/irs-reminder-permanent-charitable-contribution-deduction-begins-for-returns-filed-next-year-for-taxpayers-who-do-not-itemize",
+   "originality_element": "what counts vs what doesn't, in plain words, timed for year-end giving",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "$1,000 non-itemizers",
+     "type": "SOURCED",
+     "value": 1000,
+     "unit": "USD",
+     "period": "tax year 2026",
+     "source_id": "irs.newsroom",
+     "evidence": "individuals who do not itemize may deduct up to $1,000 of qualifying cash contributions",
+     "fetched_at": "2026-12-13T10:51:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "$2,000 MFJ",
+     "type": "SOURCED",
+     "value": 2000,
+     "unit": "USD",
+     "period": "tax year 2026",
+     "source_id": "irs.newsroom",
+     "evidence": "or $2,000 for married taxpayers filing jointly. Beginning with tax year 2026",
+     "fetched_at": "2026-12-13T10:51:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "cash only; DAF and supporting orgs excluded",
+     "type": "SOURCED",
+     "value": 0,
+     "unit": "rule",
+     "period": "tax year 2026",
+     "source_id": "irs.newsroom",
+     "evidence": "Only qualifying cash contributions are eligible for this deduction. Noncash contributions do not qualify. Cash contributions made either to supporting organizations or to establish or maintain a donor advised fund do not qualify.",
+     "fetched_at": "2026-12-13T10:51:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c4",
+     "text": "keep records",
+     "type": "SOURCED",
+     "value": 0,
+     "unit": "rule",
+     "period": "tax year 2026",
+     "source_id": "irs.newsroom",
+     "evidence": "Taxpayers should keep records of qualifying contributions, such as receipts, canceled checks, bank records",
+     "fetched_at": "2026-12-13T10:51:00+00:00",
+     "status": "final"
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS"
+   }
+  }
+ ]
+}

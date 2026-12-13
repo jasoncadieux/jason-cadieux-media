@@ -1,0 +1,151 @@
+{
+ "slot_id": "2026-12-13T17:30",
+ "platform": "facebook",
+ "tag": "MONEY",
+ "headline": "The biggest Social Security check at full retirement age in 2027",
+ "big": "$4,188",
+ "label": "Maximum monthly benefit, worker retiring at full retirement age, 2027",
+ "bars": [
+  [
+   "2026",
+   4152
+  ],
+  [
+   "2027",
+   4188
+  ]
+ ],
+ "meaning": "Up $36 a month. The estimated average for all retired workers in January 2027 is $2,170, about half the maximum.",
+ "note": "",
+ "source": "Source: Social Security Administration, 2027 COLA Fact Sheet",
+ "chart_source": "ssa.press",
+ "caption": "The largest Social Security benefit for someone retiring at full retirement age goes to $4,188 a month in 2027, up from $4,152 this year, per the Social Security Administration. That's $36 more a month, or $432 over the year. The average check is much smaller: SSA's estimated average for all retired workers in January 2027 is $2,170, about half of it.\n\nSource: Social Security Administration, 2027 COLA Fact Sheet.",
+ "first_comment": "Source: https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+ "originality_element": "chart + maximum vs average comparison",
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "c4": "PASS",
+  "c5": "PASS",
+  "c6": "PASS"
+ },
+ "id": "2026-12-13T1730",
+ "image": "queue/packets/2026-12-13T1730.png",
+ "rendered_from_claims": true,
+ "card_text": "The biggest Social Security check at full retirement age in 2027 $4,188 Maximum monthly benefit, worker retiring at full retirement age, 2027 Up $36 a month. The estimated average for all retired workers in January 2027 is $2,170, about half the maximum.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "2027 max $4,188/mo",
+   "type": "SOURCED",
+   "value": 4188,
+   "unit": "USD/mo",
+   "period": "2027",
+   "source_id": "ssa.press",
+   "evidence": "Maximum Social Security Benefit: Worker Retiring at Full Retirement Age | $4,152/mo. | $4,188/mo.",
+   "fetched_at": "2026-12-13T10:49:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "2026 max $4,152/mo",
+   "type": "SOURCED",
+   "value": 4152,
+   "unit": "USD/mo",
+   "period": "2026",
+   "source_id": "ssa.press",
+   "evidence": "Maximum Social Security Benefit: Worker Retiring at Full Retirement Age | $4,152/mo. | $4,188/mo.",
+   "fetched_at": "2026-12-13T10:49:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "avg retired worker $2,170 Jan 2027",
+   "type": "SOURCED",
+   "value": 2170,
+   "unit": "USD/mo",
+   "period": "Jan 2027",
+   "source_id": "ssa.press",
+   "evidence": "Estimated Average Monthly Social Security Benefits Payable in January 2027 ... All Retired Workers | $2,095 | $2,170 (After 3.6% COLA)",
+   "fetched_at": "2026-12-13T10:49:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c4",
+   "text": "$36 more",
+   "type": "DERIVED",
+   "value": 36,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "c2"
+   ],
+   "formula": "4188-4152",
+   "assumptions": ""
+  },
+  {
+   "id": "c5",
+   "text": "$432 a year",
+   "type": "DERIVED",
+   "value": 432,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c4"
+   ],
+   "formula": "36*12",
+   "assumptions": ""
+  },
+  {
+   "id": "c6",
+   "text": "about half",
+   "type": "DERIVED",
+   "value": 51.8,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "c3"
+   ],
+   "formula": "2170/4188*100 = 51.8",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "FAIL",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": false
+ },
+ "status": "REJECTED",
+ "content_hash": "9dcd9453d415f521cc46dd883677d2270ba431ee243d17128db01e223d08d536"
+}

@@ -1,0 +1,133 @@
+{
+ "slot_id": "2026-12-13T15:00",
+ "platform": "facebook",
+ "tag": "EXPLAINER",
+ "headline": "What the IRS charges on unpaid tax starting Jan. 1",
+ "big": "8%",
+ "label": "IRS interest rate on individual underpayments, Q1 2027",
+ "chips": [
+  "Same 8% paid on overpayments",
+  "Compounded daily"
+ ],
+ "meaning": "Example: $2,000 left unpaid for a full year comes to about $160 in interest, a bit more with daily compounding.",
+ "note": "Hypothetical balance, for illustration only. Rates reset every quarter.",
+ "source": "Source: IRS, IR-2026-144, Nov. 24, 2026",
+ "caption": "Starting Jan. 1, the IRS interest rate on unpaid individual taxes goes up to 8% a year, compounded daily. It's the same 8% the IRS pays when it owes you money on an overpayment. The rate is reset every quarter, set at the federal short-term rate plus 3 points. Here's what that looks like: $2,000 left unpaid for a full year works out to about $160 at 8%, and a little more once the daily compounding kicks in.\n\nSource: IRS, IR-2026-144, Nov. 24, 2026.",
+ "first_comment": "Source: https://www.irs.gov/newsroom/interest-rates-increase-for-the-first-quarter-of-2027",
+ "originality_element": "plain-words formula + worked dollar example",
+ "recompute": [
+  {
+   "fn": "pct_of",
+   "args": [
+    2000,
+    8
+   ],
+   "expect": 160
+  }
+ ],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "c4": "PASS",
+  "c5": "PASS"
+ },
+ "id": "2026-12-13T1500",
+ "image": "queue/packets/2026-12-13T1500.png",
+ "rendered_from_claims": true,
+ "card_text": "What the IRS charges on unpaid tax starting Jan. 1 8% IRS interest rate on individual underpayments, Q1 2027 Example: $2,000 left unpaid for a full year comes to about $160 in interest, a bit more with daily compounding.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "8% underpayments, compounded daily",
+   "type": "SOURCED",
+   "value": 8,
+   "unit": "%/yr",
+   "period": "Q1 2027",
+   "source_id": "irs.newsroom",
+   "evidence": "For individuals, the rate for overpayments and underpayments will be 8% per year, compounded daily.",
+   "fetched_at": "2026-12-13T10:50:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "rates increase from Jan 1 2027",
+   "type": "SOURCED",
+   "value": 8,
+   "unit": "%/yr",
+   "period": "Q1 2027",
+   "source_id": "irs.newsroom",
+   "evidence": "interest rates will increase for the calendar quarter beginning January 1, 2027",
+   "fetched_at": "2026-12-13T10:50:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "short-term rate plus 3 points, set quarterly",
+   "type": "SOURCED",
+   "value": 3,
+   "unit": "pct points",
+   "period": "Q1 2027",
+   "source_id": "irs.newsroom",
+   "evidence": "the rate of interest is determined on a quarterly basis ... the overpayment and underpayment rate is the federal short-term rate plus 3 percentage points.",
+   "fetched_at": "2026-12-13T10:50:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c4",
+   "text": "$2,000 unpaid one year",
+   "type": "HYPOTHETICAL",
+   "value": 2000,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [],
+   "formula": "",
+   "assumptions": "Hypothetical $2,000 individual tax balance unpaid for all of 2027 at a constant 8%"
+  },
+  {
+   "id": "c5",
+   "text": "about $160 before compounding",
+   "type": "DERIVED",
+   "value": 160,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "c4"
+   ],
+   "formula": "wallet.pct_of(2000,8)",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "FAIL",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": false
+ },
+ "status": "REJECTED",
+ "content_hash": "d993c724f0f0d92606f580bf69e81e7856295c0ab8f7c6d283268eb97c01c03f"
+}
