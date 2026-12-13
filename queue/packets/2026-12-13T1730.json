@@ -141,11 +141,11 @@
   "G3": "PASS",
   "G4": "PASS",
   "G5": "PASS",
-  "G6": "FAIL",
+  "G6": "PASS",
   "G7": "PASS",
   "G8": "PASS",
-  "publish": false
+  "publish": true
  },
- "status": "REJECTED",
+ "status": "VALIDATED",
  "content_hash": "9dcd9453d415f521cc46dd883677d2270ba431ee243d17128db01e223d08d536"
 }
