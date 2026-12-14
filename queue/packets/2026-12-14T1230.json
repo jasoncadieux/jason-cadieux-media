@@ -1,0 +1,151 @@
+{
+ "slot_id": "2026-12-14T12:30",
+ "platform": "facebook",
+ "tag": "HOUSING",
+ "headline": "Water, sewer and trash bills are up 5.6% in a year",
+ "big": "+5.6%",
+ "label": "Water, sewer and trash collection, 12 months to Nov 2026",
+ "chips": [
+  "+0.6% in November",
+  "Rent: +3.0% in a year"
+ ],
+ "meaning": "Example: a $100 monthly bill a year ago would be about $105.60 now, or around $67 more over 12 months.",
+ "note": "Hypothetical bill; rates vary a lot from town to town.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "One household bill that keeps creeping up: water, sewer and trash. Prices for those services are up 5.6% from a year ago, the Bureau of Labor Statistics says, with a 0.6% rise in November alone. That's faster than rent, which is up 3.0% over the same 12 months. If you were paying $100 a month for these a year ago, that's about $105.60 now, or around $67 more over a full year. Rates vary a lot from town to town, so yours could look very different.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+ "originality_element": "overlooked utility line vs rent + monthly and yearly dollar example",
+ "recompute": [
+  {
+   "fn": "pct_of",
+   "args": [
+    100,
+    5.6
+   ],
+   "expect": 5.6
+  }
+ ],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "c4": "PASS",
+  "c5": "PASS",
+  "c6": "PASS"
+ },
+ "id": "2026-12-14T1230",
+ "image": "queue/packets/2026-12-14T1230.png",
+ "rendered_from_claims": true,
+ "card_text": "Water, sewer and trash bills are up 5.6% in a year +5.6% Water, sewer and trash collection, 12 months to Nov 2026 Example: a $100 monthly bill a year ago would be about $105.60 now, or around $67 more over 12 months.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "water sewer trash +5.6% y/y",
+   "type": "SOURCED",
+   "value": 5.6,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2, unadjusted percent change Nov. 2025-Nov. 2026 / seasonally adjusted Oct. 2026-Nov. 2026: Water and sewer and trash collection services 5.6 / 0.6",
+   "fetched_at": "2026-12-14T10:52:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "water sewer trash +0.6% Nov",
+   "type": "SOURCED",
+   "value": 0.6,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2, unadjusted percent change Nov. 2025-Nov. 2026 / seasonally adjusted Oct. 2026-Nov. 2026: Water and sewer and trash collection services, seasonally adjusted Oct. 2026-Nov. 2026: 0.6",
+   "fetched_at": "2026-12-14T10:52:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "rent +3.0% y/y",
+   "type": "SOURCED",
+   "value": 3.0,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 1, Rent of primary residence: unadjusted percent change Nov. 2025-Nov. 2026: 3.0",
+   "fetched_at": "2026-12-14T10:52:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c4",
+   "text": "$100 monthly bill a year ago",
+   "type": "HYPOTHETICAL",
+   "value": 100,
+   "unit": "USD/mo",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [],
+   "formula": "",
+   "assumptions": "Hypothetical household paying $100 a month for water, sewer and trash a year ago, moving with the national index"
+  },
+  {
+   "id": "c5",
+   "text": "$5.60 more / about $105.60",
+   "type": "DERIVED",
+   "value": 5.6,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "c4"
+   ],
+   "formula": "wallet.pct_of(100,5.6)",
+   "assumptions": ""
+  },
+  {
+   "id": "c6",
+   "text": "around $67 more over a year",
+   "type": "DERIVED",
+   "value": 67.2,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c5"
+   ],
+   "formula": "5.60*12",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "4305a3a519f1069128f70af45c78a8ba43f29cac1f9b23d5d45de2a7f0345eaf"
+}

@@ -1,0 +1,620 @@
+{
+ "posts": [
+  {
+   "slot_id": "2026-12-14T07:30",
+   "platform": "facebook",
+   "tag": "HOUSING",
+   "headline": "About 1 in 4 new homes for sale is ready to move in",
+   "big": "112,000",
+   "label": "Completed new homes for sale, end of Oct 2026",
+   "chips": [
+    "126,000 a year earlier",
+    "Median 3.0 months on the market"
+   ],
+   "meaning": "That's about 24% of the 470,000 new homes for sale. The rest were being built (245,000) or not started yet (113,000).",
+   "note": "Seasonally adjusted survey estimates; small changes can be noise.",
+   "source": "Source: U.S. Census Bureau / HUD, Nov 25, 2026",
+   "caption": "Looking at new builds and don't want to wait months for one to be finished? Census and HUD counted 112,000 finished new homes for sale at the end of October, seasonally adjusted. That's about 1 in 4 of the 470,000 new homes on the market. Another 245,000 were still being built and 113,000 hadn't been started yet. A year earlier there were 126,000 finished ones waiting for buyers. The finished homes that sold in October had been on the market a median of 3.0 months after completion, up from 2.6 months a year before. These are survey estimates, so small moves can be noise.\n\nSource: U.S. Census Bureau / HUD, New Residential Sales, Oct 2026.",
+   "first_comment": "Source: https://www.census.gov/construction/nrs/current/index.html",
+   "originality_element": "stage-of-construction split + time on market for finished homes",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "completed new homes for sale 112,000",
+     "type": "SOURCED",
+     "value": 112000,
+     "unit": "homes SA",
+     "period": "end of Oct 2026",
+     "source_id": "census.new_res_sales",
+     "evidence": "Table 3a, For sale at end of period, October (p): Total 470, Not started 113, Under construction 245, Completed 112 (thousands, SA)",
+     "fetched_at": "2026-12-14T10:51:00+00:00",
+     "status": "preliminary"
+    },
+    {
+     "id": "c2",
+     "text": "total new homes for sale 470,000",
+     "type": "SOURCED",
+     "value": 470000,
+     "unit": "homes SA",
+     "period": "end of Oct 2026",
+     "source_id": "census.new_res_sales",
+     "evidence": "The seasonally-adjusted estimate of new houses for sale at the end of October 2026 was 470,000.",
+     "fetched_at": "2026-12-14T10:51:00+00:00",
+     "status": "preliminary"
+    },
+    {
+     "id": "c3",
+     "text": "under construction 245,000",
+     "type": "SOURCED",
+     "value": 245000,
+     "unit": "homes SA",
+     "period": "end of Oct 2026",
+     "source_id": "census.new_res_sales",
+     "evidence": "Table 3a, October (p): Under construction 245 (thousands)",
+     "fetched_at": "2026-12-14T10:51:00+00:00",
+     "status": "preliminary"
+    },
+    {
+     "id": "c4",
+     "text": "not started 113,000",
+     "type": "SOURCED",
+     "value": 113000,
+     "unit": "homes SA",
+     "period": "end of Oct 2026",
+     "source_id": "census.new_res_sales",
+     "evidence": "Table 3a, October (p): Not started construction 113 (thousands)",
+     "fetched_at": "2026-12-14T10:51:00+00:00",
+     "status": "preliminary"
+    },
+    {
+     "id": "c5",
+     "text": "completed a year earlier 126,000",
+     "type": "SOURCED",
+     "value": 126000,
+     "unit": "homes SA",
+     "period": "end of Oct 2025",
+     "source_id": "census.new_res_sales",
+     "evidence": "Table 3a, 2025 October: For sale Completed 126 (thousands)",
+     "fetched_at": "2026-12-14T10:51:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c6",
+     "text": "median 3.0 months for sale since completion",
+     "type": "SOURCED",
+     "value": 3.0,
+     "unit": "months",
+     "period": "Oct 2026",
+     "source_id": "census.new_res_sales",
+     "evidence": "Table 3b, October (p): Median months for sale 3.0 (Median number of months for sale since completion)",
+     "fetched_at": "2026-12-14T10:51:00+00:00",
+     "status": "preliminary"
+    },
+    {
+     "id": "c7",
+     "text": "median 2.6 months Oct 2025",
+     "type": "SOURCED",
+     "value": 2.6,
+     "unit": "months",
+     "period": "Oct 2025",
+     "source_id": "census.new_res_sales",
+     "evidence": "Table 3b, 2025 October: Median months for sale 2.6",
+     "fetched_at": "2026-12-14T10:51:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c8",
+     "text": "about 24% / about 1 in 4",
+     "type": "DERIVED",
+     "value": 23.8,
+     "inputs": [
+      "c1",
+      "c2"
+     ],
+     "formula": "112000/470000*100 = 23.83"
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS",
+    "c5": "PASS",
+    "c6": "PASS",
+    "c7": "PASS",
+    "c8": "PASS"
+   }
+  },
+  {
+   "slot_id": "2026-12-14T10:00",
+   "platform": "facebook",
+   "tag": "MONEY",
+   "headline": "Used car prices are down 4.9% from a year ago",
+   "big": "-4.9%",
+   "label": "Used cars and trucks, 12 months to Nov 2026",
+   "chips": [
+    "-1.6% in November",
+    "New vehicles: +0.8% in a year"
+   ],
+   "meaning": "Example: a used car priced at $20,000 a year ago would be about $980 less at that rate, around $19,020.",
+   "note": "Hypothetical price; the car, mileage and seller matter more.",
+   "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+   "caption": "A bit of good news if you're shopping for a car. Used car and truck prices are 4.9% lower than a year ago, according to the Bureau of Labor Statistics, and they slipped another 1.6% in November. New vehicles went the other way, up 0.8% over the year. In dollars, a used car that went for $20,000 a year ago would be about $980 cheaper at that pace, around $19,020. That's a national average, so the car you're looking at could be quite different.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+   "first_comment": "Source: https://www.bls.gov/news.release/cpi.nr0.htm",
+   "originality_element": "used vs new vehicle contrast + hypothetical dollar example",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "used cars -4.9% y/y",
+     "type": "SOURCED",
+     "value": -4.9,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2, unadjusted percent change Nov. 2025-Nov. 2026 / seasonally adjusted Oct. 2026-Nov. 2026: Used cars and trucks -4.9 / -1.6; Table A 12-mos. ended Nov 2026: -4.9",
+     "fetched_at": "2026-12-14T10:52:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "used cars -1.6% Nov",
+     "type": "SOURCED",
+     "value": -1.6,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "The index for used cars and trucks declined 1.6 percent in November after falling 1.2 percent in October.",
+     "fetched_at": "2026-12-14T10:52:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "new vehicles +0.8% y/y",
+     "type": "SOURCED",
+     "value": 0.8,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2, unadjusted percent change Nov. 2025-Nov. 2026 / seasonally adjusted Oct. 2026-Nov. 2026: New vehicles 0.8 / 0.2",
+     "fetched_at": "2026-12-14T10:52:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c4",
+     "text": "$20,000 used car a year ago",
+     "type": "HYPOTHETICAL",
+     "value": 20000,
+     "unit": "USD",
+     "assumptions": "Hypothetical used car priced at $20,000 a year ago, price moving with the national index"
+    },
+    {
+     "id": "c5",
+     "text": "about $980 less",
+     "type": "DERIVED",
+     "value": 980,
+     "inputs": [
+      "c1",
+      "c4"
+     ],
+     "formula": "wallet.pct_of(20000,4.9)"
+    },
+    {
+     "id": "c6",
+     "text": "around $19,020",
+     "type": "DERIVED",
+     "value": 19020,
+     "inputs": [
+      "c4",
+      "c5"
+     ],
+     "formula": "20000-980"
+    }
+   ],
+   "recompute": [
+    {
+     "fn": "pct_of",
+     "args": [
+      20000,
+      4.9
+     ],
+     "expect": 980
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS",
+    "c5": "PASS",
+    "c6": "PASS"
+   }
+  },
+  {
+   "slot_id": "2026-12-14T12:30",
+   "platform": "facebook",
+   "tag": "HOUSING",
+   "headline": "Water, sewer and trash bills are up 5.6% in a year",
+   "big": "+5.6%",
+   "label": "Water, sewer and trash collection, 12 months to Nov 2026",
+   "chips": [
+    "+0.6% in November",
+    "Rent: +3.0% in a year"
+   ],
+   "meaning": "Example: a $100 monthly bill a year ago would be about $105.60 now, or around $67 more over 12 months.",
+   "note": "Hypothetical bill; rates vary a lot from town to town.",
+   "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+   "caption": "One household bill that keeps creeping up: water, sewer and trash. Prices for those services are up 5.6% from a year ago, the Bureau of Labor Statistics says, with a 0.6% rise in November alone. That's faster than rent, which is up 3.0% over the same 12 months. If you were paying $100 a month for these a year ago, that's about $105.60 now, or around $67 more over a full year. Rates vary a lot from town to town, so yours could look very different.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+   "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+   "originality_element": "overlooked utility line vs rent + monthly and yearly dollar example",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "water sewer trash +5.6% y/y",
+     "type": "SOURCED",
+     "value": 5.6,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2, unadjusted percent change Nov. 2025-Nov. 2026 / seasonally adjusted Oct. 2026-Nov. 2026: Water and sewer and trash collection services 5.6 / 0.6",
+     "fetched_at": "2026-12-14T10:52:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "water sewer trash +0.6% Nov",
+     "type": "SOURCED",
+     "value": 0.6,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2, unadjusted percent change Nov. 2025-Nov. 2026 / seasonally adjusted Oct. 2026-Nov. 2026: Water and sewer and trash collection services, seasonally adjusted Oct. 2026-Nov. 2026: 0.6",
+     "fetched_at": "2026-12-14T10:52:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "rent +3.0% y/y",
+     "type": "SOURCED",
+     "value": 3.0,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 1, Rent of primary residence: unadjusted percent change Nov. 2025-Nov. 2026: 3.0",
+     "fetched_at": "2026-12-14T10:52:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c4",
+     "text": "$100 monthly bill a year ago",
+     "type": "HYPOTHETICAL",
+     "value": 100,
+     "unit": "USD/mo",
+     "assumptions": "Hypothetical household paying $100 a month for water, sewer and trash a year ago, moving with the national index"
+    },
+    {
+     "id": "c5",
+     "text": "$5.60 more / about $105.60",
+     "type": "DERIVED",
+     "value": 5.6,
+     "inputs": [
+      "c1",
+      "c4"
+     ],
+     "formula": "wallet.pct_of(100,5.6)"
+    },
+    {
+     "id": "c6",
+     "text": "around $67 more over a year",
+     "type": "DERIVED",
+     "value": 67.2,
+     "inputs": [
+      "c5"
+     ],
+     "formula": "5.60*12"
+    }
+   ],
+   "recompute": [
+    {
+     "fn": "pct_of",
+     "args": [
+      100,
+      5.6
+     ],
+     "expect": 5.6
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS",
+    "c5": "PASS",
+    "c6": "PASS"
+   }
+  },
+  {
+   "slot_id": "2026-12-14T15:00",
+   "platform": "facebook",
+   "tag": "EXPLAINER",
+   "headline": "The 2027 health FSA limit, broken down per paycheck",
+   "big": "$3,500",
+   "label": "Health FSA salary reduction limit, 2027",
+   "chips": [
+    "Up $100 from 2026",
+    "Carryover up to $700, if the plan allows"
+   ],
+   "meaning": "Full $3,500 over 26 biweekly checks: about $134.62 each. Over 12 monthly checks: about $291.67.",
+   "note": "Example only; your employer's plan sets the rules.",
+   "source": "Source: IRS, IR-2026-133, Nov. 5, 2026",
+   "caption": "If your job offers a health FSA, the most you can have taken out of your pay for it goes to $3,500 in 2027, up $100, per the IRS. Some plans let unused money roll into the next year, and that carryover cap goes to $700. Here's the full $3,500 broken down: about $134.62 a check if you're paid every two weeks, or about $291.67 if you're paid monthly. Whether carryover is allowed at all is up to your employer's plan.\n\nSource: IRS, IR-2026-133, Nov. 5, 2026.",
+   "first_comment": "Source: https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+   "originality_element": "per-paycheck math for the new limit + carryover condition in plain words",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "health FSA limit $3,500 in 2027",
+     "type": "SOURCED",
+     "value": 3500,
+     "unit": "USD",
+     "period": "tax years beginning in 2027",
+     "source_id": "irs.newsroom",
+     "evidence": "For tax years beginning in 2027, the dollar limitation for voluntary employee salary reductions for contributions to health flexible spending arrangements increases to $3,500, up $100 from the prior year.",
+     "fetched_at": "2026-12-14T10:53:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "up $100",
+     "type": "SOURCED",
+     "value": 100,
+     "unit": "USD",
+     "period": "2027",
+     "source_id": "irs.newsroom",
+     "evidence": "increases to $3,500, up $100 from the prior year",
+     "fetched_at": "2026-12-14T10:53:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "carryover $700 if plan permits",
+     "type": "SOURCED",
+     "value": 700,
+     "unit": "USD",
+     "period": "2027",
+     "source_id": "irs.newsroom",
+     "evidence": "For cafeteria plans that permit the carryover of unused amounts, the maximum carryover amount is $700, an increase of $20 from tax years beginning in 2026.",
+     "fetched_at": "2026-12-14T10:53:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c4",
+     "text": "paid every two weeks (26 checks) or monthly (12)",
+     "type": "HYPOTHETICAL",
+     "value": 26,
+     "unit": "paychecks",
+     "assumptions": "Hypothetical employee contributing the full $3,500 evenly over 26 biweekly or 12 monthly paychecks"
+    },
+    {
+     "id": "c5",
+     "text": "about $134.62 per biweekly check",
+     "type": "DERIVED",
+     "value": 134.62,
+     "inputs": [
+      "c1",
+      "c4"
+     ],
+     "formula": "3500/26 = 134.615"
+    },
+    {
+     "id": "c6",
+     "text": "about $291.67 a month",
+     "type": "DERIVED",
+     "value": 291.67,
+     "inputs": [
+      "c1",
+      "c4"
+     ],
+     "formula": "3500/12 = 291.667"
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS",
+    "c5": "PASS",
+    "c6": "PASS"
+   }
+  },
+  {
+   "slot_id": "2026-12-14T17:30",
+   "platform": "facebook",
+   "tag": "MONEY",
+   "headline": "Social Security's 2027 disability earnings level",
+   "big": "$1,770",
+   "label": "Substantial gainful activity level, non-blind, per month, 2027",
+   "bars": [
+    [
+     "2026",
+     1690
+    ],
+    [
+     "2027",
+     1770
+    ]
+   ],
+   "meaning": "Up $80 a month. For people who are blind it's $2,950. A trial work period month counts at $1,270.",
+   "note": "",
+   "source": "Source: Social Security Administration, 2027 COLA Fact Sheet",
+   "chart_source": "ssa.press",
+   "caption": "For people on Social Security disability, the monthly earnings level SSA calls substantial gainful activity goes to $1,770 in 2027, up from $1,690 this year. That's $80 more a month. For people who are blind it goes to $2,950, from $2,830. And the amount that counts as a trial work period month rises to $1,270, from $1,210. How these apply depends on each person's case.\n\nSource: Social Security Administration, 2027 COLA Fact Sheet.",
+   "first_comment": "Source: https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "originality_element": "chart of the disability earnings thresholds, 2026 vs 2027",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "SGA non-blind $1,770 2027",
+     "type": "SOURCED",
+     "value": 1770,
+     "unit": "USD/mo",
+     "period": "2027",
+     "source_id": "ssa.press",
+     "evidence": "Substantial Gainful Activity (SGA) | Non-Blind | $1,690/mo. | $1,770/mo.",
+     "fetched_at": "2026-12-14T10:53:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "SGA non-blind $1,690 2026",
+     "type": "SOURCED",
+     "value": 1690,
+     "unit": "USD/mo",
+     "period": "2026",
+     "source_id": "ssa.press",
+     "evidence": "Substantial Gainful Activity (SGA) | Non-Blind | $1,690/mo. | $1,770/mo.",
+     "fetched_at": "2026-12-14T10:53:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "SGA blind $2,830 -> $2,950",
+     "type": "SOURCED",
+     "value": 2950,
+     "unit": "USD/mo",
+     "period": "2027",
+     "source_id": "ssa.press",
+     "evidence": "Blind | $2,830/mo. | $2,950/mo.",
+     "fetched_at": "2026-12-14T10:53:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c4",
+     "text": "TWP $1,210 -> $1,270",
+     "type": "SOURCED",
+     "value": 1270,
+     "unit": "USD/mo",
+     "period": "2027",
+     "source_id": "ssa.press",
+     "evidence": "Trial Work Period (TWP) | $1,210/mo. | $1,270/mo.",
+     "fetched_at": "2026-12-14T10:53:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c5",
+     "text": "$80 more a month",
+     "type": "DERIVED",
+     "value": 80,
+     "inputs": [
+      "c1",
+      "c2"
+     ],
+     "formula": "1770-1690"
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS",
+    "c5": "PASS"
+   }
+  },
+  {
+   "slot_id": "2026-12-14T20:00",
+   "platform": "facebook",
+   "tag": "MONEY",
+   "headline": "Toy prices are up 8.7% from a year ago",
+   "big": "+8.7%",
+   "label": "Toys, 12 months to Nov 2026",
+   "chips": [
+    "-0.4% in November",
+    "Example: $200 of toys now about $217.40"
+   ],
+   "meaning": "The same toys that cost $200 a year ago would run about $17.40 more at that pace.",
+   "note": "Hypothetical basket; prices vary by store and item.",
+   "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+   "caption": "Doing the toy shopping this week? Toy prices are up 8.7% from a year ago, according to the Bureau of Labor Statistics, even after dipping 0.4% in November. So a pile of gifts that cost $200 last year would be about $217.40 now at that pace. Sales and what's on the list can change that a lot. Are you spending more on gifts this year, or keeping it about the same?\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+   "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+   "originality_element": "holiday gift budget angle + hypothetical dollar math",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "toys +8.7% y/y",
+     "type": "SOURCED",
+     "value": 8.7,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2, unadjusted percent change Nov. 2025-Nov. 2026 / seasonally adjusted Oct. 2026-Nov. 2026: Toys 8.7 / -0.4",
+     "fetched_at": "2026-12-14T10:52:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "toys -0.4% Nov SA",
+     "type": "SOURCED",
+     "value": -0.4,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2, unadjusted percent change Nov. 2025-Nov. 2026 / seasonally adjusted Oct. 2026-Nov. 2026: Toys, seasonally adjusted Oct. 2026-Nov. 2026: -0.4",
+     "fetched_at": "2026-12-14T10:52:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "$200 of toys a year ago",
+     "type": "HYPOTHETICAL",
+     "value": 200,
+     "unit": "USD",
+     "assumptions": "Hypothetical $200 of toys bought a year ago, prices moving with the national index"
+    },
+    {
+     "id": "c4",
+     "text": "$17.40 more",
+     "type": "DERIVED",
+     "value": 17.4,
+     "inputs": [
+      "c1",
+      "c3"
+     ],
+     "formula": "wallet.pct_of(200,8.7)"
+    },
+    {
+     "id": "c5",
+     "text": "about $217.40",
+     "type": "DERIVED",
+     "value": 217.4,
+     "inputs": [
+      "c3",
+      "c4"
+     ],
+     "formula": "200+17.40"
+    }
+   ],
+   "recompute": [
+    {
+     "fn": "pct_of",
+     "args": [
+      200,
+      8.7
+     ],
+     "expect": 17.4
+    }
+   ],
+   "question": true,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS",
+    "c5": "PASS"
+   }
+  }
+ ]
+}

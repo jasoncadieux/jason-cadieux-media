@@ -1,0 +1,142 @@
+{
+ "slot_id": "2026-12-14T15:00",
+ "platform": "facebook",
+ "tag": "EXPLAINER",
+ "headline": "The 2027 health FSA limit, broken down per paycheck",
+ "big": "$3,500",
+ "label": "Health FSA salary reduction limit, 2027",
+ "chips": [
+  "Up $100 from 2026",
+  "Carryover up to $700, if the plan allows"
+ ],
+ "meaning": "Full $3,500 over 26 biweekly checks: about $134.62 each. Over 12 monthly checks: about $291.67.",
+ "note": "Example only; your employer's plan sets the rules.",
+ "source": "Source: IRS, IR-2026-133, Nov. 5, 2026",
+ "caption": "If your job offers a health FSA, the most you can have taken out of your pay for it goes to $3,500 in 2027, up $100, per the IRS. Some plans let unused money roll into the next year, and that carryover cap goes to $700. Here's the full $3,500 broken down: about $134.62 a check if you're paid every two weeks, or about $291.67 if you're paid monthly. Whether carryover is allowed at all is up to your employer's plan.\n\nSource: IRS, IR-2026-133, Nov. 5, 2026.",
+ "first_comment": "Source: https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+ "originality_element": "per-paycheck math for the new limit + carryover condition in plain words",
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "c4": "PASS",
+  "c5": "PASS",
+  "c6": "PASS"
+ },
+ "id": "2026-12-14T1500",
+ "image": "queue/packets/2026-12-14T1500.png",
+ "rendered_from_claims": true,
+ "card_text": "The 2027 health FSA limit, broken down per paycheck $3,500 Health FSA salary reduction limit, 2027 Full $3,500 over 26 biweekly checks: about $134.62 each. Over 12 monthly checks: about $291.67.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "health FSA limit $3,500 in 2027",
+   "type": "SOURCED",
+   "value": 3500,
+   "unit": "USD",
+   "period": "tax years beginning in 2027",
+   "source_id": "irs.newsroom",
+   "evidence": "For tax years beginning in 2027, the dollar limitation for voluntary employee salary reductions for contributions to health flexible spending arrangements increases to $3,500, up $100 from the prior year.",
+   "fetched_at": "2026-12-14T10:53:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "up $100",
+   "type": "SOURCED",
+   "value": 100,
+   "unit": "USD",
+   "period": "2027",
+   "source_id": "irs.newsroom",
+   "evidence": "increases to $3,500, up $100 from the prior year",
+   "fetched_at": "2026-12-14T10:53:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "carryover $700 if plan permits",
+   "type": "SOURCED",
+   "value": 700,
+   "unit": "USD",
+   "period": "2027",
+   "source_id": "irs.newsroom",
+   "evidence": "For cafeteria plans that permit the carryover of unused amounts, the maximum carryover amount is $700, an increase of $20 from tax years beginning in 2026.",
+   "fetched_at": "2026-12-14T10:53:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c4",
+   "text": "paid every two weeks (26 checks) or monthly (12)",
+   "type": "HYPOTHETICAL",
+   "value": 26,
+   "unit": "paychecks",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [],
+   "formula": "",
+   "assumptions": "Hypothetical employee contributing the full $3,500 evenly over 26 biweekly or 12 monthly paychecks"
+  },
+  {
+   "id": "c5",
+   "text": "about $134.62 per biweekly check",
+   "type": "DERIVED",
+   "value": 134.62,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "c4"
+   ],
+   "formula": "3500/26 = 134.615",
+   "assumptions": ""
+  },
+  {
+   "id": "c6",
+   "text": "about $291.67 a month",
+   "type": "DERIVED",
+   "value": 291.67,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "c4"
+   ],
+   "formula": "3500/12 = 291.667",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "3e1f7f64127f58407e17d956610a9703cfb8ddc478cedfce702fa02f44426ac1"
+}

@@ -1,0 +1,152 @@
+{
+ "slot_id": "2026-12-14T10:00",
+ "platform": "facebook",
+ "tag": "MONEY",
+ "headline": "Used car prices are down 4.9% from a year ago",
+ "big": "-4.9%",
+ "label": "Used cars and trucks, 12 months to Nov 2026",
+ "chips": [
+  "-1.6% in November",
+  "New vehicles: +0.8% in a year"
+ ],
+ "meaning": "Example: a used car priced at $20,000 a year ago would be about $980 less at that rate, around $19,020.",
+ "note": "Hypothetical price; the car, mileage and seller matter more.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "A bit of good news if you're shopping for a car. Used car and truck prices are 4.9% lower than a year ago, according to the Bureau of Labor Statistics, and they slipped another 1.6% in November. New vehicles went the other way, up 0.8% over the year. In dollars, a used car that went for $20,000 a year ago would be about $980 cheaper at that pace, around $19,020. That's a national average, so the car you're looking at could be quite different.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.nr0.htm",
+ "originality_element": "used vs new vehicle contrast + hypothetical dollar example",
+ "recompute": [
+  {
+   "fn": "pct_of",
+   "args": [
+    20000,
+    4.9
+   ],
+   "expect": 980
+  }
+ ],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "c4": "PASS",
+  "c5": "PASS",
+  "c6": "PASS"
+ },
+ "id": "2026-12-14T1000",
+ "image": "queue/packets/2026-12-14T1000.png",
+ "rendered_from_claims": true,
+ "card_text": "Used car prices are down 4.9% from a year ago -4.9% Used cars and trucks, 12 months to Nov 2026 Example: a used car priced at $20,000 a year ago would be about $980 less at that rate, around $19,020.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "used cars -4.9% y/y",
+   "type": "SOURCED",
+   "value": -4.9,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2, unadjusted percent change Nov. 2025-Nov. 2026 / seasonally adjusted Oct. 2026-Nov. 2026: Used cars and trucks -4.9 / -1.6; Table A 12-mos. ended Nov 2026: -4.9",
+   "fetched_at": "2026-12-14T10:52:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "used cars -1.6% Nov",
+   "type": "SOURCED",
+   "value": -1.6,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "The index for used cars and trucks declined 1.6 percent in November after falling 1.2 percent in October.",
+   "fetched_at": "2026-12-14T10:52:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "new vehicles +0.8% y/y",
+   "type": "SOURCED",
+   "value": 0.8,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2, unadjusted percent change Nov. 2025-Nov. 2026 / seasonally adjusted Oct. 2026-Nov. 2026: New vehicles 0.8 / 0.2",
+   "fetched_at": "2026-12-14T10:52:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c4",
+   "text": "$20,000 used car a year ago",
+   "type": "HYPOTHETICAL",
+   "value": 20000,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [],
+   "formula": "",
+   "assumptions": "Hypothetical used car priced at $20,000 a year ago, price moving with the national index"
+  },
+  {
+   "id": "c5",
+   "text": "about $980 less",
+   "type": "DERIVED",
+   "value": 980,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "c4"
+   ],
+   "formula": "wallet.pct_of(20000,4.9)",
+   "assumptions": ""
+  },
+  {
+   "id": "c6",
+   "text": "around $19,020",
+   "type": "DERIVED",
+   "value": 19020,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c4",
+    "c5"
+   ],
+   "formula": "20000-980",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "046e4b48b1d538284adfbf548dbea9a61bf527575465e74620c296530ef1fa35"
+}

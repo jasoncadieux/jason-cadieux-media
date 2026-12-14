@@ -1,0 +1,130 @@
+{
+ "slot_id": "2026-12-14T17:30",
+ "platform": "facebook",
+ "tag": "MONEY",
+ "headline": "Social Security's 2027 disability earnings level",
+ "big": "$1,770",
+ "label": "Substantial gainful activity level, non-blind, per month, 2027",
+ "bars": [
+  [
+   "2026",
+   1690
+  ],
+  [
+   "2027",
+   1770
+  ]
+ ],
+ "meaning": "Up $80 a month. For people who are blind it's $2,950. A trial work period month counts at $1,270.",
+ "note": "",
+ "source": "Source: Social Security Administration, 2027 COLA Fact Sheet",
+ "chart_source": "ssa.press",
+ "caption": "For people on Social Security disability, the monthly earnings level SSA calls substantial gainful activity goes to $1,770 in 2027, up from $1,690 this year. That's $80 more a month. For people who are blind it goes to $2,950, from $2,830. And the amount that counts as a trial work period month rises to $1,270, from $1,210. How these apply depends on each person's case.\n\nSource: Social Security Administration, 2027 COLA Fact Sheet.",
+ "first_comment": "Source: https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+ "originality_element": "chart of the disability earnings thresholds, 2026 vs 2027",
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "c4": "PASS",
+  "c5": "PASS"
+ },
+ "id": "2026-12-14T1730",
+ "image": "queue/packets/2026-12-14T1730.png",
+ "rendered_from_claims": true,
+ "card_text": "Social Security's 2027 disability earnings level $1,770 Substantial gainful activity level, non-blind, per month, 2027 Up $80 a month. For people who are blind it's $2,950. A trial work period month counts at $1,270.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "SGA non-blind $1,770 2027",
+   "type": "SOURCED",
+   "value": 1770,
+   "unit": "USD/mo",
+   "period": "2027",
+   "source_id": "ssa.press",
+   "evidence": "Substantial Gainful Activity (SGA) | Non-Blind | $1,690/mo. | $1,770/mo.",
+   "fetched_at": "2026-12-14T10:53:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "SGA non-blind $1,690 2026",
+   "type": "SOURCED",
+   "value": 1690,
+   "unit": "USD/mo",
+   "period": "2026",
+   "source_id": "ssa.press",
+   "evidence": "Substantial Gainful Activity (SGA) | Non-Blind | $1,690/mo. | $1,770/mo.",
+   "fetched_at": "2026-12-14T10:53:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "SGA blind $2,830 -> $2,950",
+   "type": "SOURCED",
+   "value": 2950,
+   "unit": "USD/mo",
+   "period": "2027",
+   "source_id": "ssa.press",
+   "evidence": "Blind | $2,830/mo. | $2,950/mo.",
+   "fetched_at": "2026-12-14T10:53:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c4",
+   "text": "TWP $1,210 -> $1,270",
+   "type": "SOURCED",
+   "value": 1270,
+   "unit": "USD/mo",
+   "period": "2027",
+   "source_id": "ssa.press",
+   "evidence": "Trial Work Period (TWP) | $1,210/mo. | $1,270/mo.",
+   "fetched_at": "2026-12-14T10:53:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c5",
+   "text": "$80 more a month",
+   "type": "DERIVED",
+   "value": 80,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "c2"
+   ],
+   "formula": "1770-1690",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "339c586cf84c7b9f76c251f8f95cd686751647d20b302cf09c2c283ad453ef91"
+}

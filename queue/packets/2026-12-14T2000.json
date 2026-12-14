@@ -1,0 +1,136 @@
+{
+ "slot_id": "2026-12-14T20:00",
+ "platform": "facebook",
+ "tag": "MONEY",
+ "headline": "Toy prices are up 8.7% from a year ago",
+ "big": "+8.7%",
+ "label": "Toys, 12 months to Nov 2026",
+ "chips": [
+  "-0.4% in November",
+  "Example: $200 of toys now about $217.40"
+ ],
+ "meaning": "The same toys that cost $200 a year ago would run about $17.40 more at that pace.",
+ "note": "Hypothetical basket; prices vary by store and item.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "Doing the toy shopping this week? Toy prices are up 8.7% from a year ago, according to the Bureau of Labor Statistics, even after dipping 0.4% in November. So a pile of gifts that cost $200 last year would be about $217.40 now at that pace. Sales and what's on the list can change that a lot. Are you spending more on gifts this year, or keeping it about the same?\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+ "originality_element": "holiday gift budget angle + hypothetical dollar math",
+ "recompute": [
+  {
+   "fn": "pct_of",
+   "args": [
+    200,
+    8.7
+   ],
+   "expect": 17.4
+  }
+ ],
+ "question": true,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "c4": "PASS",
+  "c5": "PASS"
+ },
+ "id": "2026-12-14T2000",
+ "image": "queue/packets/2026-12-14T2000.png",
+ "rendered_from_claims": true,
+ "card_text": "Toy prices are up 8.7% from a year ago +8.7% Toys, 12 months to Nov 2026 The same toys that cost $200 a year ago would run about $17.40 more at that pace.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "toys +8.7% y/y",
+   "type": "SOURCED",
+   "value": 8.7,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2, unadjusted percent change Nov. 2025-Nov. 2026 / seasonally adjusted Oct. 2026-Nov. 2026: Toys 8.7 / -0.4",
+   "fetched_at": "2026-12-14T10:52:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "toys -0.4% Nov SA",
+   "type": "SOURCED",
+   "value": -0.4,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2, unadjusted percent change Nov. 2025-Nov. 2026 / seasonally adjusted Oct. 2026-Nov. 2026: Toys, seasonally adjusted Oct. 2026-Nov. 2026: -0.4",
+   "fetched_at": "2026-12-14T10:52:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "$200 of toys a year ago",
+   "type": "HYPOTHETICAL",
+   "value": 200,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [],
+   "formula": "",
+   "assumptions": "Hypothetical $200 of toys bought a year ago, prices moving with the national index"
+  },
+  {
+   "id": "c4",
+   "text": "$17.40 more",
+   "type": "DERIVED",
+   "value": 17.4,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "c3"
+   ],
+   "formula": "wallet.pct_of(200,8.7)",
+   "assumptions": ""
+  },
+  {
+   "id": "c5",
+   "text": "about $217.40",
+   "type": "DERIVED",
+   "value": 217.4,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c3",
+    "c4"
+   ],
+   "formula": "200+17.40",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "ef5142a9312bdf78e6c7718fa3d113e033d1b97e47bf6d16eb5b7bf0fb789458"
+}
