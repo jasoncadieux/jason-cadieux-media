@@ -1,0 +1,659 @@
+{
+ "posts": [
+  {
+   "slot_id": "2026-12-16T07:30",
+   "platform": "facebook",
+   "tag": "HOUSING",
+   "headline": "1 in 4 new homes sold in October cost under $300,000",
+   "big": "25%",
+   "label": "Share of new homes sold for under $300,000, Oct 2026",
+   "chips": [
+    "$300,000 to $399,999: 27%",
+    "$1 million and up: 4%"
+   ],
+   "meaning": "Add the two lowest price groups and about half of the new homes sold in October went for less than $400,000.",
+   "note": "Preliminary survey estimates, not seasonally adjusted. The under-$300,000 share has a standard error of 4 points.",
+   "source": "Source: U.S. Census Bureau / HUD, Nov 25, 2026",
+   "caption": "We hear a lot about the typical price of a new home. Here's how the prices spread out. Of the new single-family homes sold in October, 25% went for under $300,000, according to Census and HUD. Another 27% sold between $300,000 and $399,999, so about half came in below $400,000. At the other end, 4% sold for $1 million or more. The under-$300,000 share was 20% a year earlier, but these are survey estimates with a wide margin, so that gap could be noise. What does a new house go for where you live?\n\nSource: U.S. Census Bureau / HUD, New Residential Sales, Oct 2026.",
+   "first_comment": "Source: https://www.census.gov/construction/nrs/current/index.html",
+   "originality_element": "price-band distribution instead of median/average",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "25% of new homes sold under $300,000",
+     "type": "SOURCED",
+     "value": 25,
+     "unit": "%",
+     "period": "Oct 2026",
+     "source_id": "census.new_res_sales",
+     "evidence": "Table 2b Percent Distribution, October 2026 (p): Under $300,000 25; $300,000 to $399,999 27; $400,000 to $499,999 19; $500,000 to $599,999 10; $600,000 to $799,999 10; $800,000 to $999,999 3; $1,000,000 and over 4",
+     "fetched_at": "2026-12-16T10:52:00+00:00",
+     "status": "preliminary"
+    },
+    {
+     "id": "c2",
+     "text": "27% sold at $300,000-$399,999",
+     "type": "SOURCED",
+     "value": 27,
+     "unit": "%",
+     "period": "Oct 2026",
+     "source_id": "census.new_res_sales",
+     "evidence": "Table 2b Percent Distribution, October 2026 (p): Under $300,000 25; $300,000 to $399,999 27; $400,000 to $499,999 19; $500,000 to $599,999 10; $600,000 to $799,999 10; $800,000 to $999,999 3; $1,000,000 and over 4",
+     "fetched_at": "2026-12-16T10:52:00+00:00",
+     "status": "preliminary"
+    },
+    {
+     "id": "c3",
+     "text": "4% sold at $1,000,000 and over",
+     "type": "SOURCED",
+     "value": 4,
+     "unit": "%",
+     "period": "Oct 2026",
+     "source_id": "census.new_res_sales",
+     "evidence": "Table 2b Percent Distribution, October 2026 (p): Under $300,000 25; $300,000 to $399,999 27; $400,000 to $499,999 19; $500,000 to $599,999 10; $600,000 to $799,999 10; $800,000 to $999,999 3; $1,000,000 and over 4",
+     "fetched_at": "2026-12-16T10:52:00+00:00",
+     "status": "preliminary"
+    },
+    {
+     "id": "c4",
+     "text": "under-$300,000 share 20% a year earlier",
+     "type": "SOURCED",
+     "value": 20,
+     "unit": "%",
+     "period": "Oct 2025",
+     "source_id": "census.new_res_sales",
+     "evidence": "Table 2b Percent Distribution, October 2025: Under $300,000 20",
+     "fetched_at": "2026-12-16T10:52:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c5",
+     "text": "standard error 4 points",
+     "type": "SOURCED",
+     "value": 4,
+     "unit": "points",
+     "period": "Oct 2026",
+     "source_id": "census.new_res_sales",
+     "evidence": "Table 2b, SE (%), Under $300,000: 4",
+     "fetched_at": "2026-12-16T10:52:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c6",
+     "text": "about half below $400,000",
+     "type": "DERIVED",
+     "value": 52,
+     "inputs": [
+      "c1",
+      "c2"
+     ],
+     "formula": "25+27 = 52%"
+    }
+   ],
+   "question": true,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS",
+    "c5": "PASS",
+    "c6": "PASS"
+   }
+  },
+  {
+   "slot_id": "2026-12-16T10:00",
+   "platform": "facebook",
+   "tag": "MONEY",
+   "headline": "Clothes cost 3.8% more than a year ago",
+   "big": "+3.8%",
+   "label": "Apparel prices, 12 months to Nov 2026",
+   "chips": [
+    "Men's and boys': +4.4%",
+    "Women's and girls': +3.0%",
+    "Footwear: +3.6%"
+   ],
+   "meaning": "Clothes that cost $150 a year ago would run about $155.70 now at that pace.",
+   "note": "Hypothetical purchase; prices vary by store and item.",
+   "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+   "caption": "If you're wrapping sweaters this year, they probably cost a bit more. Clothing prices are up 3.8% from a year ago, according to the Bureau of Labor Statistics. Men's and boys' clothes are up 4.4%, women's and girls' 3.0%, and footwear 3.6%. Prices did drop 2.7% from October to November, but most of that is seasonal. Adjusted for the time of year, the dip was 0.1%. In dollars, $150 of clothes a year ago would be about $155.70 today.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+   "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+   "originality_element": "raw vs seasonally adjusted November drop explained + dollar example",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "apparel +3.8% y/y",
+     "type": "SOURCED",
+     "value": 3.8,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2, unadjusted percent change Nov. 2025-Nov. 2026 / unadjusted Oct.-Nov. 2026 / seasonally adjusted Oct.-Nov. 2026: Apparel 3.8 / -2.7 / -0.1",
+     "fetched_at": "2026-12-16T10:52:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "men's and boys' +4.4%",
+     "type": "SOURCED",
+     "value": 4.4,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2, unadjusted percent change Nov. 2025-Nov. 2026 / unadjusted Oct.-Nov. 2026 / seasonally adjusted Oct.-Nov. 2026: Men's and boys' apparel 4.4 / -2.3 / -0.2",
+     "fetched_at": "2026-12-16T10:52:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "women's and girls' +3.0%",
+     "type": "SOURCED",
+     "value": 3.0,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2, unadjusted percent change Nov. 2025-Nov. 2026 / unadjusted Oct.-Nov. 2026 / seasonally adjusted Oct.-Nov. 2026: Women's and girls' apparel 3.0 / -3.3 / 0.6",
+     "fetched_at": "2026-12-16T10:52:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c4",
+     "text": "footwear +3.6%",
+     "type": "SOURCED",
+     "value": 3.6,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2, unadjusted percent change Nov. 2025-Nov. 2026 / unadjusted Oct.-Nov. 2026 / seasonally adjusted Oct.-Nov. 2026: Footwear 3.6 / -2.7 / -1.6",
+     "fetched_at": "2026-12-16T10:52:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c5",
+     "text": "apparel -2.7% Oct-Nov unadjusted",
+     "type": "SOURCED",
+     "value": -2.7,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2, unadjusted percent change Nov. 2025-Nov. 2026 / unadjusted Oct.-Nov. 2026 / seasonally adjusted Oct.-Nov. 2026: Apparel 3.8 / -2.7 / -0.1",
+     "fetched_at": "2026-12-16T10:52:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c6",
+     "text": "apparel -0.1% SA",
+     "type": "SOURCED",
+     "value": -0.1,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "cpi.nr0: The apparel index decreased 0.1 percent over the month after increasing 0.1 percent in October.",
+     "fetched_at": "2026-12-16T10:52:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c7",
+     "text": "$150 of clothes a year ago",
+     "type": "HYPOTHETICAL",
+     "value": 150,
+     "unit": "USD",
+     "assumptions": "Hypothetical $150 purchase, prices moving with the national index"
+    },
+    {
+     "id": "c8",
+     "text": "about $155.70",
+     "type": "DERIVED",
+     "value": 155.7,
+     "inputs": [
+      "c1",
+      "c7"
+     ],
+     "formula": "150+wallet.pct_of(150,3.8)"
+    }
+   ],
+   "recompute": [
+    {
+     "fn": "pct_of",
+     "args": [
+      150,
+      3.8
+     ],
+     "expect": 5.7
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS",
+    "c5": "PASS",
+    "c6": "PASS",
+    "c7": "PASS",
+    "c8": "PASS"
+   }
+  },
+  {
+   "slot_id": "2026-12-16T12:30",
+   "platform": "facebook",
+   "tag": "HOUSING",
+   "headline": "Furniture is a little cheaper than a year ago",
+   "big": "-1.9%",
+   "label": "Furniture and bedding prices, 12 months to Nov 2026",
+   "chips": [
+    "Appliances overall: +1.1%",
+    "Major appliances: -0.6%"
+   ],
+   "meaning": "A $1,000 couch or bed from a year ago would be about $981 now at that pace.",
+   "note": "Hypothetical purchase; national average price change, not a store price.",
+   "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+   "caption": "Setting up a new place? Here's one cost that went down. Furniture and bedding prices are 1.9% lower than a year ago, the Bureau of Labor Statistics says, and they slipped another 0.6% in November. A $1,000 couch from last year would be about $981 at that pace. Appliances are mixed. As a group they're up 1.1% over the year, while major appliances are down 0.6%.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+   "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+   "originality_element": "cost of furnishing a home: furniture vs appliances + dollar example",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "furniture and bedding -1.9% y/y",
+     "type": "SOURCED",
+     "value": -1.9,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2, unadjusted percent change Nov. 2025-Nov. 2026 / unadjusted Oct.-Nov. 2026 / seasonally adjusted Oct.-Nov. 2026: Furniture and bedding -1.9 / -0.6 / -0.6",
+     "fetched_at": "2026-12-16T10:52:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "furniture and bedding -0.6% in Nov",
+     "type": "SOURCED",
+     "value": -0.6,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2, unadjusted percent change Nov. 2025-Nov. 2026 / unadjusted Oct.-Nov. 2026 / seasonally adjusted Oct.-Nov. 2026: Furniture and bedding -1.9 / -0.6 / -0.6",
+     "fetched_at": "2026-12-16T10:52:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "appliances +1.1%",
+     "type": "SOURCED",
+     "value": 1.1,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2, unadjusted percent change Nov. 2025-Nov. 2026 / unadjusted Oct.-Nov. 2026 / seasonally adjusted Oct.-Nov. 2026: Appliances 1.1 / -0.9 / -0.1",
+     "fetched_at": "2026-12-16T10:52:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c4",
+     "text": "major appliances -0.6%",
+     "type": "SOURCED",
+     "value": -0.6,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2, unadjusted percent change Nov. 2025-Nov. 2026 / unadjusted Oct.-Nov. 2026 / seasonally adjusted Oct.-Nov. 2026: Major appliances -0.6 / -0.2 / 0.9",
+     "fetched_at": "2026-12-16T10:52:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c5",
+     "text": "$1,000 couch a year ago",
+     "type": "HYPOTHETICAL",
+     "value": 1000,
+     "unit": "USD",
+     "assumptions": "Hypothetical $1,000 purchase, price moving with the national index"
+    },
+    {
+     "id": "c6",
+     "text": "about $981",
+     "type": "DERIVED",
+     "value": 981,
+     "inputs": [
+      "c1",
+      "c5"
+     ],
+     "formula": "1000-wallet.pct_of(1000,1.9)"
+    }
+   ],
+   "recompute": [
+    {
+     "fn": "pct_of",
+     "args": [
+      1000,
+      1.9
+     ],
+     "expect": 19.0
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS",
+    "c5": "PASS",
+    "c6": "PASS"
+   }
+  },
+  {
+   "slot_id": "2026-12-16T15:00",
+   "platform": "facebook",
+   "tag": "EXPLAINER",
+   "headline": "Being in the 22% bracket doesn't mean you pay 22%",
+   "big": "12.9%",
+   "label": "Federal income tax on $60,000 of taxable income, single, 2027",
+   "chips": [
+    "10% on the first $12,800: $1,280",
+    "12% up to $52,025: $4,707",
+    "22% on the last $7,975: $1,754.50"
+   ],
+   "meaning": "Total: $7,741.50. Only the part above $52,025 is taxed at 22%.",
+   "note": "Example only: single filer, 2027 rates, $60,000 left after deductions, ordinary income, before any credits.",
+   "source": "Source: IRS, IR-2026-133, Nov. 5, 2026",
+   "caption": "A lot of people think moving into a higher tax bracket means all their income gets taxed at that rate. It doesn't. Take a single person with $60,000 of taxable income in 2027, after deductions. Using the IRS brackets, the first $12,800 is taxed at 10%, which is $1,280. The part from there to $52,025 is taxed at 12%, or $4,707. Only the last $7,975 gets the 22% rate, and that's $1,754.50. The total is $7,741.50, about 12.9% of the $60,000, before any credits.\n\nSource: IRS, IR-2026-133, Nov. 5, 2026.",
+   "first_comment": "Source: https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+   "originality_element": "worked bracket-by-bracket example",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "10% up to $12,800, single",
+     "type": "SOURCED",
+     "value": 12800,
+     "unit": "USD",
+     "period": "tax year 2027",
+     "source_id": "irs.newsroom",
+     "evidence": "12% for incomes over $12,800 ($25,600 for married couples filing jointly). The lowest rate is 10% for incomes of single individuals with incomes of $12,800 or less",
+     "fetched_at": "2026-12-16T10:52:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "12% over $12,800, single",
+     "type": "SOURCED",
+     "value": 12,
+     "unit": "%",
+     "period": "tax year 2027",
+     "source_id": "irs.newsroom",
+     "evidence": "12% for incomes over $12,800 ($25,600 for married couples filing jointly). The lowest rate is 10% for incomes of single individuals with incomes of $12,800 or less",
+     "fetched_at": "2026-12-16T10:52:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "22% over $52,025, single",
+     "type": "SOURCED",
+     "value": 52025,
+     "unit": "USD",
+     "period": "tax year 2027",
+     "source_id": "irs.newsroom",
+     "evidence": "22% for incomes over $52,025 ($104,050 for married couples filing jointly);",
+     "fetched_at": "2026-12-16T10:52:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c4",
+     "text": "single filer, $60,000 taxable income",
+     "type": "HYPOTHETICAL",
+     "value": 60000,
+     "unit": "USD",
+     "assumptions": "Hypothetical single filer, $60,000 ordinary taxable income after deductions, tax year 2027, before credits"
+    },
+    {
+     "id": "c5",
+     "text": "$1,280 at 10%",
+     "type": "DERIVED",
+     "value": 1280,
+     "inputs": [
+      "c1",
+      "c4"
+     ],
+     "formula": "wallet.pct_of(12800,10)"
+    },
+    {
+     "id": "c6",
+     "text": "$4,707 at 12%",
+     "type": "DERIVED",
+     "value": 4707,
+     "inputs": [
+      "c1",
+      "c2",
+      "c3",
+      "c4"
+     ],
+     "formula": "wallet.pct_of(52025-12800=39225,12)"
+    },
+    {
+     "id": "c7",
+     "text": "$7,975 at 22% = $1,754.50",
+     "type": "DERIVED",
+     "value": 1754.5,
+     "inputs": [
+      "c3",
+      "c4"
+     ],
+     "formula": "wallet.pct_of(60000-52025=7975,22)"
+    },
+    {
+     "id": "c8",
+     "text": "total $7,741.50",
+     "type": "DERIVED",
+     "value": 7741.5,
+     "inputs": [
+      "c5",
+      "c6",
+      "c7"
+     ],
+     "formula": "1280+4707+1754.50"
+    },
+    {
+     "id": "c9",
+     "text": "about 12.9% of $60,000",
+     "type": "DERIVED",
+     "value": 12.9,
+     "inputs": [
+      "c8",
+      "c4"
+     ],
+     "formula": "7741.5/60000 = 12.9025%"
+    }
+   ],
+   "recompute": [
+    {
+     "fn": "pct_of",
+     "args": [
+      12800,
+      10
+     ],
+     "expect": 1280
+    },
+    {
+     "fn": "pct_of",
+     "args": [
+      39225,
+      12
+     ],
+     "expect": 4707
+    },
+    {
+     "fn": "pct_of",
+     "args": [
+      7975,
+      22
+     ],
+     "expect": 1754.5
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS",
+    "c5": "PASS",
+    "c6": "PASS",
+    "c7": "PASS",
+    "c8": "PASS",
+    "c9": "PASS"
+   }
+  },
+  {
+   "slot_id": "2026-12-16T17:30",
+   "platform": "facebook",
+   "tag": "MONEY",
+   "headline": "The monthly commuter benefit limit goes to $350 in 2027",
+   "big": "$350",
+   "label": "Monthly limit for transit and for parking, 2027",
+   "bars": [
+    [
+     "2026",
+     340
+    ],
+    [
+     "2027",
+     350
+    ]
+   ],
+   "bar_fmt": "money_plain",
+   "meaning": "Used in full, that's $4,200 over the year for transit or for parking. It only helps if your employer offers it.",
+   "note": "Limit only; your employer's plan sets what is available.",
+   "source": "Source: IRS, IR-2026-133, Nov. 5, 2026",
+   "chart_source": "irs.newsroom",
+   "caption": "For anyone taking the bus or train home tonight: if your employer offers a commuter benefit, the monthly limit goes to $350 in 2027, the IRS says. That's up $10 from this year. The same $350 limit applies to qualified parking. Used in full all 12 months, it comes to $4,200 for the year. Not every employer has one, so HR would be the place to check. Does your job offer it?\n\nSource: IRS, IR-2026-133, Nov. 5, 2026.",
+   "first_comment": "Source: https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+   "originality_element": "2026 vs 2027 chart + full-year total",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "$350 monthly limit 2027, transportation and parking",
+     "type": "SOURCED",
+     "value": 350,
+     "unit": "USD/mo",
+     "period": "tax year 2027",
+     "source_id": "irs.newsroom",
+     "evidence": "Release (read 3 times, first part paraphrased): monthly limit for the qualified transportation fringe benefit and for qualified parking rises for tax year 2027; quoted: 'the monthly limitation for qualified parking increases to $350, up $10 from 2026.'",
+     "fetched_at": "2026-12-16T10:52:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "up $10 from 2026",
+     "type": "SOURCED",
+     "value": 10,
+     "unit": "USD",
+     "period": "2026 to 2027",
+     "source_id": "irs.newsroom",
+     "evidence": "Release (read 3 times, first part paraphrased): monthly limit for the qualified transportation fringe benefit and for qualified parking rises for tax year 2027; quoted: 'the monthly limitation for qualified parking increases to $350, up $10 from 2026.'",
+     "fetched_at": "2026-12-16T10:52:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "$340 in 2026",
+     "type": "DERIVED",
+     "value": 340,
+     "inputs": [
+      "c1",
+      "c2"
+     ],
+     "formula": "350-10"
+    },
+    {
+     "id": "c4",
+     "text": "$4,200 a year",
+     "type": "DERIVED",
+     "value": 4200,
+     "inputs": [
+      "c1"
+     ],
+     "formula": "350*12"
+    }
+   ],
+   "question": true,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS"
+   }
+  },
+  {
+   "slot_id": "2026-12-16T20:00",
+   "platform": "facebook",
+   "tag": "MONEY",
+   "headline": "Sold things online this year? When a 1099-K usually shows up",
+   "big": "$20,000",
+   "label": "Payments for goods and services, plus more than 200 transactions",
+   "chips": [
+    "Apps and marketplaces: both tests",
+    "Card payments: any amount"
+   ],
+   "meaning": "Under those levels you may not get the form, but the IRS says income from selling goods and services is taxable.",
+   "note": "General information. Payment apps and marketplaces generally follow these levels.",
+   "source": "Source: IRS, IR-2026-149, Dec. 7, 2026",
+   "caption": "If you sold stuff through an app or an online marketplace this year, you may be wondering about a 1099-K. The IRS says those companies generally send one when your payments for goods and services go over $20,000 and you had more than 200 transactions in the year. It takes both. Payment card companies are different: they send it for any amount. Either way, the IRS says income from part-time work, gigs or selling goods and services is taxable.\n\nSource: IRS, IR-2026-149, Dec. 7, 2026.",
+   "first_comment": "Source: https://www.irs.gov/newsroom/irs-reminder-get-ready-now-for-2027-filing-season",
+   "originality_element": "two-part test in plain words + card vs app difference",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "over $20,000 in payments",
+     "type": "SOURCED",
+     "value": 20000,
+     "unit": "USD",
+     "period": "tax year 2026",
+     "source_id": "irs.newsroom",
+     "evidence": "Payment apps and online marketplaces generally issue Form 1099-K when payments for goods and services exceed $20,000 and more than 200 transactions occur for the year.",
+     "fetched_at": "2026-12-16T10:52:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "more than 200 transactions",
+     "type": "SOURCED",
+     "value": 200,
+     "unit": "transactions",
+     "period": "tax year 2026",
+     "source_id": "irs.newsroom",
+     "evidence": "Payment apps and online marketplaces generally issue Form 1099-K when payments for goods and services exceed $20,000 and more than 200 transactions occur for the year.",
+     "fetched_at": "2026-12-16T10:52:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "payment cards: any amount",
+     "type": "SOURCED",
+     "value": null,
+     "unit": "",
+     "period": "tax year 2026",
+     "source_id": "irs.newsroom",
+     "evidence": "Form 1099-K, Payment Card and Third Party Network Transactions, is issued by payment card companies for any amount.",
+     "fetched_at": "2026-12-16T10:52:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c4",
+     "text": "income from gigs and sales taxable",
+     "type": "SOURCED",
+     "value": null,
+     "unit": "",
+     "period": "tax year 2026",
+     "source_id": "irs.newsroom",
+     "evidence": "All income from part-time work, gig activities or sales of goods and services is taxable.",
+     "fetched_at": "2026-12-16T10:52:00+00:00",
+     "status": "final"
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS"
+   }
+  }
+ ]
+}

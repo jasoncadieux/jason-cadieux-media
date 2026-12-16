@@ -1,0 +1,182 @@
+{
+ "slot_id": "2026-12-16T10:00",
+ "platform": "facebook",
+ "tag": "MONEY",
+ "headline": "Clothes cost 3.8% more than a year ago",
+ "big": "+3.8%",
+ "label": "Apparel prices, 12 months to Nov 2026",
+ "chips": [
+  "Men's and boys': +4.4%",
+  "Women's and girls': +3.0%",
+  "Footwear: +3.6%"
+ ],
+ "meaning": "Clothes that cost $150 a year ago would run about $155.70 now at that pace.",
+ "note": "Hypothetical purchase; prices vary by store and item.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "If you're wrapping sweaters this year, they probably cost a bit more. Clothing prices are up 3.8% from a year ago, according to the Bureau of Labor Statistics. Men's and boys' clothes are up 4.4%, women's and girls' 3.0%, and footwear 3.6%. Prices did drop 2.7% from October to November, but most of that is seasonal. Adjusted for the time of year, the dip was 0.1%. In dollars, $150 of clothes a year ago would be about $155.70 today.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+ "originality_element": "raw vs seasonally adjusted November drop explained + dollar example",
+ "recompute": [
+  {
+   "fn": "pct_of",
+   "args": [
+    150,
+    3.8
+   ],
+   "expect": 5.7
+  }
+ ],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "c4": "PASS",
+  "c5": "PASS",
+  "c6": "PASS",
+  "c7": "PASS",
+  "c8": "PASS"
+ },
+ "id": "2026-12-16T1000",
+ "image": "queue/packets/2026-12-16T1000.png",
+ "rendered_from_claims": true,
+ "card_text": "Clothes cost 3.8% more than a year ago +3.8% Apparel prices, 12 months to Nov 2026 Clothes that cost $150 a year ago would run about $155.70 now at that pace.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "apparel +3.8% y/y",
+   "type": "SOURCED",
+   "value": 3.8,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2, unadjusted percent change Nov. 2025-Nov. 2026 / unadjusted Oct.-Nov. 2026 / seasonally adjusted Oct.-Nov. 2026: Apparel 3.8 / -2.7 / -0.1",
+   "fetched_at": "2026-12-16T10:52:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "men's and boys' +4.4%",
+   "type": "SOURCED",
+   "value": 4.4,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2, unadjusted percent change Nov. 2025-Nov. 2026 / unadjusted Oct.-Nov. 2026 / seasonally adjusted Oct.-Nov. 2026: Men's and boys' apparel 4.4 / -2.3 / -0.2",
+   "fetched_at": "2026-12-16T10:52:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "women's and girls' +3.0%",
+   "type": "SOURCED",
+   "value": 3.0,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2, unadjusted percent change Nov. 2025-Nov. 2026 / unadjusted Oct.-Nov. 2026 / seasonally adjusted Oct.-Nov. 2026: Women's and girls' apparel 3.0 / -3.3 / 0.6",
+   "fetched_at": "2026-12-16T10:52:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c4",
+   "text": "footwear +3.6%",
+   "type": "SOURCED",
+   "value": 3.6,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2, unadjusted percent change Nov. 2025-Nov. 2026 / unadjusted Oct.-Nov. 2026 / seasonally adjusted Oct.-Nov. 2026: Footwear 3.6 / -2.7 / -1.6",
+   "fetched_at": "2026-12-16T10:52:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c5",
+   "text": "apparel -2.7% Oct-Nov unadjusted",
+   "type": "SOURCED",
+   "value": -2.7,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2, unadjusted percent change Nov. 2025-Nov. 2026 / unadjusted Oct.-Nov. 2026 / seasonally adjusted Oct.-Nov. 2026: Apparel 3.8 / -2.7 / -0.1",
+   "fetched_at": "2026-12-16T10:52:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c6",
+   "text": "apparel -0.1% SA",
+   "type": "SOURCED",
+   "value": -0.1,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "cpi.nr0: The apparel index decreased 0.1 percent over the month after increasing 0.1 percent in October.",
+   "fetched_at": "2026-12-16T10:52:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c7",
+   "text": "$150 of clothes a year ago",
+   "type": "HYPOTHETICAL",
+   "value": 150,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [],
+   "formula": "",
+   "assumptions": "Hypothetical $150 purchase, prices moving with the national index"
+  },
+  {
+   "id": "c8",
+   "text": "about $155.70",
+   "type": "DERIVED",
+   "value": 155.7,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "c7"
+   ],
+   "formula": "150+wallet.pct_of(150,3.8)",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "5755e3a13844becdfea525a823708f1da9349625f77cd6715c6f82bbba7af519"
+}

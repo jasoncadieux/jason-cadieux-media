@@ -1,0 +1,117 @@
+{
+ "slot_id": "2026-12-16T17:30",
+ "platform": "facebook",
+ "tag": "MONEY",
+ "headline": "The monthly commuter benefit limit goes to $350 in 2027",
+ "big": "$350",
+ "label": "Monthly limit for transit and for parking, 2027",
+ "bars": [
+  [
+   "2026",
+   340
+  ],
+  [
+   "2027",
+   350
+  ]
+ ],
+ "bar_fmt": "money_plain",
+ "meaning": "Used in full, that's $4,200 over the year for transit or for parking. It only helps if your employer offers it.",
+ "note": "Limit only; your employer's plan sets what is available.",
+ "source": "Source: IRS, IR-2026-133, Nov. 5, 2026",
+ "chart_source": "irs.newsroom",
+ "caption": "For anyone taking the bus or train home tonight: if your employer offers a commuter benefit, the monthly limit goes to $350 in 2027, the IRS says. That's up $10 from this year. The same $350 limit applies to qualified parking. Used in full all 12 months, it comes to $4,200 for the year. Not every employer has one, so HR would be the place to check. Does your job offer it?\n\nSource: IRS, IR-2026-133, Nov. 5, 2026.",
+ "first_comment": "Source: https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+ "originality_element": "2026 vs 2027 chart + full-year total",
+ "question": true,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "c4": "PASS"
+ },
+ "id": "2026-12-16T1730",
+ "image": "queue/packets/2026-12-16T1730.png",
+ "rendered_from_claims": true,
+ "card_text": "The monthly commuter benefit limit goes to $350 in 2027 $350 Monthly limit for transit and for parking, 2027 Used in full, that's $4,200 over the year for transit or for parking. It only helps if your employer offers it.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "$350 monthly limit 2027, transportation and parking",
+   "type": "SOURCED",
+   "value": 350,
+   "unit": "USD/mo",
+   "period": "tax year 2027",
+   "source_id": "irs.newsroom",
+   "evidence": "Release (read 3 times, first part paraphrased): monthly limit for the qualified transportation fringe benefit and for qualified parking rises for tax year 2027; quoted: 'the monthly limitation for qualified parking increases to $350, up $10 from 2026.'",
+   "fetched_at": "2026-12-16T10:52:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "up $10 from 2026",
+   "type": "SOURCED",
+   "value": 10,
+   "unit": "USD",
+   "period": "2026 to 2027",
+   "source_id": "irs.newsroom",
+   "evidence": "Release (read 3 times, first part paraphrased): monthly limit for the qualified transportation fringe benefit and for qualified parking rises for tax year 2027; quoted: 'the monthly limitation for qualified parking increases to $350, up $10 from 2026.'",
+   "fetched_at": "2026-12-16T10:52:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "$340 in 2026",
+   "type": "DERIVED",
+   "value": 340,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "c2"
+   ],
+   "formula": "350-10",
+   "assumptions": ""
+  },
+  {
+   "id": "c4",
+   "text": "$4,200 a year",
+   "type": "DERIVED",
+   "value": 4200,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1"
+   ],
+   "formula": "350*12",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "73c83f9c7c4a3bcb873c15d6ba1283fd394cfbd17be6ac57afae9e30ebdefe40"
+}

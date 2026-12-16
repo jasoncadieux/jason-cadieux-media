@@ -1,0 +1,229 @@
+{
+ "slot_id": "2026-12-16T15:00",
+ "platform": "facebook",
+ "tag": "EXPLAINER",
+ "headline": "Being in the 22% bracket doesn't mean you pay 22%",
+ "big": "12.9%",
+ "label": "Federal income tax on $60,000 of taxable income, single, 2027",
+ "chips": [
+  "10% on the first $12,800: $1,280",
+  "12% up to $52,025: $4,707",
+  "22% on the last $7,975: $1,754.50"
+ ],
+ "meaning": "Total: $7,741.50. Only the part above $52,025 is taxed at 22%.",
+ "note": "Example only: single filer, 2027 rates, $60,000 left after deductions, ordinary income, before any credits.",
+ "source": "Source: IRS, IR-2026-133, Nov. 5, 2026",
+ "caption": "A lot of people think moving into a higher tax bracket means all their income gets taxed at that rate. It doesn't. Take a single person with $60,000 of taxable income in 2027, after deductions. Using the IRS brackets, the first $12,800 is taxed at 10%, which is $1,280. The part from there to $52,025 is taxed at 12%, or $4,707. Only the last $7,975 gets the 22% rate, and that's $1,754.50. The total is $7,741.50, about 12.9% of the $60,000, before any credits.\n\nSource: IRS, IR-2026-133, Nov. 5, 2026.",
+ "first_comment": "Source: https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+ "originality_element": "worked bracket-by-bracket example",
+ "recompute": [
+  {
+   "fn": "pct_of",
+   "args": [
+    12800,
+    10
+   ],
+   "expect": 1280
+  },
+  {
+   "fn": "pct_of",
+   "args": [
+    39225,
+    12
+   ],
+   "expect": 4707
+  },
+  {
+   "fn": "pct_of",
+   "args": [
+    7975,
+    22
+   ],
+   "expect": 1754.5
+  }
+ ],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "c4": "PASS",
+  "c5": "PASS",
+  "c6": "PASS",
+  "c7": "PASS",
+  "c8": "PASS",
+  "c9": "PASS"
+ },
+ "id": "2026-12-16T1500",
+ "image": "queue/packets/2026-12-16T1500.png",
+ "rendered_from_claims": true,
+ "card_text": "Being in the 22% bracket doesn't mean you pay 22% 12.9% Federal income tax on $60,000 of taxable income, single, 2027 Total: $7,741.50. Only the part above $52,025 is taxed at 22%.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "10% up to $12,800, single",
+   "type": "SOURCED",
+   "value": 12800,
+   "unit": "USD",
+   "period": "tax year 2027",
+   "source_id": "irs.newsroom",
+   "evidence": "12% for incomes over $12,800 ($25,600 for married couples filing jointly). The lowest rate is 10% for incomes of single individuals with incomes of $12,800 or less",
+   "fetched_at": "2026-12-16T10:52:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "12% over $12,800, single",
+   "type": "SOURCED",
+   "value": 12,
+   "unit": "%",
+   "period": "tax year 2027",
+   "source_id": "irs.newsroom",
+   "evidence": "12% for incomes over $12,800 ($25,600 for married couples filing jointly). The lowest rate is 10% for incomes of single individuals with incomes of $12,800 or less",
+   "fetched_at": "2026-12-16T10:52:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "22% over $52,025, single",
+   "type": "SOURCED",
+   "value": 52025,
+   "unit": "USD",
+   "period": "tax year 2027",
+   "source_id": "irs.newsroom",
+   "evidence": "22% for incomes over $52,025 ($104,050 for married couples filing jointly);",
+   "fetched_at": "2026-12-16T10:52:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c4",
+   "text": "single filer, $60,000 taxable income",
+   "type": "HYPOTHETICAL",
+   "value": 60000,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [],
+   "formula": "",
+   "assumptions": "Hypothetical single filer, $60,000 ordinary taxable income after deductions, tax year 2027, before credits"
+  },
+  {
+   "id": "c5",
+   "text": "$1,280 at 10%",
+   "type": "DERIVED",
+   "value": 1280,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "c4"
+   ],
+   "formula": "wallet.pct_of(12800,10)",
+   "assumptions": ""
+  },
+  {
+   "id": "c6",
+   "text": "$4,707 at 12%",
+   "type": "DERIVED",
+   "value": 4707,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "c2",
+    "c3",
+    "c4"
+   ],
+   "formula": "wallet.pct_of(52025-12800=39225,12)",
+   "assumptions": ""
+  },
+  {
+   "id": "c7",
+   "text": "$7,975 at 22% = $1,754.50",
+   "type": "DERIVED",
+   "value": 1754.5,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c3",
+    "c4"
+   ],
+   "formula": "wallet.pct_of(60000-52025=7975,22)",
+   "assumptions": ""
+  },
+  {
+   "id": "c8",
+   "text": "total $7,741.50",
+   "type": "DERIVED",
+   "value": 7741.5,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c5",
+    "c6",
+    "c7"
+   ],
+   "formula": "1280+4707+1754.50",
+   "assumptions": ""
+  },
+  {
+   "id": "c9",
+   "text": "about 12.9% of $60,000",
+   "type": "DERIVED",
+   "value": 12.9,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c8",
+    "c4"
+   ],
+   "formula": "7741.5/60000 = 12.9025%",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "44a4f4783ee464b9442caf951a7421a12f53dee8ba3ed72a7a6823e3b8677344"
+}

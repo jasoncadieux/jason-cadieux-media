@@ -1,0 +1,149 @@
+{
+ "slot_id": "2026-12-16T12:30",
+ "platform": "facebook",
+ "tag": "HOUSING",
+ "headline": "Furniture is a little cheaper than a year ago",
+ "big": "-1.9%",
+ "label": "Furniture and bedding prices, 12 months to Nov 2026",
+ "chips": [
+  "Appliances overall: +1.1%",
+  "Major appliances: -0.6%"
+ ],
+ "meaning": "A $1,000 couch or bed from a year ago would be about $981 now at that pace.",
+ "note": "Hypothetical purchase; national average price change, not a store price.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "Setting up a new place? Here's one cost that went down. Furniture and bedding prices are 1.9% lower than a year ago, the Bureau of Labor Statistics says, and they slipped another 0.6% in November. A $1,000 couch from last year would be about $981 at that pace. Appliances are mixed. As a group they're up 1.1% over the year, while major appliances are down 0.6%.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+ "originality_element": "cost of furnishing a home: furniture vs appliances + dollar example",
+ "recompute": [
+  {
+   "fn": "pct_of",
+   "args": [
+    1000,
+    1.9
+   ],
+   "expect": 19.0
+  }
+ ],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "c4": "PASS",
+  "c5": "PASS",
+  "c6": "PASS"
+ },
+ "id": "2026-12-16T1230",
+ "image": "queue/packets/2026-12-16T1230.png",
+ "rendered_from_claims": true,
+ "card_text": "Furniture is a little cheaper than a year ago -1.9% Furniture and bedding prices, 12 months to Nov 2026 A $1,000 couch or bed from a year ago would be about $981 now at that pace.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "furniture and bedding -1.9% y/y",
+   "type": "SOURCED",
+   "value": -1.9,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2, unadjusted percent change Nov. 2025-Nov. 2026 / unadjusted Oct.-Nov. 2026 / seasonally adjusted Oct.-Nov. 2026: Furniture and bedding -1.9 / -0.6 / -0.6",
+   "fetched_at": "2026-12-16T10:52:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "furniture and bedding -0.6% in Nov",
+   "type": "SOURCED",
+   "value": -0.6,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2, unadjusted percent change Nov. 2025-Nov. 2026 / unadjusted Oct.-Nov. 2026 / seasonally adjusted Oct.-Nov. 2026: Furniture and bedding -1.9 / -0.6 / -0.6",
+   "fetched_at": "2026-12-16T10:52:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "appliances +1.1%",
+   "type": "SOURCED",
+   "value": 1.1,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2, unadjusted percent change Nov. 2025-Nov. 2026 / unadjusted Oct.-Nov. 2026 / seasonally adjusted Oct.-Nov. 2026: Appliances 1.1 / -0.9 / -0.1",
+   "fetched_at": "2026-12-16T10:52:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c4",
+   "text": "major appliances -0.6%",
+   "type": "SOURCED",
+   "value": -0.6,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2, unadjusted percent change Nov. 2025-Nov. 2026 / unadjusted Oct.-Nov. 2026 / seasonally adjusted Oct.-Nov. 2026: Major appliances -0.6 / -0.2 / 0.9",
+   "fetched_at": "2026-12-16T10:52:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c5",
+   "text": "$1,000 couch a year ago",
+   "type": "HYPOTHETICAL",
+   "value": 1000,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [],
+   "formula": "",
+   "assumptions": "Hypothetical $1,000 purchase, price moving with the national index"
+  },
+  {
+   "id": "c6",
+   "text": "about $981",
+   "type": "DERIVED",
+   "value": 981,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "c5"
+   ],
+   "formula": "1000-wallet.pct_of(1000,1.9)",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "6427a7ee76040af7ffa89897d7499357dc320d5dbabda17435e4a1aafafc0a6c"
+}
