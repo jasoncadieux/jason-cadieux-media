@@ -1,0 +1,133 @@
+{
+ "slot_id": "2026-12-17T12:30",
+ "platform": "facebook",
+ "tag": "HOUSING",
+ "headline": "Lodging away from home is up 10.3% in a year",
+ "big": "+10.3%",
+ "label": "Lodging away from home, 12 months to Nov 2026",
+ "chips": [
+  "November, seasonally adjusted: +4.3%",
+  "October, seasonally adjusted: +0.6%"
+ ],
+ "meaning": "A $200 room a year ago would run about $220.60 now at that pace.",
+ "note": "Hypothetical $200 night. The index covers hotels, motels and other stays; prices vary by city and date.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "Spending a night away from home costs noticeably more than it did last year. The Bureau of Labor Statistics says lodging away from home, the category that includes hotels and motels, is up 10.3% over the past 12 months. After seasonal adjustment it rose 4.3% in November alone, following a 0.6% increase in October. A $200 room a year ago would run about $220.60 at that pace. Any trips coming up for you?\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+ "originality_element": "12-month vs seasonally adjusted monthly jump, plus a dollar example",
+ "recompute": [
+  {
+   "fn": "pct_of",
+   "args": [
+    200,
+    10.3
+   ],
+   "expect": 20.6
+  }
+ ],
+ "question": true,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "c4": "PASS",
+  "c5": "PASS"
+ },
+ "id": "2026-12-17T1230",
+ "image": "queue/packets/2026-12-17T1230.png",
+ "rendered_from_claims": true,
+ "card_text": "Lodging away from home is up 10.3% in a year +10.3% Lodging away from home, 12 months to Nov 2026 A $200 room a year ago would run about $220.60 now at that pace.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "lodging away from home +10.3% y/y",
+   "type": "SOURCED",
+   "value": 10.3,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), columns: unadjusted percent change Nov. 2025-Nov. 2026 / Oct.-Nov. 2026 / seasonally adjusted Oct.-Nov. 2026: Lodging away from home 10.3 / 0.5 / 4.3",
+   "fetched_at": "2026-12-16T11:12:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "+4.3% in Nov, seasonally adjusted",
+   "type": "SOURCED",
+   "value": 4.3,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), columns: unadjusted percent change Nov. 2025-Nov. 2026 / Oct.-Nov. 2026 / seasonally adjusted Oct.-Nov. 2026: Lodging away from home 10.3 / 0.5 / 4.3; release text: 'lodging away from home jumped 4.3 percent in November after rising 0.6 percent in October' (seasonally adjusted)",
+   "fetched_at": "2026-12-16T11:12:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "+0.6% in Oct, seasonally adjusted",
+   "type": "SOURCED",
+   "value": 0.6,
+   "unit": "%",
+   "period": "Oct 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 seasonally adjusted Sep.-Oct. 2026: Lodging away from home 0.6",
+   "fetched_at": "2026-12-16T11:12:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c4",
+   "text": "$200 room a year ago",
+   "type": "HYPOTHETICAL",
+   "value": 200,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [],
+   "formula": "",
+   "assumptions": "Hypothetical $200 a night a year ago, moving with the BLS lodging away from home index"
+  },
+  {
+   "id": "c5",
+   "text": "about $220.60 now",
+   "type": "DERIVED",
+   "value": 220.6,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "c4"
+   ],
+   "formula": "200 + wallet.pct_of(200,10.3) = 220.60",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "69beecdaf80b13a4b3b1f49322b4c117786ecdeae98416e61654afea26a477bc"
+}

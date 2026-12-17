@@ -1,0 +1,563 @@
+{
+ "posts": [
+  {
+   "slot_id": "2026-12-17T07:30",
+   "platform": "facebook",
+   "tag": "HOUSING",
+   "headline": "The new-home supply was 8.0 months in October",
+   "big": "8.0",
+   "label": "Months' supply of new houses for sale, Oct 2026",
+   "chips": [
+    "Sept 2026: 9.3 months",
+    "Oct 2025: 9.0 months"
+   ],
+   "meaning": "The 470,000 new houses for sale equal about 8 months of sales at the current pace.",
+   "note": "Preliminary, seasonally adjusted estimates. The change from September has a margin of error of ±21.7%.",
+   "source": "Source: U.S. Census Bureau / HUD, Nov 25, 2026",
+   "caption": "Here's another way to look at the new-home market. The Census Bureau says there were 470,000 new houses for sale at the end of October. At the current sales rate, that's an 8.0-month supply, compared with 9.3 months in September and 9.0 months a year earlier. A lower number means the homes on the market would sell through faster. These are preliminary estimates, and the change from September has a margin of error of plus or minus 21.7%, so it may not be a real drop.\n\nSource: U.S. Census Bureau / HUD, New Residential Sales, Oct 2026.",
+   "first_comment": "Source: https://www.census.gov/construction/nrs/current/index.html",
+   "originality_element": "months' supply trend vs a month and a year earlier, with the margin of error stated",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "8.0 months' supply of new houses for sale, Oct 2026",
+     "type": "SOURCED",
+     "value": 8.0,
+     "unit": "months",
+     "period": "Oct 2026",
+     "source_id": "census.new_res_sales",
+     "evidence": "Press release CB26-188, Nov 25, 2026: 'This represents a supply of 8.0 months at the current sales rate. The months' supply is 14.0 percent (±21.7 percent)* below the September 2026 estimate of 9.3 months, and is 11.1 percent (±20.6 percent)* below the October 2025 estimate of 9.0 months.' 'The seasonally-adjusted estimate of new houses for sale at the end of October 2026 was 470,000.'",
+     "fetched_at": "2026-12-17T10:50:00+00:00",
+     "status": "preliminary"
+    },
+    {
+     "id": "c2",
+     "text": "9.3 months in Sep 2026",
+     "type": "SOURCED",
+     "value": 9.3,
+     "unit": "months",
+     "period": "Sep 2026",
+     "source_id": "census.new_res_sales",
+     "evidence": "Press release CB26-188, Nov 25, 2026: 'This represents a supply of 8.0 months at the current sales rate. The months' supply is 14.0 percent (±21.7 percent)* below the September 2026 estimate of 9.3 months, and is 11.1 percent (±20.6 percent)* below the October 2025 estimate of 9.0 months.' 'The seasonally-adjusted estimate of new houses for sale at the end of October 2026 was 470,000.'",
+     "fetched_at": "2026-12-17T10:50:00+00:00",
+     "status": "revised"
+    },
+    {
+     "id": "c3",
+     "text": "9.0 months in Oct 2025",
+     "type": "SOURCED",
+     "value": 9.0,
+     "unit": "months",
+     "period": "Oct 2025",
+     "source_id": "census.new_res_sales",
+     "evidence": "Press release CB26-188, Nov 25, 2026: 'This represents a supply of 8.0 months at the current sales rate. The months' supply is 14.0 percent (±21.7 percent)* below the September 2026 estimate of 9.3 months, and is 11.1 percent (±20.6 percent)* below the October 2025 estimate of 9.0 months.' 'The seasonally-adjusted estimate of new houses for sale at the end of October 2026 was 470,000.'",
+     "fetched_at": "2026-12-17T10:50:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c4",
+     "text": "470,000 new houses for sale, end of Oct 2026",
+     "type": "SOURCED",
+     "value": 470000,
+     "unit": "houses",
+     "period": "Oct 2026",
+     "source_id": "census.new_res_sales",
+     "evidence": "Press release CB26-188, Nov 25, 2026: 'This represents a supply of 8.0 months at the current sales rate. The months' supply is 14.0 percent (±21.7 percent)* below the September 2026 estimate of 9.3 months, and is 11.1 percent (±20.6 percent)* below the October 2025 estimate of 9.0 months.' 'The seasonally-adjusted estimate of new houses for sale at the end of October 2026 was 470,000.'",
+     "fetched_at": "2026-12-17T10:50:00+00:00",
+     "status": "preliminary"
+    },
+    {
+     "id": "c5",
+     "text": "margin of error on change from September +/-21.7%",
+     "type": "SOURCED",
+     "value": 21.7,
+     "unit": "%",
+     "period": "Oct 2026",
+     "source_id": "census.new_res_sales",
+     "evidence": "Press release CB26-188, Nov 25, 2026: 'This represents a supply of 8.0 months at the current sales rate. The months' supply is 14.0 percent (±21.7 percent)* below the September 2026 estimate of 9.3 months, and is 11.1 percent (±20.6 percent)* below the October 2025 estimate of 9.0 months.' 'The seasonally-adjusted estimate of new houses for sale at the end of October 2026 was 470,000.'",
+     "fetched_at": "2026-12-17T10:50:00+00:00",
+     "status": "preliminary"
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS",
+    "c5": "PASS"
+   }
+  },
+  {
+   "slot_id": "2026-12-17T10:00",
+   "platform": "facebook",
+   "tag": "MONEY",
+   "headline": "Prescription drugs cost 3.8% less than a year ago",
+   "big": "-3.8%",
+   "label": "Prescription drug prices, 12 months to Nov 2026",
+   "chips": [
+    "Physicians' services: +2.7%",
+    "Hospital services: +5.7%",
+    "Dental services: +5.9%"
+   ],
+   "meaning": "A $100 prescription at last year's price would be about $96.20 if it moved with the index.",
+   "note": "Hypothetical $100 item. The index tracks average prices; what you pay depends on your plan and pharmacy.",
+   "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+   "caption": "Not everything at the doctor's office is getting more expensive. Prescription drug prices are down 3.8% from a year ago, according to the Bureau of Labor Statistics. Services are going the other way: hospital services are up 5.7%, dental services 5.9% and physicians' services 2.7%. In dollars, a $100 prescription at last year's price would be about $96.20 if it moved with the index, though what you pay depends on your plan and pharmacy.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+   "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+   "originality_element": "drugs vs medical services split, plus a dollar example",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "prescription drugs -3.8% y/y",
+     "type": "SOURCED",
+     "value": -3.8,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), columns: unadjusted percent change Nov. 2025-Nov. 2026 / Oct.-Nov. 2026 / seasonally adjusted Oct.-Nov. 2026: Prescription drugs -3.8 / 0.3 / 0.3 (medical care commodities -2.6 / 0.4 / 0.4)",
+     "fetched_at": "2026-12-16T11:12:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "physicians' services +2.7% y/y",
+     "type": "SOURCED",
+     "value": 2.7,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), columns: unadjusted percent change Nov. 2025-Nov. 2026 / Oct.-Nov. 2026 / seasonally adjusted Oct.-Nov. 2026: Physicians' services 2.7 / 0.2 / 0.2",
+     "fetched_at": "2026-12-16T11:12:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "hospital services +5.7% y/y",
+     "type": "SOURCED",
+     "value": 5.7,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), columns: unadjusted percent change Nov. 2025-Nov. 2026 / Oct.-Nov. 2026 / seasonally adjusted Oct.-Nov. 2026: Hospital services 5.7 / 0.0 / 0.0",
+     "fetched_at": "2026-12-16T11:12:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c4",
+     "text": "dental services +5.9% y/y",
+     "type": "SOURCED",
+     "value": 5.9,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), columns: unadjusted percent change Nov. 2025-Nov. 2026 / Oct.-Nov. 2026 / seasonally adjusted Oct.-Nov. 2026: Dental services 5.9 / -0.4 / -0.4",
+     "fetched_at": "2026-12-16T11:12:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c5",
+     "text": "$100 prescription at last year's price",
+     "type": "HYPOTHETICAL",
+     "value": 100,
+     "unit": "USD",
+     "assumptions": "Hypothetical $100 prescription a year ago, moving with the BLS prescription drug index"
+    },
+    {
+     "id": "c6",
+     "text": "about $96.20 now",
+     "type": "DERIVED",
+     "value": 96.2,
+     "inputs": [
+      "c1",
+      "c5"
+     ],
+     "formula": "100 - wallet.pct_of(100,3.8) = 96.20"
+    }
+   ],
+   "recompute": [
+    {
+     "fn": "pct_of",
+     "args": [
+      100,
+      3.8
+     ],
+     "expect": 3.8
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS",
+    "c5": "PASS",
+    "c6": "PASS"
+   }
+  },
+  {
+   "slot_id": "2026-12-17T12:30",
+   "platform": "facebook",
+   "tag": "HOUSING",
+   "headline": "Lodging away from home is up 10.3% in a year",
+   "big": "+10.3%",
+   "label": "Lodging away from home, 12 months to Nov 2026",
+   "chips": [
+    "November, seasonally adjusted: +4.3%",
+    "October, seasonally adjusted: +0.6%"
+   ],
+   "meaning": "A $200 room a year ago would run about $220.60 now at that pace.",
+   "note": "Hypothetical $200 night. The index covers hotels, motels and other stays; prices vary by city and date.",
+   "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+   "caption": "Spending a night away from home costs noticeably more than it did last year. The Bureau of Labor Statistics says lodging away from home, the category that includes hotels and motels, is up 10.3% over the past 12 months. After seasonal adjustment it rose 4.3% in November alone, following a 0.6% increase in October. A $200 room a year ago would run about $220.60 at that pace. Any trips coming up for you?\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+   "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+   "originality_element": "12-month vs seasonally adjusted monthly jump, plus a dollar example",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "lodging away from home +10.3% y/y",
+     "type": "SOURCED",
+     "value": 10.3,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), columns: unadjusted percent change Nov. 2025-Nov. 2026 / Oct.-Nov. 2026 / seasonally adjusted Oct.-Nov. 2026: Lodging away from home 10.3 / 0.5 / 4.3",
+     "fetched_at": "2026-12-16T11:12:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "+4.3% in Nov, seasonally adjusted",
+     "type": "SOURCED",
+     "value": 4.3,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), columns: unadjusted percent change Nov. 2025-Nov. 2026 / Oct.-Nov. 2026 / seasonally adjusted Oct.-Nov. 2026: Lodging away from home 10.3 / 0.5 / 4.3; release text: 'lodging away from home jumped 4.3 percent in November after rising 0.6 percent in October' (seasonally adjusted)",
+     "fetched_at": "2026-12-16T11:12:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "+0.6% in Oct, seasonally adjusted",
+     "type": "SOURCED",
+     "value": 0.6,
+     "unit": "%",
+     "period": "Oct 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 seasonally adjusted Sep.-Oct. 2026: Lodging away from home 0.6",
+     "fetched_at": "2026-12-16T11:12:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c4",
+     "text": "$200 room a year ago",
+     "type": "HYPOTHETICAL",
+     "value": 200,
+     "unit": "USD",
+     "assumptions": "Hypothetical $200 a night a year ago, moving with the BLS lodging away from home index"
+    },
+    {
+     "id": "c5",
+     "text": "about $220.60 now",
+     "type": "DERIVED",
+     "value": 220.6,
+     "inputs": [
+      "c1",
+      "c4"
+     ],
+     "formula": "200 + wallet.pct_of(200,10.3) = 220.60"
+    }
+   ],
+   "recompute": [
+    {
+     "fn": "pct_of",
+     "args": [
+      200,
+      10.3
+     ],
+     "expect": 20.6
+    }
+   ],
+   "question": true,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS",
+    "c5": "PASS"
+   }
+  },
+  {
+   "slot_id": "2026-12-17T15:00",
+   "platform": "facebook",
+   "tag": "EXPLAINER",
+   "headline": "The child tax credit goes to $2,300 per child for 2027",
+   "big": "$4,600",
+   "label": "Most a family with two qualifying children could claim, 2027",
+   "chips": [
+    "Per child: $2,300, up $100 from 2026",
+    "Refundable part, per child: up to $1,800",
+    "Two children: up to $3,600 refundable"
+   ],
+   "meaning": "The refundable part can come back as a refund even if you owe no tax.",
+   "note": "Example only: top amounts. Income limits and other rules decide what a family actually gets.",
+   "source": "Source: IRS, IR-2026-133, Nov. 5, 2026",
+   "caption": "The IRS says the maximum child tax credit for 2027 is $2,300 per child, up $100 from 2026. Up to $1,800 of it is refundable, which means that part can come back as a refund even if you owe no tax. For a family with two qualifying children, the top amounts work out to $4,600, with up to $3,600 of that refundable. Those are maximums, and income limits and other rules decide what a family actually gets.\n\nSource: IRS, IR-2026-133, Nov. 5, 2026.",
+   "first_comment": "Source: https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+   "originality_element": "two-child household scenario with refundable part split out",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "child tax credit max $2,300 for 2027",
+     "type": "SOURCED",
+     "value": 2300,
+     "unit": "USD",
+     "period": "tax year 2027",
+     "source_id": "irs.newsroom",
+     "evidence": "'The maximum amount of the child tax credit for 2027 is $2,300, an increase of $100 from 2026.' 'For tax year 2027, the amount of credit that may be refundable is $1,800, also up $100 from 2026.'",
+     "fetched_at": "2026-12-16T12:43:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "up $100 from 2026",
+     "type": "SOURCED",
+     "value": 100,
+     "unit": "USD",
+     "period": "2026 to 2027",
+     "source_id": "irs.newsroom",
+     "evidence": "'The maximum amount of the child tax credit for 2027 is $2,300, an increase of $100 from 2026.' 'For tax year 2027, the amount of credit that may be refundable is $1,800, also up $100 from 2026.'",
+     "fetched_at": "2026-12-16T12:43:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "up to $1,800 refundable",
+     "type": "SOURCED",
+     "value": 1800,
+     "unit": "USD",
+     "period": "tax year 2027",
+     "source_id": "irs.newsroom",
+     "evidence": "'The maximum amount of the child tax credit for 2027 is $2,300, an increase of $100 from 2026.' 'For tax year 2027, the amount of credit that may be refundable is $1,800, also up $100 from 2026.'",
+     "fetched_at": "2026-12-16T12:43:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c4",
+     "text": "family with two qualifying children",
+     "type": "HYPOTHETICAL",
+     "value": 2,
+     "unit": "children",
+     "assumptions": "Hypothetical family with two qualifying children claiming the maximum, tax year 2027; ignores income limits and other rules"
+    },
+    {
+     "id": "c5",
+     "text": "$4,600 maximum for two children",
+     "type": "DERIVED",
+     "value": 4600,
+     "inputs": [
+      "c1",
+      "c4"
+     ],
+     "formula": "wallet.pct_of(2300,200) = 4600"
+    },
+    {
+     "id": "c6",
+     "text": "$3,600 refundable for two children",
+     "type": "DERIVED",
+     "value": 3600,
+     "inputs": [
+      "c3",
+      "c4"
+     ],
+     "formula": "wallet.pct_of(1800,200) = 3600"
+    }
+   ],
+   "recompute": [
+    {
+     "fn": "pct_of",
+     "args": [
+      2300,
+      200
+     ],
+     "expect": 4600
+    },
+    {
+     "fn": "pct_of",
+     "args": [
+      1800,
+      200
+     ],
+     "expect": 3600
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS",
+    "c5": "PASS",
+    "c6": "PASS"
+   }
+  },
+  {
+   "slot_id": "2026-12-17T17:30",
+   "platform": "facebook",
+   "tag": "MONEY",
+   "headline": "The adoption credit goes up to $18,250 for 2027",
+   "big": "$18,250",
+   "label": "Maximum adoption credit, tax year 2027",
+   "bars": [
+    [
+     "2026",
+     17670
+    ],
+    [
+     "2027",
+     18250
+    ]
+   ],
+   "bar_fmt": "money_plain",
+   "meaning": "That's $580 more than this year, and up to $5,280 of the 2027 credit may be refundable.",
+   "note": "A ceiling, not a payment. The credit covers qualified adoption expenses up to the limit, and other rules apply.",
+   "source": "Source: IRS, IR-2026-133, Nov. 5, 2026",
+   "chart_source": "irs.newsroom",
+   "caption": "For families adopting, the IRS says the maximum adoption credit for tax year 2027 is the amount of qualified adoption expenses up to $18,250, up from $17,670 for 2026. That's $580 more. Up to $5,280 of the 2027 credit may be refundable. The credit is based on expenses a family actually pays, so $18,250 is a ceiling, not an amount anyone is automatically owed.\n\nSource: IRS, IR-2026-133, Nov. 5, 2026.",
+   "first_comment": "Source: https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+   "originality_element": "2026 vs 2027 chart with the dollar change and refundable part",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "adoption credit max $18,250 for 2027",
+     "type": "SOURCED",
+     "value": 18250,
+     "unit": "USD",
+     "period": "tax year 2027",
+     "source_id": "irs.newsroom",
+     "evidence": "'The maximum credit allowed for adoptions for tax year 2027 is the amount of qualified adoption expenses up to $18,250, up from $17,670 for 2026.' 'For tax year 2027, the amount of credit that may be refundable is $5,280.'",
+     "fetched_at": "2026-12-16T12:43:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "$17,670 for 2026",
+     "type": "SOURCED",
+     "value": 17670,
+     "unit": "USD",
+     "period": "tax year 2026",
+     "source_id": "irs.newsroom",
+     "evidence": "'The maximum credit allowed for adoptions for tax year 2027 is the amount of qualified adoption expenses up to $18,250, up from $17,670 for 2026.' 'For tax year 2027, the amount of credit that may be refundable is $5,280.'",
+     "fetched_at": "2026-12-16T12:43:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "up to $5,280 refundable in 2027",
+     "type": "SOURCED",
+     "value": 5280,
+     "unit": "USD",
+     "period": "tax year 2027",
+     "source_id": "irs.newsroom",
+     "evidence": "'The maximum credit allowed for adoptions for tax year 2027 is the amount of qualified adoption expenses up to $18,250, up from $17,670 for 2026.' 'For tax year 2027, the amount of credit that may be refundable is $5,280.'",
+     "fetched_at": "2026-12-16T12:43:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c4",
+     "text": "$580 more than 2026",
+     "type": "DERIVED",
+     "value": 580,
+     "inputs": [
+      "c1",
+      "c2"
+     ],
+     "formula": "18250-17670 = 580"
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS"
+   }
+  },
+  {
+   "slot_id": "2026-12-17T20:00",
+   "platform": "facebook",
+   "tag": "MONEY",
+   "headline": "The IRS has mostly stopped mailing paper refund checks",
+   "big": "Sept. 30, 2025",
+   "label": "The IRS generally stopped issuing paper refund checks after this date",
+   "chips": [
+    "Limited exceptions apply",
+    "No bank account? The IRS encourages opening one"
+   ],
+   "meaning": "The IRS also says it will not call, text, email or send a pop-up asking for your bank account information.",
+   "note": "Applies to individual taxpayers, per the IRS reminder for the 2027 filing season.",
+   "source": "Source: IRS, IR-2026-149, Dec. 7, 2026",
+   "caption": "If you're expecting a tax refund next spring, a paper check in the mailbox is no longer the usual way it arrives. The IRS says it generally stopped issuing paper refund checks for individual taxpayers after Sept. 30, 2025, with limited exceptions. For people without a bank account, the agency encourages opening one so refunds can come by direct deposit. The IRS also says it will not call, text, email or send a pop-up message asking you for bank account information.\n\nSource: IRS, IR-2026-149, Dec. 7, 2026.",
+   "first_comment": "Source: https://www.irs.gov/newsroom/irs-reminder-get-ready-now-for-2027-filing-season",
+   "originality_element": "who is affected: individual filers, limited exceptions, plus the IRS's own no-contact statement",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "IRS generally stopped issuing paper refund checks after Sept. 30, 2025",
+     "type": "SOURCED",
+     "value": 20250930,
+     "unit": "date",
+     "period": "after Sept. 30, 2025",
+     "source_id": "irs.newsroom",
+     "evidence": "'generally stopped issuing paper tax refund checks for individual taxpayers after Sept. 30, 2025, with limited exceptions.' 'encourages taxpayers who do not have a bank account to open one so they can receive refunds by direct deposit.' 'will not call, text, email or send a pop-up message asking taxpayers to provide bank account information.'",
+     "fetched_at": "2026-12-16T13:15:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "limited exceptions",
+     "type": "SOURCED",
+     "value": 1,
+     "unit": "flag",
+     "period": "2026 filing season",
+     "source_id": "irs.newsroom",
+     "evidence": "'generally stopped issuing paper tax refund checks for individual taxpayers after Sept. 30, 2025, with limited exceptions.' 'encourages taxpayers who do not have a bank account to open one so they can receive refunds by direct deposit.' 'will not call, text, email or send a pop-up message asking taxpayers to provide bank account information.'",
+     "fetched_at": "2026-12-16T13:15:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "IRS encourages opening a bank account for direct deposit",
+     "type": "SOURCED",
+     "value": 1,
+     "unit": "flag",
+     "period": "2026 filing season",
+     "source_id": "irs.newsroom",
+     "evidence": "'generally stopped issuing paper tax refund checks for individual taxpayers after Sept. 30, 2025, with limited exceptions.' 'encourages taxpayers who do not have a bank account to open one so they can receive refunds by direct deposit.' 'will not call, text, email or send a pop-up message asking taxpayers to provide bank account information.'",
+     "fetched_at": "2026-12-16T13:15:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c4",
+     "text": "IRS will not call, text, email or pop-up for bank info",
+     "type": "SOURCED",
+     "value": 1,
+     "unit": "flag",
+     "period": "2026 filing season",
+     "source_id": "irs.newsroom",
+     "evidence": "'generally stopped issuing paper tax refund checks for individual taxpayers after Sept. 30, 2025, with limited exceptions.' 'encourages taxpayers who do not have a bank account to open one so they can receive refunds by direct deposit.' 'will not call, text, email or send a pop-up message asking taxpayers to provide bank account information.'",
+     "fetched_at": "2026-12-16T13:15:00+00:00",
+     "status": "final"
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS"
+   }
+  }
+ ]
+}

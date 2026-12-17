@@ -1,0 +1,161 @@
+{
+ "slot_id": "2026-12-17T15:00",
+ "platform": "facebook",
+ "tag": "EXPLAINER",
+ "headline": "The child tax credit goes to $2,300 per child for 2027",
+ "big": "$4,600",
+ "label": "Most a family with two qualifying children could claim, 2027",
+ "chips": [
+  "Per child: $2,300, up $100 from 2026",
+  "Refundable part, per child: up to $1,800",
+  "Two children: up to $3,600 refundable"
+ ],
+ "meaning": "The refundable part can come back as a refund even if you owe no tax.",
+ "note": "Example only: top amounts. Income limits and other rules decide what a family actually gets.",
+ "source": "Source: IRS, IR-2026-133, Nov. 5, 2026",
+ "caption": "The IRS says the maximum child tax credit for 2027 is $2,300 per child, up $100 from 2026. Up to $1,800 of it is refundable, which means that part can come back as a refund even if you owe no tax. For a family with two qualifying children, the top amounts work out to $4,600, with up to $3,600 of that refundable. Those are maximums, and income limits and other rules decide what a family actually gets.\n\nSource: IRS, IR-2026-133, Nov. 5, 2026.",
+ "first_comment": "Source: https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+ "originality_element": "two-child household scenario with refundable part split out",
+ "recompute": [
+  {
+   "fn": "pct_of",
+   "args": [
+    2300,
+    200
+   ],
+   "expect": 4600
+  },
+  {
+   "fn": "pct_of",
+   "args": [
+    1800,
+    200
+   ],
+   "expect": 3600
+  }
+ ],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "c4": "PASS",
+  "c5": "PASS",
+  "c6": "PASS"
+ },
+ "id": "2026-12-17T1500",
+ "image": "queue/packets/2026-12-17T1500.png",
+ "rendered_from_claims": true,
+ "card_text": "The child tax credit goes to $2,300 per child for 2027 $4,600 Most a family with two qualifying children could claim, 2027 The refundable part can come back as a refund even if you owe no tax.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "child tax credit max $2,300 for 2027",
+   "type": "SOURCED",
+   "value": 2300,
+   "unit": "USD",
+   "period": "tax year 2027",
+   "source_id": "irs.newsroom",
+   "evidence": "'The maximum amount of the child tax credit for 2027 is $2,300, an increase of $100 from 2026.' 'For tax year 2027, the amount of credit that may be refundable is $1,800, also up $100 from 2026.'",
+   "fetched_at": "2026-12-16T12:43:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "up $100 from 2026",
+   "type": "SOURCED",
+   "value": 100,
+   "unit": "USD",
+   "period": "2026 to 2027",
+   "source_id": "irs.newsroom",
+   "evidence": "'The maximum amount of the child tax credit for 2027 is $2,300, an increase of $100 from 2026.' 'For tax year 2027, the amount of credit that may be refundable is $1,800, also up $100 from 2026.'",
+   "fetched_at": "2026-12-16T12:43:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "up to $1,800 refundable",
+   "type": "SOURCED",
+   "value": 1800,
+   "unit": "USD",
+   "period": "tax year 2027",
+   "source_id": "irs.newsroom",
+   "evidence": "'The maximum amount of the child tax credit for 2027 is $2,300, an increase of $100 from 2026.' 'For tax year 2027, the amount of credit that may be refundable is $1,800, also up $100 from 2026.'",
+   "fetched_at": "2026-12-16T12:43:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c4",
+   "text": "family with two qualifying children",
+   "type": "HYPOTHETICAL",
+   "value": 2,
+   "unit": "children",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [],
+   "formula": "",
+   "assumptions": "Hypothetical family with two qualifying children claiming the maximum, tax year 2027; ignores income limits and other rules"
+  },
+  {
+   "id": "c5",
+   "text": "$4,600 maximum for two children",
+   "type": "DERIVED",
+   "value": 4600,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "c4"
+   ],
+   "formula": "wallet.pct_of(2300,200) = 4600",
+   "assumptions": ""
+  },
+  {
+   "id": "c6",
+   "text": "$3,600 refundable for two children",
+   "type": "DERIVED",
+   "value": 3600,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c3",
+    "c4"
+   ],
+   "formula": "wallet.pct_of(1800,200) = 3600",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "6ebfe97cb82f78f3782523c959e9f22f61c7a641f1b73403b544671ae242a857"
+}

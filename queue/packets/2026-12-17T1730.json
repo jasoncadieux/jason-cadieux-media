@@ -1,0 +1,115 @@
+{
+ "slot_id": "2026-12-17T17:30",
+ "platform": "facebook",
+ "tag": "MONEY",
+ "headline": "The adoption credit goes up to $18,250 for 2027",
+ "big": "$18,250",
+ "label": "Maximum adoption credit, tax year 2027",
+ "bars": [
+  [
+   "2026",
+   17670
+  ],
+  [
+   "2027",
+   18250
+  ]
+ ],
+ "bar_fmt": "money_plain",
+ "meaning": "That's $580 more than this year, and up to $5,280 of the 2027 credit may be refundable.",
+ "note": "A ceiling, not a payment. The credit covers qualified adoption expenses up to the limit, and other rules apply.",
+ "source": "Source: IRS, IR-2026-133, Nov. 5, 2026",
+ "chart_source": "irs.newsroom",
+ "caption": "For families adopting, the IRS says the maximum adoption credit for tax year 2027 is the amount of qualified adoption expenses up to $18,250, up from $17,670 for 2026. That's $580 more. Up to $5,280 of the 2027 credit may be refundable. The credit is based on expenses a family actually pays, so $18,250 is a ceiling, not an amount anyone is automatically owed.\n\nSource: IRS, IR-2026-133, Nov. 5, 2026.",
+ "first_comment": "Source: https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+ "originality_element": "2026 vs 2027 chart with the dollar change and refundable part",
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "c4": "PASS"
+ },
+ "id": "2026-12-17T1730",
+ "image": "queue/packets/2026-12-17T1730.png",
+ "rendered_from_claims": true,
+ "card_text": "The adoption credit goes up to $18,250 for 2027 $18,250 Maximum adoption credit, tax year 2027 That's $580 more than this year, and up to $5,280 of the 2027 credit may be refundable.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "adoption credit max $18,250 for 2027",
+   "type": "SOURCED",
+   "value": 18250,
+   "unit": "USD",
+   "period": "tax year 2027",
+   "source_id": "irs.newsroom",
+   "evidence": "'The maximum credit allowed for adoptions for tax year 2027 is the amount of qualified adoption expenses up to $18,250, up from $17,670 for 2026.' 'For tax year 2027, the amount of credit that may be refundable is $5,280.'",
+   "fetched_at": "2026-12-16T12:43:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "$17,670 for 2026",
+   "type": "SOURCED",
+   "value": 17670,
+   "unit": "USD",
+   "period": "tax year 2026",
+   "source_id": "irs.newsroom",
+   "evidence": "'The maximum credit allowed for adoptions for tax year 2027 is the amount of qualified adoption expenses up to $18,250, up from $17,670 for 2026.' 'For tax year 2027, the amount of credit that may be refundable is $5,280.'",
+   "fetched_at": "2026-12-16T12:43:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "up to $5,280 refundable in 2027",
+   "type": "SOURCED",
+   "value": 5280,
+   "unit": "USD",
+   "period": "tax year 2027",
+   "source_id": "irs.newsroom",
+   "evidence": "'The maximum credit allowed for adoptions for tax year 2027 is the amount of qualified adoption expenses up to $18,250, up from $17,670 for 2026.' 'For tax year 2027, the amount of credit that may be refundable is $5,280.'",
+   "fetched_at": "2026-12-16T12:43:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c4",
+   "text": "$580 more than 2026",
+   "type": "DERIVED",
+   "value": 580,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "c2"
+   ],
+   "formula": "18250-17670 = 580",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "eba03518c678e04a46293a761e88716c6d4f21397e1b088a9d413e9d2bd42a64"
+}

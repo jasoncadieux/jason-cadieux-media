@@ -1,0 +1,150 @@
+{
+ "slot_id": "2026-12-17T10:00",
+ "platform": "facebook",
+ "tag": "MONEY",
+ "headline": "Prescription drugs cost 3.8% less than a year ago",
+ "big": "-3.8%",
+ "label": "Prescription drug prices, 12 months to Nov 2026",
+ "chips": [
+  "Physicians' services: +2.7%",
+  "Hospital services: +5.7%",
+  "Dental services: +5.9%"
+ ],
+ "meaning": "A $100 prescription at last year's price would be about $96.20 if it moved with the index.",
+ "note": "Hypothetical $100 item. The index tracks average prices; what you pay depends on your plan and pharmacy.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "Not everything at the doctor's office is getting more expensive. Prescription drug prices are down 3.8% from a year ago, according to the Bureau of Labor Statistics. Services are going the other way: hospital services are up 5.7%, dental services 5.9% and physicians' services 2.7%. In dollars, a $100 prescription at last year's price would be about $96.20 if it moved with the index, though what you pay depends on your plan and pharmacy.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+ "originality_element": "drugs vs medical services split, plus a dollar example",
+ "recompute": [
+  {
+   "fn": "pct_of",
+   "args": [
+    100,
+    3.8
+   ],
+   "expect": 3.8
+  }
+ ],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "c4": "PASS",
+  "c5": "PASS",
+  "c6": "PASS"
+ },
+ "id": "2026-12-17T1000",
+ "image": "queue/packets/2026-12-17T1000.png",
+ "rendered_from_claims": true,
+ "card_text": "Prescription drugs cost 3.8% less than a year ago -3.8% Prescription drug prices, 12 months to Nov 2026 A $100 prescription at last year's price would be about $96.20 if it moved with the index.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "prescription drugs -3.8% y/y",
+   "type": "SOURCED",
+   "value": -3.8,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), columns: unadjusted percent change Nov. 2025-Nov. 2026 / Oct.-Nov. 2026 / seasonally adjusted Oct.-Nov. 2026: Prescription drugs -3.8 / 0.3 / 0.3 (medical care commodities -2.6 / 0.4 / 0.4)",
+   "fetched_at": "2026-12-16T11:12:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "physicians' services +2.7% y/y",
+   "type": "SOURCED",
+   "value": 2.7,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), columns: unadjusted percent change Nov. 2025-Nov. 2026 / Oct.-Nov. 2026 / seasonally adjusted Oct.-Nov. 2026: Physicians' services 2.7 / 0.2 / 0.2",
+   "fetched_at": "2026-12-16T11:12:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "hospital services +5.7% y/y",
+   "type": "SOURCED",
+   "value": 5.7,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), columns: unadjusted percent change Nov. 2025-Nov. 2026 / Oct.-Nov. 2026 / seasonally adjusted Oct.-Nov. 2026: Hospital services 5.7 / 0.0 / 0.0",
+   "fetched_at": "2026-12-16T11:12:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c4",
+   "text": "dental services +5.9% y/y",
+   "type": "SOURCED",
+   "value": 5.9,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), columns: unadjusted percent change Nov. 2025-Nov. 2026 / Oct.-Nov. 2026 / seasonally adjusted Oct.-Nov. 2026: Dental services 5.9 / -0.4 / -0.4",
+   "fetched_at": "2026-12-16T11:12:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c5",
+   "text": "$100 prescription at last year's price",
+   "type": "HYPOTHETICAL",
+   "value": 100,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [],
+   "formula": "",
+   "assumptions": "Hypothetical $100 prescription a year ago, moving with the BLS prescription drug index"
+  },
+  {
+   "id": "c6",
+   "text": "about $96.20 now",
+   "type": "DERIVED",
+   "value": 96.2,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "c5"
+   ],
+   "formula": "100 - wallet.pct_of(100,3.8) = 96.20",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "55b421b2341bc36d306a83a29ebb0ab40bcdbd44df79fccaa28f3b649dbc32df"
+}
