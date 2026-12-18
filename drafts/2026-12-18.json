@@ -1,0 +1,575 @@
+{
+ "posts": [
+  {
+   "slot_id": "2026-12-18T07:30",
+   "platform": "facebook",
+   "tag": "HOUSING",
+   "headline": "Over half of new homes sold in October were already built",
+   "big": "376,000",
+   "label": "New homes sold already completed, annual pace, Oct 2026",
+   "chips": [
+    "Under construction: 239,000",
+    "Not started: 86,000"
+   ],
+   "meaning": "That's about 54% of the 701,000 total. Roughly 12% were sold before construction began.",
+   "note": "Preliminary, seasonally adjusted annual rates.",
+   "source": "Source: U.S. Census Bureau / HUD, Nov 25, 2026",
+   "caption": "Most new homes that sold in October were already finished. Census and HUD put the seasonally adjusted annual sales pace at 701,000, and 376,000 of that was homes that were completed when they sold, about 54%. Another 239,000 were still under construction and 86,000 hadn't been started yet, roughly 12%. These are preliminary estimates, so it's a snapshot rather than a trend.\n\nSource: U.S. Census Bureau / HUD, New Residential Sales, Oct 2026.",
+   "first_comment": "Source: https://www.census.gov/construction/nrs/current/index.html",
+   "originality_element": "new homes sold split by stage of construction, with shares of the total",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "376,000 new homes sold already completed (annual pace), Oct 2026",
+     "type": "SOURCED",
+     "value": 376000,
+     "unit": "homes/yr SAAR",
+     "period": "Oct 2026",
+     "source_id": "census.new_res_sales",
+     "evidence": "Table 3a - Seasonally adjusted, Sold during period (annual rate, thousands), October (p): Total 701, Not started 86, Under construction 239, Completed 376",
+     "fetched_at": "2026-12-18T10:47:00+00:00",
+     "status": "preliminary"
+    },
+    {
+     "id": "c2",
+     "text": "239,000 sold under construction",
+     "type": "SOURCED",
+     "value": 239000,
+     "unit": "homes/yr SAAR",
+     "period": "Oct 2026",
+     "source_id": "census.new_res_sales",
+     "evidence": "Table 3a - Seasonally adjusted, Sold during period (annual rate, thousands), October (p): Total 701, Not started 86, Under construction 239, Completed 376",
+     "fetched_at": "2026-12-18T10:47:00+00:00",
+     "status": "preliminary"
+    },
+    {
+     "id": "c3",
+     "text": "86,000 sold before construction started",
+     "type": "SOURCED",
+     "value": 86000,
+     "unit": "homes/yr SAAR",
+     "period": "Oct 2026",
+     "source_id": "census.new_res_sales",
+     "evidence": "Table 3a - Seasonally adjusted, Sold during period (annual rate, thousands), October (p): Total 701, Not started 86, Under construction 239, Completed 376",
+     "fetched_at": "2026-12-18T10:47:00+00:00",
+     "status": "preliminary"
+    },
+    {
+     "id": "c4",
+     "text": "701,000 total new houses sold, annual rate, Oct 2026",
+     "type": "SOURCED",
+     "value": 701000,
+     "unit": "homes/yr SAAR",
+     "period": "Oct 2026",
+     "source_id": "census.new_res_sales",
+     "evidence": "Press release CB26-188, Nov 25, 2026: 'Sales of new single-family houses in October 2026 were at a seasonally-adjusted annual rate of 701,000'",
+     "fetched_at": "2026-12-18T10:47:00+00:00",
+     "status": "preliminary"
+    },
+    {
+     "id": "c5",
+     "text": "about 54% of sales were completed homes",
+     "type": "DERIVED",
+     "value": 53.6,
+     "inputs": [
+      "c1",
+      "c4"
+     ],
+     "formula": "376000/701000*100 = 53.64"
+    },
+    {
+     "id": "c6",
+     "text": "about 12% were sold before construction started",
+     "type": "DERIVED",
+     "value": 12.3,
+     "inputs": [
+      "c3",
+      "c4"
+     ],
+     "formula": "86000/701000*100 = 12.27"
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS",
+    "c5": "PASS",
+    "c6": "PASS"
+   }
+  },
+  {
+   "slot_id": "2026-12-18T10:00",
+   "platform": "facebook",
+   "tag": "MONEY",
+   "headline": "Egg prices are down 11.8% from a year ago",
+   "big": "-11.8%",
+   "label": "Egg prices, 12 months to Nov 2026",
+   "chips": [
+    "Beef and veal: +3.3%",
+    "Fruits and vegetables: +6.7%",
+    "Coffee: +2.5%"
+   ],
+   "meaning": "A dozen that cost $4.00 a year ago would be about $3.53 if it moved with the index.",
+   "note": "Hypothetical $4.00 dozen. The index tracks average prices; what you pay depends on your store.",
+   "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+   "caption": "Not everything in the grocery cart is getting pricier. Egg prices are down 11.8% from a year ago, according to the Bureau of Labor Statistics. Beef and veal are up 3.3%, coffee is up 2.5% and fruits and vegetables are up 6.7%. In dollars, a dozen eggs that cost $4.00 a year ago would be about $3.53 now if it moved with the index, though your store's price will differ. Which item have you noticed most?\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+   "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+   "originality_element": "eggs vs beef, produce and coffee, plus a dollar example",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "eggs -11.8% y/y",
+     "type": "SOURCED",
+     "value": -11.8,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), columns: relative importance / unadjusted % change Nov. 2025-Nov. 2026 / unadjusted Oct.-Nov. 2026 / seasonally adjusted Aug.-Sep., Sep.-Oct., Oct.-Nov.: Eggs 0.116 | -11.8 | -1.5 | -1.3 | 0.6 | -1.3",
+     "fetched_at": "2026-12-17T11:56:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "beef and veal +3.3% y/y",
+     "type": "SOURCED",
+     "value": 3.3,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), columns: relative importance / unadjusted % change Nov. 2025-Nov. 2026 / unadjusted Oct.-Nov. 2026 / seasonally adjusted Aug.-Sep., Sep.-Oct., Oct.-Nov.: Beef and veal 0.627 | 3.3 | 0.6 | -1.0 | 0.9 | 1.4",
+     "fetched_at": "2026-12-17T11:56:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "fruits and vegetables +6.7% y/y",
+     "type": "SOURCED",
+     "value": 6.7,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), columns: relative importance / unadjusted % change Nov. 2025-Nov. 2026 / unadjusted Oct.-Nov. 2026 / seasonally adjusted Aug.-Sep., Sep.-Oct., Oct.-Nov.: Fruits and vegetables 1.283 | 6.7 | 1.3 | 0.5 | 0.6 | 1.5",
+     "fetched_at": "2026-12-17T11:56:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c4",
+     "text": "coffee +2.5% y/y",
+     "type": "SOURCED",
+     "value": 2.5,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), columns: relative importance / unadjusted % change Nov. 2025-Nov. 2026 / unadjusted Oct.-Nov. 2026 / seasonally adjusted Aug.-Sep., Sep.-Oct., Oct.-Nov.: Coffee 0.213 | 2.5 | 0.9 | 0.9 | -3.6 | 1.6",
+     "fetched_at": "2026-12-17T11:56:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c5",
+     "text": "a $4.00 dozen a year ago",
+     "type": "HYPOTHETICAL",
+     "value": 4.0,
+     "unit": "USD",
+     "assumptions": "Hypothetical $4.00 dozen of eggs a year ago, moving with the BLS egg index"
+    },
+    {
+     "id": "c6",
+     "text": "about $3.53 now",
+     "type": "DERIVED",
+     "value": 3.53,
+     "inputs": [
+      "c1",
+      "c5"
+     ],
+     "formula": "4.00 - wallet.pct_of(4,11.8) = 3.528 -> 3.53"
+    }
+   ],
+   "recompute": [
+    {
+     "fn": "pct_of",
+     "args": [
+      4,
+      11.8
+     ],
+     "expect": 0.472
+    }
+   ],
+   "question": true,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS",
+    "c5": "PASS",
+    "c6": "PASS"
+   }
+  },
+  {
+   "slot_id": "2026-12-18T12:30",
+   "platform": "facebook",
+   "tag": "HOUSING",
+   "headline": "Renters and household insurance is up 3.1% in a year",
+   "big": "+3.1%",
+   "label": "Tenants' and household insurance prices, 12 months to Nov 2026",
+   "chips": [
+    "Moving, storage and freight: -1.3%"
+   ],
+   "meaning": "A $20-a-month policy a year ago would be about 62 cents more, roughly $20.62, at that pace.",
+   "note": "Hypothetical $20 policy. The index tracks average prices; your premium depends on your insurer and coverage.",
+   "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+   "caption": "A small one for renters and homeowners. The Bureau of Labor Statistics says tenants' and household insurance prices are up 3.1% from a year ago. Moving, storage and freight costs went the other way, down 1.3%. In dollars, a policy that cost $20 a month a year ago would be about 62 cents more now, roughly $20.62, if it moved with the index. Your own premium depends on your insurer, your place and your coverage.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+   "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+   "originality_element": "insurance on renters and household contents vs moving costs, plus a dollar example",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "tenants' and household insurance +3.1% y/y",
+     "type": "SOURCED",
+     "value": 3.1,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), columns: relative importance / unadjusted % change Nov. 2025-Nov. 2026 / unadjusted Oct.-Nov. 2026 / seasonally adjusted Aug.-Sep., Sep.-Oct., Oct.-Nov.: Tenants' and household insurance 0.286 | 3.1 | 0.2 | 0.2 | 0.1 | 0.2",
+     "fetched_at": "2026-12-17T11:56:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "moving, storage, freight expense -1.3% y/y",
+     "type": "SOURCED",
+     "value": -1.3,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), columns: relative importance / unadjusted % change Nov. 2025-Nov. 2026 / unadjusted Oct.-Nov. 2026 / seasonally adjusted Aug.-Sep., Sep.-Oct., Oct.-Nov.: Moving, storage, freight expense 0.074 | -1.3 | 0.4 | -2.3 | 3.0 | 1.4",
+     "fetched_at": "2026-12-17T11:56:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "a $20 a month policy a year ago",
+     "type": "HYPOTHETICAL",
+     "value": 20.0,
+     "unit": "USD",
+     "assumptions": "Hypothetical $20-a-month policy a year ago, moving with the BLS tenants' and household insurance index"
+    },
+    {
+     "id": "c4",
+     "text": "about 62 cents more a month",
+     "type": "DERIVED",
+     "value": 0.62,
+     "inputs": [
+      "c1",
+      "c3"
+     ],
+     "formula": "wallet.pct_of(20,3.1) = 0.62"
+    },
+    {
+     "id": "c5",
+     "text": "about $20.62 a month now",
+     "type": "DERIVED",
+     "value": 20.62,
+     "inputs": [
+      "c3",
+      "c4"
+     ],
+     "formula": "20.00 + 0.62 = 20.62"
+    }
+   ],
+   "recompute": [
+    {
+     "fn": "pct_of",
+     "args": [
+      20,
+      3.1
+     ],
+     "expect": 0.62
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS",
+    "c5": "PASS"
+   }
+  },
+  {
+   "slot_id": "2026-12-18T15:00",
+   "platform": "facebook",
+   "tag": "EXPLAINER",
+   "headline": "What the 7.65% payroll tax takes from a paycheck",
+   "big": "$153",
+   "label": "Payroll tax on a $2,000 paycheck at 7.65%",
+   "chips": [
+    "26 paychecks: $3,978",
+    "Self-employed rate: 15.30%"
+   ],
+   "meaning": "At 7.65%, a $2,000 paycheck has $153.00 withheld for Social Security and Medicare, or $3,978.00 over 26 paychecks.",
+   "note": "Hypothetical $2,000 paycheck paid every two weeks. Separate from income tax withholding.",
+   "source": "Source: Social Security Administration, 2027 COLA fact sheet",
+   "caption": "Here's the math on the payroll tax line of your pay stub. The Social Security Administration lists the employee rate at 7.65% for 2027, the same as this year. On a $2,000 paycheck that's $153.00, and over 26 biweekly paychecks it comes to $3,978.00. Self-employed people pay 15.30%. The Social Security part only applies to earnings up to $192,300 in 2027, and Medicare has no limit. This is separate from income tax withholding.\n\nSource: Social Security Administration, 2027 COLA fact sheet.",
+   "first_comment": "Source: https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "originality_element": "paycheck-level math for the payroll tax rate, with the yearly total",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "employee payroll tax rate 7.65% in 2027",
+     "type": "SOURCED",
+     "value": 7.65,
+     "unit": "%",
+     "period": "2027",
+     "source_id": "ssa.press",
+     "evidence": "SSA 2027 COLA fact sheet, Tax Rate table: Employee 2026 = 7.65%, 2027 = 7.65%; Self-Employed 2026 = 15.30%, 2027 = 15.30%",
+     "fetched_at": "2026-12-18T10:55:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "self-employed rate 15.30% in 2027",
+     "type": "SOURCED",
+     "value": 15.3,
+     "unit": "%",
+     "period": "2027",
+     "source_id": "ssa.press",
+     "evidence": "SSA 2027 COLA fact sheet, Tax Rate table: Employee 2026 = 7.65%, 2027 = 7.65%; Self-Employed 2026 = 15.30%, 2027 = 15.30%",
+     "fetched_at": "2026-12-18T10:55:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "Social Security taxable maximum $192,300 in 2027",
+     "type": "SOURCED",
+     "value": 192300,
+     "unit": "USD",
+     "period": "2027",
+     "source_id": "ssa.press",
+     "evidence": "SSA 2027 COLA fact sheet, Maximum Taxable Earnings: Social Security (OASDI only) 2026 = $184,500; 2027 = $192,300; Medicare (HI only) 2026 = No Limit",
+     "fetched_at": "2026-12-18T10:55:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c4",
+     "text": "a $2,000 paycheck every two weeks",
+     "type": "HYPOTHETICAL",
+     "value": 2000.0,
+     "unit": "USD",
+     "assumptions": "Hypothetical $2,000 gross paycheck, paid every two weeks (26 a year), all wages below the taxable maximum"
+    },
+    {
+     "id": "c5",
+     "text": "$153.00 per paycheck",
+     "type": "DERIVED",
+     "value": 153.0,
+     "inputs": [
+      "c1",
+      "c4"
+     ],
+     "formula": "wallet.pct_of(2000,7.65) = 153.00"
+    },
+    {
+     "id": "c6",
+     "text": "$3,978.00 over 26 paychecks",
+     "type": "DERIVED",
+     "value": 3978.0,
+     "inputs": [
+      "c5"
+     ],
+     "formula": "153.00 * 26 = 3978.00"
+    }
+   ],
+   "recompute": [
+    {
+     "fn": "pct_of",
+     "args": [
+      2000,
+      7.65
+     ],
+     "expect": 153.0
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS",
+    "c5": "PASS",
+    "c6": "PASS"
+   }
+  },
+  {
+   "slot_id": "2026-12-18T17:30",
+   "platform": "facebook",
+   "tag": "MONEY",
+   "headline": "The federal estate tax exclusion rises to $15,480,000 in 2027",
+   "big": "$15,480,000",
+   "label": "Estate tax basic exclusion amount, 2027",
+   "bars": [
+    [
+     "2026",
+     15000000
+    ],
+    [
+     "2027",
+     15480000
+    ]
+   ],
+   "bar_fmt": "money_plain",
+   "meaning": "That's $480,000 more than the $15,000,000 for people who died in 2026.",
+   "note": "Federal figure for estates of people who die in 2027.",
+   "source": "Source: IRS, IR-2026-133, Nov. 5, 2026",
+   "chart_source": "irs.newsroom",
+   "caption": "The IRS says the federal estate tax basic exclusion amount is $15,480,000 for people who die in 2027, up from $15,000,000 for those who died in 2026. That's $480,000 higher. The same release sets the 2027 alternative minimum tax exemption at $93,000 for unmarried individuals and $144,700 for joint filers.\n\nSource: IRS, IR-2026-133, Nov. 5, 2026.",
+   "first_comment": "Source: https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+   "originality_element": "2026 vs 2027 chart of the estate exclusion with the dollar change, plus AMT exemptions",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "2027 estate tax basic exclusion $15,480,000",
+     "type": "SOURCED",
+     "value": 15480000,
+     "unit": "USD",
+     "period": "2027",
+     "source_id": "irs.newsroom",
+     "evidence": "IR-2026-133, Nov. 5, 2026: estate tax basic exclusion amount of $15,480,000 for decedents dying in 2027, up from $15,000,000 for decedents who died in 2026",
+     "fetched_at": "2026-12-17T15:56:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "2026 estate tax basic exclusion $15,000,000",
+     "type": "SOURCED",
+     "value": 15000000,
+     "unit": "USD",
+     "period": "2026",
+     "source_id": "irs.newsroom",
+     "evidence": "IR-2026-133, Nov. 5, 2026: estate tax basic exclusion amount of $15,480,000 for decedents dying in 2027, up from $15,000,000 for decedents who died in 2026",
+     "fetched_at": "2026-12-17T15:56:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "$480,000 more",
+     "type": "DERIVED",
+     "value": 480000,
+     "inputs": [
+      "c1",
+      "c2"
+     ],
+     "formula": "15480000 - 15000000 = 480000"
+    },
+    {
+     "id": "c4",
+     "text": "2027 AMT exemption $93,000 unmarried",
+     "type": "SOURCED",
+     "value": 93000,
+     "unit": "USD",
+     "period": "2027",
+     "source_id": "irs.newsroom",
+     "evidence": "IR-2026-133: 'the exemption amount for unmarried individuals is $93,000' for 2027, begins to phase out at $515,950",
+     "fetched_at": "2026-12-17T15:56:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c5",
+     "text": "2027 AMT exemption $144,700 joint filers",
+     "type": "SOURCED",
+     "value": 144700,
+     "unit": "USD",
+     "period": "2027",
+     "source_id": "irs.newsroom",
+     "evidence": "IR-2026-133: for joint filers the 2027 AMT exemption is $144,700, begins to phase out at $1,031,900",
+     "fetched_at": "2026-12-17T15:56:00+00:00",
+     "status": "final"
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS",
+    "c5": "PASS"
+   }
+  },
+  {
+   "slot_id": "2026-12-18T20:00",
+   "platform": "facebook",
+   "tag": "MONEY",
+   "headline": "IRS: eligible kids born 2025 to 2028 may get a $1,000 deposit",
+   "big": "$1,000",
+   "label": "One-time pilot contribution for eligible Trump Accounts",
+   "chips": [
+    "Born Jan. 1, 2025 to Dec. 31, 2028",
+    "U.S. citizen with a valid SSN"
+   ],
+   "meaning": "The IRS describes a Trump Account as a new type of traditional IRA for eligible children.",
+   "note": "Eligibility rules apply. See the IRS release for details.",
+   "source": "Source: IRS, IR-2026-149, Dec. 7, 2026",
+   "caption": "The IRS is reminding families about Trump Accounts, a new type of traditional individual retirement account for eligible children. Children who are U.S. citizens with a valid Social Security number and were born between Jan. 1, 2025 and Dec. 31, 2028 may be eligible for a one-time $1,000 pilot program contribution from the federal government. The IRS says taxpayers can use the Trump Accounts app to claim a child's account and, if eligible, make an election for the $1,000.\n\nSource: IRS, IR-2026-149, Dec. 7, 2026.",
+   "first_comment": "Source: https://www.irs.gov/newsroom/irs-reminder-get-ready-now-for-2027-filing-season",
+   "originality_element": "the pilot contribution and who may be eligible, in the IRS's own terms",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "one-time $1,000 pilot program contribution",
+     "type": "SOURCED",
+     "value": 1000,
+     "unit": "USD",
+     "period": "2025-2028 births",
+     "source_id": "irs.newsroom",
+     "evidence": "IR-2026-149, Dec. 7, 2026: 'Children who are U.S. citizens, have a valid Social Security number and were born between Jan. 1, 2025, and Dec. 31, 2028' 'may be eligible for a one-time $1,000 pilot program contribution from the federal government.'",
+     "fetched_at": "2026-12-17T13:16:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "born between Jan. 1, 2025 and Dec. 31, 2028",
+     "type": "SOURCED",
+     "value": 2025,
+     "unit": "year",
+     "period": "2025-2028 births",
+     "source_id": "irs.newsroom",
+     "evidence": "IR-2026-149, Dec. 7, 2026: 'Children who are U.S. citizens, have a valid Social Security number and were born between Jan. 1, 2025, and Dec. 31, 2028' 'may be eligible for a one-time $1,000 pilot program contribution from the federal government.'",
+     "fetched_at": "2026-12-17T13:16:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "Trump Accounts are a new type of traditional IRA for eligible children",
+     "type": "SOURCED",
+     "value": 1,
+     "unit": "count",
+     "period": "Dec 2026",
+     "source_id": "irs.newsroom",
+     "evidence": "IR-2026-149, Dec. 7, 2026: Trump Accounts are 'a new type of traditional individual retirement account for eligible children.'",
+     "fetched_at": "2026-12-17T13:16:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c4",
+     "text": "taxpayers can use the Trump Accounts app to claim a child's account and make the election",
+     "type": "SOURCED",
+     "value": 1,
+     "unit": "count",
+     "period": "Dec 2026",
+     "source_id": "irs.newsroom",
+     "evidence": "IR-2026-149, Dec. 7, 2026: 'Taxpayers can use the Trump Accounts app to claim a child's account' and, 'if eligible, make an election for the $1000 contribution.'",
+     "fetched_at": "2026-12-17T13:16:00+00:00",
+     "status": "final"
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS"
+   }
+  }
+ ]
+}

@@ -1,0 +1,150 @@
+{
+ "slot_id": "2026-12-18T10:00",
+ "platform": "facebook",
+ "tag": "MONEY",
+ "headline": "Egg prices are down 11.8% from a year ago",
+ "big": "-11.8%",
+ "label": "Egg prices, 12 months to Nov 2026",
+ "chips": [
+  "Beef and veal: +3.3%",
+  "Fruits and vegetables: +6.7%",
+  "Coffee: +2.5%"
+ ],
+ "meaning": "A dozen that cost $4.00 a year ago would be about $3.53 if it moved with the index.",
+ "note": "Hypothetical $4.00 dozen. The index tracks average prices; what you pay depends on your store.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "Not everything in the grocery cart is getting pricier. Egg prices are down 11.8% from a year ago, according to the Bureau of Labor Statistics. Beef and veal are up 3.3%, coffee is up 2.5% and fruits and vegetables are up 6.7%. In dollars, a dozen eggs that cost $4.00 a year ago would be about $3.53 now if it moved with the index, though your store's price will differ. Which item have you noticed most?\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+ "originality_element": "eggs vs beef, produce and coffee, plus a dollar example",
+ "recompute": [
+  {
+   "fn": "pct_of",
+   "args": [
+    4,
+    11.8
+   ],
+   "expect": 0.472
+  }
+ ],
+ "question": true,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "c4": "PASS",
+  "c5": "PASS",
+  "c6": "PASS"
+ },
+ "id": "2026-12-18T1000",
+ "image": "queue/packets/2026-12-18T1000.png",
+ "rendered_from_claims": true,
+ "card_text": "Egg prices are down 11.8% from a year ago -11.8% Egg prices, 12 months to Nov 2026 A dozen that cost $4.00 a year ago would be about $3.53 if it moved with the index.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "eggs -11.8% y/y",
+   "type": "SOURCED",
+   "value": -11.8,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), columns: relative importance / unadjusted % change Nov. 2025-Nov. 2026 / unadjusted Oct.-Nov. 2026 / seasonally adjusted Aug.-Sep., Sep.-Oct., Oct.-Nov.: Eggs 0.116 | -11.8 | -1.5 | -1.3 | 0.6 | -1.3",
+   "fetched_at": "2026-12-17T11:56:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "beef and veal +3.3% y/y",
+   "type": "SOURCED",
+   "value": 3.3,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), columns: relative importance / unadjusted % change Nov. 2025-Nov. 2026 / unadjusted Oct.-Nov. 2026 / seasonally adjusted Aug.-Sep., Sep.-Oct., Oct.-Nov.: Beef and veal 0.627 | 3.3 | 0.6 | -1.0 | 0.9 | 1.4",
+   "fetched_at": "2026-12-17T11:56:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "fruits and vegetables +6.7% y/y",
+   "type": "SOURCED",
+   "value": 6.7,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), columns: relative importance / unadjusted % change Nov. 2025-Nov. 2026 / unadjusted Oct.-Nov. 2026 / seasonally adjusted Aug.-Sep., Sep.-Oct., Oct.-Nov.: Fruits and vegetables 1.283 | 6.7 | 1.3 | 0.5 | 0.6 | 1.5",
+   "fetched_at": "2026-12-17T11:56:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c4",
+   "text": "coffee +2.5% y/y",
+   "type": "SOURCED",
+   "value": 2.5,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), columns: relative importance / unadjusted % change Nov. 2025-Nov. 2026 / unadjusted Oct.-Nov. 2026 / seasonally adjusted Aug.-Sep., Sep.-Oct., Oct.-Nov.: Coffee 0.213 | 2.5 | 0.9 | 0.9 | -3.6 | 1.6",
+   "fetched_at": "2026-12-17T11:56:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c5",
+   "text": "a $4.00 dozen a year ago",
+   "type": "HYPOTHETICAL",
+   "value": 4.0,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [],
+   "formula": "",
+   "assumptions": "Hypothetical $4.00 dozen of eggs a year ago, moving with the BLS egg index"
+  },
+  {
+   "id": "c6",
+   "text": "about $3.53 now",
+   "type": "DERIVED",
+   "value": 3.53,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "c5"
+   ],
+   "formula": "4.00 - wallet.pct_of(4,11.8) = 3.528 -> 3.53",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "e0dd7fe9be0cadb9803a624ea08c358f636545e9d5aa38138786e3283827c531"
+}

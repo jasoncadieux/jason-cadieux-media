@@ -1,0 +1,135 @@
+{
+ "slot_id": "2026-12-18T12:30",
+ "platform": "facebook",
+ "tag": "HOUSING",
+ "headline": "Renters and household insurance is up 3.1% in a year",
+ "big": "+3.1%",
+ "label": "Tenants' and household insurance prices, 12 months to Nov 2026",
+ "chips": [
+  "Moving, storage and freight: -1.3%"
+ ],
+ "meaning": "A $20-a-month policy a year ago would be about 62 cents more, roughly $20.62, at that pace.",
+ "note": "Hypothetical $20 policy. The index tracks average prices; your premium depends on your insurer and coverage.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "A small one for renters and homeowners. The Bureau of Labor Statistics says tenants' and household insurance prices are up 3.1% from a year ago. Moving, storage and freight costs went the other way, down 1.3%. In dollars, a policy that cost $20 a month a year ago would be about 62 cents more now, roughly $20.62, if it moved with the index. Your own premium depends on your insurer, your place and your coverage.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+ "originality_element": "insurance on renters and household contents vs moving costs, plus a dollar example",
+ "recompute": [
+  {
+   "fn": "pct_of",
+   "args": [
+    20,
+    3.1
+   ],
+   "expect": 0.62
+  }
+ ],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "c4": "PASS",
+  "c5": "PASS"
+ },
+ "id": "2026-12-18T1230",
+ "image": "queue/packets/2026-12-18T1230.png",
+ "rendered_from_claims": true,
+ "card_text": "Renters and household insurance is up 3.1% in a year +3.1% Tenants' and household insurance prices, 12 months to Nov 2026 A $20-a-month policy a year ago would be about 62 cents more, roughly $20.62, at that pace.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "tenants' and household insurance +3.1% y/y",
+   "type": "SOURCED",
+   "value": 3.1,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), columns: relative importance / unadjusted % change Nov. 2025-Nov. 2026 / unadjusted Oct.-Nov. 2026 / seasonally adjusted Aug.-Sep., Sep.-Oct., Oct.-Nov.: Tenants' and household insurance 0.286 | 3.1 | 0.2 | 0.2 | 0.1 | 0.2",
+   "fetched_at": "2026-12-17T11:56:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "moving, storage, freight expense -1.3% y/y",
+   "type": "SOURCED",
+   "value": -1.3,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), columns: relative importance / unadjusted % change Nov. 2025-Nov. 2026 / unadjusted Oct.-Nov. 2026 / seasonally adjusted Aug.-Sep., Sep.-Oct., Oct.-Nov.: Moving, storage, freight expense 0.074 | -1.3 | 0.4 | -2.3 | 3.0 | 1.4",
+   "fetched_at": "2026-12-17T11:56:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "a $20 a month policy a year ago",
+   "type": "HYPOTHETICAL",
+   "value": 20.0,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [],
+   "formula": "",
+   "assumptions": "Hypothetical $20-a-month policy a year ago, moving with the BLS tenants' and household insurance index"
+  },
+  {
+   "id": "c4",
+   "text": "about 62 cents more a month",
+   "type": "DERIVED",
+   "value": 0.62,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "c3"
+   ],
+   "formula": "wallet.pct_of(20,3.1) = 0.62",
+   "assumptions": ""
+  },
+  {
+   "id": "c5",
+   "text": "about $20.62 a month now",
+   "type": "DERIVED",
+   "value": 20.62,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c3",
+    "c4"
+   ],
+   "formula": "20.00 + 0.62 = 20.62",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "1ddd2d3c8e807f71951068d1a6d302e844283fa557c91ac86f7e4ba8f4d553ae"
+}

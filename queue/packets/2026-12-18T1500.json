@@ -1,0 +1,151 @@
+{
+ "slot_id": "2026-12-18T15:00",
+ "platform": "facebook",
+ "tag": "EXPLAINER",
+ "headline": "What the 7.65% payroll tax takes from a paycheck",
+ "big": "$153",
+ "label": "Payroll tax on a $2,000 paycheck at 7.65%",
+ "chips": [
+  "26 paychecks: $3,978",
+  "Self-employed rate: 15.30%"
+ ],
+ "meaning": "At 7.65%, a $2,000 paycheck has $153.00 withheld for Social Security and Medicare, or $3,978.00 over 26 paychecks.",
+ "note": "Hypothetical $2,000 paycheck paid every two weeks. Separate from income tax withholding.",
+ "source": "Source: Social Security Administration, 2027 COLA fact sheet",
+ "caption": "Here's the math on the payroll tax line of your pay stub. The Social Security Administration lists the employee rate at 7.65% for 2027, the same as this year. On a $2,000 paycheck that's $153.00, and over 26 biweekly paychecks it comes to $3,978.00. Self-employed people pay 15.30%. The Social Security part only applies to earnings up to $192,300 in 2027, and Medicare has no limit. This is separate from income tax withholding.\n\nSource: Social Security Administration, 2027 COLA fact sheet.",
+ "first_comment": "Source: https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+ "originality_element": "paycheck-level math for the payroll tax rate, with the yearly total",
+ "recompute": [
+  {
+   "fn": "pct_of",
+   "args": [
+    2000,
+    7.65
+   ],
+   "expect": 153.0
+  }
+ ],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "c4": "PASS",
+  "c5": "PASS",
+  "c6": "PASS"
+ },
+ "id": "2026-12-18T1500",
+ "image": "queue/packets/2026-12-18T1500.png",
+ "rendered_from_claims": true,
+ "card_text": "What the 7.65% payroll tax takes from a paycheck $153 Payroll tax on a $2,000 paycheck at 7.65% At 7.65%, a $2,000 paycheck has $153.00 withheld for Social Security and Medicare, or $3,978.00 over 26 paychecks.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "employee payroll tax rate 7.65% in 2027",
+   "type": "SOURCED",
+   "value": 7.65,
+   "unit": "%",
+   "period": "2027",
+   "source_id": "ssa.press",
+   "evidence": "SSA 2027 COLA fact sheet, Tax Rate table: Employee 2026 = 7.65%, 2027 = 7.65%; Self-Employed 2026 = 15.30%, 2027 = 15.30%",
+   "fetched_at": "2026-12-18T10:55:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "self-employed rate 15.30% in 2027",
+   "type": "SOURCED",
+   "value": 15.3,
+   "unit": "%",
+   "period": "2027",
+   "source_id": "ssa.press",
+   "evidence": "SSA 2027 COLA fact sheet, Tax Rate table: Employee 2026 = 7.65%, 2027 = 7.65%; Self-Employed 2026 = 15.30%, 2027 = 15.30%",
+   "fetched_at": "2026-12-18T10:55:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "Social Security taxable maximum $192,300 in 2027",
+   "type": "SOURCED",
+   "value": 192300,
+   "unit": "USD",
+   "period": "2027",
+   "source_id": "ssa.press",
+   "evidence": "SSA 2027 COLA fact sheet, Maximum Taxable Earnings: Social Security (OASDI only) 2026 = $184,500; 2027 = $192,300; Medicare (HI only) 2026 = No Limit",
+   "fetched_at": "2026-12-18T10:55:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c4",
+   "text": "a $2,000 paycheck every two weeks",
+   "type": "HYPOTHETICAL",
+   "value": 2000.0,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [],
+   "formula": "",
+   "assumptions": "Hypothetical $2,000 gross paycheck, paid every two weeks (26 a year), all wages below the taxable maximum"
+  },
+  {
+   "id": "c5",
+   "text": "$153.00 per paycheck",
+   "type": "DERIVED",
+   "value": 153.0,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "c4"
+   ],
+   "formula": "wallet.pct_of(2000,7.65) = 153.00",
+   "assumptions": ""
+  },
+  {
+   "id": "c6",
+   "text": "$3,978.00 over 26 paychecks",
+   "type": "DERIVED",
+   "value": 3978.0,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c5"
+   ],
+   "formula": "153.00 * 26 = 3978.00",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "ba53616e35d7bde0537c945e47cb24969dbdb75d7332a38d76bdd3f52b681917"
+}

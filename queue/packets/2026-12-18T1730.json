@@ -1,0 +1,131 @@
+{
+ "slot_id": "2026-12-18T17:30",
+ "platform": "facebook",
+ "tag": "MONEY",
+ "headline": "The federal estate tax exclusion rises to $15,480,000 in 2027",
+ "big": "$15,480,000",
+ "label": "Estate tax basic exclusion amount, 2027",
+ "bars": [
+  [
+   "2026",
+   15000000
+  ],
+  [
+   "2027",
+   15480000
+  ]
+ ],
+ "bar_fmt": "money_plain",
+ "meaning": "That's $480,000 more than the $15,000,000 for people who died in 2026.",
+ "note": "Federal figure for estates of people who die in 2027.",
+ "source": "Source: IRS, IR-2026-133, Nov. 5, 2026",
+ "chart_source": "irs.newsroom",
+ "caption": "The IRS says the federal estate tax basic exclusion amount is $15,480,000 for people who die in 2027, up from $15,000,000 for those who died in 2026. That's $480,000 higher. The same release sets the 2027 alternative minimum tax exemption at $93,000 for unmarried individuals and $144,700 for joint filers.\n\nSource: IRS, IR-2026-133, Nov. 5, 2026.",
+ "first_comment": "Source: https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+ "originality_element": "2026 vs 2027 chart of the estate exclusion with the dollar change, plus AMT exemptions",
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "c4": "PASS",
+  "c5": "PASS"
+ },
+ "id": "2026-12-18T1730",
+ "image": "queue/packets/2026-12-18T1730.png",
+ "rendered_from_claims": true,
+ "card_text": "The federal estate tax exclusion rises to $15,480,000 in 2027 $15,480,000 Estate tax basic exclusion amount, 2027 That's $480,000 more than the $15,000,000 for people who died in 2026.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "2027 estate tax basic exclusion $15,480,000",
+   "type": "SOURCED",
+   "value": 15480000,
+   "unit": "USD",
+   "period": "2027",
+   "source_id": "irs.newsroom",
+   "evidence": "IR-2026-133, Nov. 5, 2026: estate tax basic exclusion amount of $15,480,000 for decedents dying in 2027, up from $15,000,000 for decedents who died in 2026",
+   "fetched_at": "2026-12-17T15:56:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "2026 estate tax basic exclusion $15,000,000",
+   "type": "SOURCED",
+   "value": 15000000,
+   "unit": "USD",
+   "period": "2026",
+   "source_id": "irs.newsroom",
+   "evidence": "IR-2026-133, Nov. 5, 2026: estate tax basic exclusion amount of $15,480,000 for decedents dying in 2027, up from $15,000,000 for decedents who died in 2026",
+   "fetched_at": "2026-12-17T15:56:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "$480,000 more",
+   "type": "DERIVED",
+   "value": 480000,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "c2"
+   ],
+   "formula": "15480000 - 15000000 = 480000",
+   "assumptions": ""
+  },
+  {
+   "id": "c4",
+   "text": "2027 AMT exemption $93,000 unmarried",
+   "type": "SOURCED",
+   "value": 93000,
+   "unit": "USD",
+   "period": "2027",
+   "source_id": "irs.newsroom",
+   "evidence": "IR-2026-133: 'the exemption amount for unmarried individuals is $93,000' for 2027, begins to phase out at $515,950",
+   "fetched_at": "2026-12-17T15:56:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c5",
+   "text": "2027 AMT exemption $144,700 joint filers",
+   "type": "SOURCED",
+   "value": 144700,
+   "unit": "USD",
+   "period": "2027",
+   "source_id": "irs.newsroom",
+   "evidence": "IR-2026-133: for joint filers the 2027 AMT exemption is $144,700, begins to phase out at $1,031,900",
+   "fetched_at": "2026-12-17T15:56:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "6c0ed46ea9f19fc53d8611c78bb1bdcdee754e602e0d76c664aab3b0d74b5e81"
+}

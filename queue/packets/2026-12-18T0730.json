@@ -1,0 +1,142 @@
+{
+ "slot_id": "2026-12-18T07:30",
+ "platform": "facebook",
+ "tag": "HOUSING",
+ "headline": "Over half of new homes sold in October were already built",
+ "big": "376,000",
+ "label": "New homes sold already completed, annual pace, Oct 2026",
+ "chips": [
+  "Under construction: 239,000",
+  "Not started: 86,000"
+ ],
+ "meaning": "That's about 54% of the 701,000 total. Roughly 12% were sold before construction began.",
+ "note": "Preliminary, seasonally adjusted annual rates.",
+ "source": "Source: U.S. Census Bureau / HUD, Nov 25, 2026",
+ "caption": "Most new homes that sold in October were already finished. Census and HUD put the seasonally adjusted annual sales pace at 701,000, and 376,000 of that was homes that were completed when they sold, about 54%. Another 239,000 were still under construction and 86,000 hadn't been started yet, roughly 12%. These are preliminary estimates, so it's a snapshot rather than a trend.\n\nSource: U.S. Census Bureau / HUD, New Residential Sales, Oct 2026.",
+ "first_comment": "Source: https://www.census.gov/construction/nrs/current/index.html",
+ "originality_element": "new homes sold split by stage of construction, with shares of the total",
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "c4": "PASS",
+  "c5": "PASS",
+  "c6": "PASS"
+ },
+ "id": "2026-12-18T0730",
+ "image": "queue/packets/2026-12-18T0730.png",
+ "rendered_from_claims": true,
+ "card_text": "Over half of new homes sold in October were already built 376,000 New homes sold already completed, annual pace, Oct 2026 That's about 54% of the 701,000 total. Roughly 12% were sold before construction began.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "376,000 new homes sold already completed (annual pace), Oct 2026",
+   "type": "SOURCED",
+   "value": 376000,
+   "unit": "homes/yr SAAR",
+   "period": "Oct 2026",
+   "source_id": "census.new_res_sales",
+   "evidence": "Table 3a - Seasonally adjusted, Sold during period (annual rate, thousands), October (p): Total 701, Not started 86, Under construction 239, Completed 376",
+   "fetched_at": "2026-12-18T10:47:00+00:00",
+   "status": "preliminary",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "239,000 sold under construction",
+   "type": "SOURCED",
+   "value": 239000,
+   "unit": "homes/yr SAAR",
+   "period": "Oct 2026",
+   "source_id": "census.new_res_sales",
+   "evidence": "Table 3a - Seasonally adjusted, Sold during period (annual rate, thousands), October (p): Total 701, Not started 86, Under construction 239, Completed 376",
+   "fetched_at": "2026-12-18T10:47:00+00:00",
+   "status": "preliminary",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "86,000 sold before construction started",
+   "type": "SOURCED",
+   "value": 86000,
+   "unit": "homes/yr SAAR",
+   "period": "Oct 2026",
+   "source_id": "census.new_res_sales",
+   "evidence": "Table 3a - Seasonally adjusted, Sold during period (annual rate, thousands), October (p): Total 701, Not started 86, Under construction 239, Completed 376",
+   "fetched_at": "2026-12-18T10:47:00+00:00",
+   "status": "preliminary",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c4",
+   "text": "701,000 total new houses sold, annual rate, Oct 2026",
+   "type": "SOURCED",
+   "value": 701000,
+   "unit": "homes/yr SAAR",
+   "period": "Oct 2026",
+   "source_id": "census.new_res_sales",
+   "evidence": "Press release CB26-188, Nov 25, 2026: 'Sales of new single-family houses in October 2026 were at a seasonally-adjusted annual rate of 701,000'",
+   "fetched_at": "2026-12-18T10:47:00+00:00",
+   "status": "preliminary",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c5",
+   "text": "about 54% of sales were completed homes",
+   "type": "DERIVED",
+   "value": 53.6,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "c4"
+   ],
+   "formula": "376000/701000*100 = 53.64",
+   "assumptions": ""
+  },
+  {
+   "id": "c6",
+   "text": "about 12% were sold before construction started",
+   "type": "DERIVED",
+   "value": 12.3,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c3",
+    "c4"
+   ],
+   "formula": "86000/701000*100 = 12.27",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "7c8dcc1e02e529c692515f16312ac3df69ad4d0bb9361ddc7611a3df9b93f888"
+}
