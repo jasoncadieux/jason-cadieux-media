@@ -3,7 +3,7 @@ slot time (America/Toronto) has arrived, within the spec release window (slot ..
 Every outcome is appended to published/log.jsonl; a slot is never attempted twice."""
 import json, os, glob, datetime as dt
 from zoneinfo import ZoneInfo
-import ledger, dispatcher
+import ledger, dispatcher, hooks
 from meta_publisher import MetaGraphPublisher, PublishRefused
 
 ROOT = os.path.join(os.path.dirname(__file__), "..")
@@ -42,6 +42,10 @@ def run(now=None, publisher=None):
             log({"slot_id": slot_id, "outcome": "SACRIFICED_LATE", "at": now.isoformat()})
             results.append((slot_id, "SACRIFICED_LATE"))
             continue
+        stripped = False
+        if hooks.has_just_in(pk.get("caption")) and not hooks.fresh(pk, now):
+            pk["caption"] = hooks.strip_just_in(pk["caption"])  # never claim "just in" on old news
+            stripped = True
         pk["image_file"] = os.path.join(ROOT, pk["image"]) if pk.get("image") else None
         st = ledger.load()
         auth = dispatcher.release_auth(pk, st["operating_epoch"], now.replace(tzinfo=None))
@@ -52,7 +56,10 @@ def run(now=None, publisher=None):
             out = f"REFUSED: {e}"
         except Exception as e:  # Graph error: record, never retry the same slot automatically
             out = f"ERROR: {e}"
-        log({"slot_id": slot_id, "outcome": out, "at": now.isoformat(), "content_hash": pk.get("content_hash")})
+        row = {"slot_id": slot_id, "outcome": out, "at": now.isoformat(), "content_hash": pk.get("content_hash")}
+        if stripped:
+            row["just_in_stripped"] = True
+        log(row)
         if isinstance(out, str) and not out.startswith(("REFUSED", "ERROR", "WAIT", "REVERIFY", "DENIED", "AMBIGUOUS", "SACRIFICE")):
             with open(HIST, "a") as h:
                 h.write(json.dumps({"slot_id": slot_id, "caption": pk["caption"]}) + "\n")

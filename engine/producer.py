@@ -5,7 +5,7 @@ Draft format: {"posts":[{slot_id, platform, tag, headline, big, label, meaning, 
   verifier:{claim_id:"PASS"}, recompute:[{fn,args,expect}], chips|bars}]}"""
 import json, os, sys, glob
 from claims import Claim
-import gates, render, dispatcher
+import gates, render, dispatcher, hooks
 
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 SHADOW_OUT = os.path.join(ROOT, "shadow", "packets")
@@ -39,6 +39,9 @@ def build(draft_path, live=False):
         img, _ = render.render(p, OUT)
         p["image"] = os.path.relpath(img, ROOT)
         p["rendered_from_claims"] = True
+        p["just_in"] = hooks.has_just_in(p["caption"])
+        age = hooks.source_age_h(p.get("released_at"), hooks.slot_time(p["slot_id"]))
+        p["source_age_h"] = round(age, 2) if age is not None else 99
         p["card_text"] = " ".join([p["headline"], p["big"], p["label"], p["meaning"]])
         g = gates.run_all(p, hist)
         packet = {k: v for k, v in p.items() if k != "claims"}

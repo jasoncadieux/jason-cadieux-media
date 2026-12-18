@@ -90,3 +90,49 @@ def test_publish_instagram_flow(monkeypatch, tmp_path):
     monkeypatch.setenv("PUBLISH_ENABLED", "1")
     monkeypatch.setattr(mp.ledger, "load", lambda: {"operating_state": "RUNNING"})
     assert p.publish_instagram({"caption": "c", "image_file": str(img)}, wait=lambda s: None) == "IGPOST"
+
+
+def _due_setup(tmp_path, monkeypatch, caption, released_at):
+    import json
+    import publish_due as pdue
+    q = tmp_path / "queue"; q.mkdir(); pub = tmp_path / "pub"
+    monkeypatch.setattr(pdue, "QUEUE", str(q)); monkeypatch.setattr(pdue, "PUB", str(pub))
+    monkeypatch.setattr(pdue, "LOG", str(pub / "log.jsonl")); monkeypatch.setattr(pdue, "HIST", str(pub / "h.jsonl"))
+    (q / "2026-12-11T1000.json").write_text(json.dumps({"slot_id": "2026-12-11T10:00", "platform": "facebook",
+        "status": "VALIDATED", "caption": caption, "released_at": released_at}))
+    monkeypatch.setattr(pdue.ledger, "load", lambda: {"operating_epoch": 2})
+    sent = []
+    monkeypatch.setattr(pdue.dispatcher, "dispatch", lambda pk, a, s, n, p: sent.append(pk["caption"]) or "fbid")
+    return pdue, sent
+
+
+def test_fresh_just_in_kept(tmp_path, monkeypatch):
+    import datetime as dt
+    from zoneinfo import ZoneInfo
+    pdue, sent = _due_setup(tmp_path, monkeypatch, "JUST IN: Prices rose 0.3%.", "2026-12-11T08:30:00-05:00")
+    pdue.run(now=dt.datetime(2026, 12, 11, 10, 0, 20, tzinfo=ZoneInfo("America/Toronto")), publisher=object())
+    assert sent == ["JUST IN: Prices rose 0.3%."]
+
+
+def test_stale_or_unknown_just_in_stripped(tmp_path, monkeypatch):
+    import datetime as dt, json
+    from zoneinfo import ZoneInfo
+    for rel in ("2026-12-10T08:30:00-05:00", None):
+        sub = tmp_path / str(rel is None); sub.mkdir()
+        pdue, sent = _due_setup(sub, monkeypatch, "JUST IN: prices rose 0.3%.", rel)
+        pdue.run(now=dt.datetime(2026, 12, 11, 10, 0, 20, tzinfo=ZoneInfo("America/Toronto")), publisher=object())
+        assert sent == ["Prices rose 0.3%."]
+        row = json.loads(open(pdue.LOG).read().splitlines()[0])
+        assert row["just_in_stripped"] is True
+
+
+def test_producer_g8_blocks_stale_just_in():
+    import gates, hooks
+    p = {"claims": [], "caption": "JUST IN: x", "slot_id": "2026-12-11T10:00"}
+    p["just_in"] = hooks.has_just_in(p["caption"])
+    p["source_age_h"] = hooks.source_age_h("2026-12-10T08:30:00-05:00", hooks.slot_time(p["slot_id"]))
+    assert gates.G8(p) == "FAIL"
+    p["source_age_h"] = hooks.source_age_h("2026-12-11T08:30:00-05:00", hooks.slot_time(p["slot_id"]))
+    assert gates.G8(p) == "PASS"
+    p2 = {"claims": [], "caption": "JUST IN: x", "just_in": True}  # no release time -> fails closed
+    assert gates.G8(p2) == "FAIL"
