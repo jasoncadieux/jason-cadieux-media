@@ -20,7 +20,7 @@ VALIDATED packet in queue/packets at its slot time. Anything not in the queue by
 7. Append a line to shadow/LOG.md (date, validated/rejected, reasons), commit and push to main.
 Rules: no stock/crypto picks, no advice, no affiliate links, no third-party photos, no personal data, no secrets.
 
-## Fresh-release pass ("JUST IN", weekdays 08:47 ET — 2026-12-18, Jason)
+## Fresh-release pass ("JUST IN", weekdays 08:43 ET, second daily run of the producer task — 2026-12-18, Jason)
 "JUST IN:" may open a caption ONLY when the source was released less than 6 hours before the post goes out (spec G8).
 1. Check whether an OPEN_DATA source in registry/source_rights.json released new data TODAY at 08:30 ET
    (BLS CPI news release, BLS Employment Situation). Use the agency's release schedule page via WebFetch. None → stop: "DONE — no fresh release today".
