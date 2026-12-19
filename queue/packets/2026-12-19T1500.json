@@ -1,0 +1,145 @@
+{
+ "slot_id": "2026-12-19T15:00",
+ "platform": "facebook",
+ "tag": "EXPLAINER",
+ "headline": "What a 3.3% rise in day care costs adds up to",
+ "big": "$39.60",
+ "label": "Extra per month on a $1,200 day care bill at +3.3%",
+ "chips": [
+  "Over 12 months: $475.20",
+  "College tuition and fees: +3.7%"
+ ],
+ "meaning": "At 3.3%, a $1,200 monthly day care bill goes up $39.60 a month, or $475.20 over a year.",
+ "note": "Hypothetical $1,200 monthly bill. The index tracks average prices; your provider's change may differ.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "Day care is costing a bit more than a year ago. The Bureau of Labor Statistics has day care and preschool prices up 3.3% over 12 months, and college tuition and fees up 3.7%. Here's the math on a $1,200 monthly day care bill: 3.3% is $39.60 more each month, or $475.20 over a year. Your provider's actual increase may be different.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+ "originality_element": "paycheck-level math for the day care price change, with the yearly total",
+ "recompute": [
+  {
+   "fn": "pct_of",
+   "args": [
+    1200,
+    3.3
+   ],
+   "expect": 39.6
+  },
+  {
+   "fn": "pct_of",
+   "args": [
+    14400,
+    3.3
+   ],
+   "expect": 475.2
+  }
+ ],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "c4": "PASS",
+  "c5": "PASS"
+ },
+ "id": "2026-12-19T1500",
+ "image": "queue/packets/2026-12-19T1500.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "What a 3.3% rise in day care costs adds up to $39.60 Extra per month on a $1,200 day care bill at +3.3% At 3.3%, a $1,200 monthly day care bill goes up $39.60 a month, or $475.20 over a year.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "day care and preschool +3.3% y/y",
+   "type": "SOURCED",
+   "value": 3.3,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), columns: relative importance Oct 2026 / unadjusted % change Nov 2025-Nov 2026 / unadjusted Oct-Nov / SA Aug-Sep, Sep-Oct, Oct-Nov: Day care and preschool 0.693 | 3.3 | 0.0 | -0.4 | 0.4 | 0.2",
+   "fetched_at": "2026-12-18T12:45:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "college tuition and fees +3.7% y/y",
+   "type": "SOURCED",
+   "value": 3.7,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), columns: relative importance Oct 2026 / unadjusted % change Nov 2025-Nov 2026 / unadjusted Oct-Nov / SA Aug-Sep, Sep-Oct, Oct-Nov: College tuition and fees 1.348 | 3.7 | -0.1 | 1.2 | 0.1 | 0.1",
+   "fetched_at": "2026-12-18T12:45:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "a $1,200 monthly day care bill",
+   "type": "HYPOTHETICAL",
+   "value": 1200.0,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [],
+   "formula": "",
+   "assumptions": "Hypothetical $1,200 monthly day care bill, rising with the index"
+  },
+  {
+   "id": "c4",
+   "text": "$39.60 more per month",
+   "type": "DERIVED",
+   "value": 39.6,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "c3"
+   ],
+   "formula": "wallet.pct_of(1200,3.3) = 39.60",
+   "assumptions": ""
+  },
+  {
+   "id": "c5",
+   "text": "$475.20 more over 12 months",
+   "type": "DERIVED",
+   "value": 475.2,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c4"
+   ],
+   "formula": "39.60 * 12 = 475.20; wallet.pct_of(14400,3.3) = 475.20",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "1acafd4a28891ee8f253f4c61564309f1d817fbc5560ea4f7b5f721a976291d7"
+}

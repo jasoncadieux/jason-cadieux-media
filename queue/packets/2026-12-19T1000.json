@@ -1,0 +1,138 @@
+{
+ "slot_id": "2026-12-19T10:00",
+ "platform": "facebook",
+ "tag": "MONEY",
+ "headline": "Fixing your car is getting pricier faster than buying one",
+ "big": "+6.5%",
+ "label": "Car maintenance and repair prices, 12 months to Nov 2026",
+ "chips": [
+  "New vehicles: +0.8%",
+  "A $500 repair: about $532.50"
+ ],
+ "meaning": "A $500 repair bill a year ago would be about $532.50 if it moved with the index.",
+ "note": "Hypothetical $500 bill. The index tracks average prices; what you pay depends on your shop.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "Fixing your car is getting pricier faster than buying one. Motor vehicle maintenance and repair prices are up 6.5% from a year ago, the Bureau of Labor Statistics says, while new vehicle prices are up just 0.8%. In dollars, a $500 repair bill a year ago would be about $532.50 now if it moved with the index, though your shop's price will differ.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+ "originality_element": "car repair vs new vehicle prices, plus a $500 repair example",
+ "recompute": [
+  {
+   "fn": "pct_of",
+   "args": [
+    500,
+    6.5
+   ],
+   "expect": 32.5
+  }
+ ],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "c4": "PASS",
+  "c5": "PASS"
+ },
+ "id": "2026-12-19T1000",
+ "image": "queue/packets/2026-12-19T1000.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "Fixing your car is getting pricier faster than buying one +6.5% Car maintenance and repair prices, 12 months to Nov 2026 A $500 repair bill a year ago would be about $532.50 if it moved with the index.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "motor vehicle maintenance and repair +6.5% y/y",
+   "type": "SOURCED",
+   "value": 6.5,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), columns: relative importance Oct 2026 / unadjusted % change Nov 2025-Nov 2026 / unadjusted Oct-Nov / SA Aug-Sep, Sep-Oct, Oct-Nov: Motor vehicle maintenance and repair 1.069 | 6.5 | 0.6 | 0.7 | 0.6 | 0.6",
+   "fetched_at": "2026-12-18T12:45:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "new vehicles +0.8% y/y",
+   "type": "SOURCED",
+   "value": 0.8,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), columns: relative importance Oct 2026 / unadjusted % change Nov 2025-Nov 2026 / unadjusted Oct-Nov / SA Aug-Sep, Sep-Oct, Oct-Nov: | New vehicles | 3.726 | 0.8 | 0.0 | 0.2 | 0.2 | 0.2 |",
+   "fetched_at": "2026-12-18T12:45:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "a $500 repair bill a year ago",
+   "type": "HYPOTHETICAL",
+   "value": 500.0,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [],
+   "formula": "",
+   "assumptions": "Hypothetical $500 repair bill a year ago, moving with the index"
+  },
+  {
+   "id": "c4",
+   "text": "$32.50 more",
+   "type": "DERIVED",
+   "value": 32.5,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "c3"
+   ],
+   "formula": "wallet.pct_of(500,6.5) = 32.50",
+   "assumptions": ""
+  },
+  {
+   "id": "c5",
+   "text": "about $532.50 now",
+   "type": "DERIVED",
+   "value": 532.5,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c3",
+    "c4"
+   ],
+   "formula": "500 + 32.50 = 532.50",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "ed2050d884b0b733fdfdd8cfe2ccbeaf4009975d158c49ded1754d0e06ff8bec"
+}

@@ -1,0 +1,151 @@
+{
+ "slot_id": "2026-12-19T17:30",
+ "platform": "facebook",
+ "tag": "MONEY",
+ "headline": "The average retiree check goes up $75 a month in January",
+ "big": "+$75",
+ "label": "Average retired worker benefit per month, after the 3.6% COLA",
+ "bars": [
+  [
+   "Before COLA",
+   2095
+  ],
+  [
+   "After COLA, Jan 2027",
+   2170
+  ]
+ ],
+ "bar_fmt": "money_plain",
+ "meaning": "That's $900 more over a year for the average retired worker.",
+ "note": "Estimated averages. Individual benefits vary.",
+ "source": "Source: Social Security Administration, 2027 COLA fact sheet",
+ "chart_source": "ssa.press",
+ "caption": "The average retiree check goes up $75 a month in January. The Social Security Administration estimates the average retired worker benefit will go from $2,095 to $2,170 after the 3.6% cost-of-living increase. That's $900 more over a year. For an aged couple with both receiving benefits, the average goes from $3,238 to $3,355.\n\nSource: Social Security Administration, 2027 COLA fact sheet.",
+ "first_comment": "Source: https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+ "originality_element": "before and after chart of the average retired worker benefit, with the yearly dollar change",
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "c4": "PASS",
+  "c5": "PASS",
+  "c6": "PASS"
+ },
+ "id": "2026-12-19T1730",
+ "image": "queue/packets/2026-12-19T1730.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "The average retiree check goes up $75 a month in January +$75 Average retired worker benefit per month, after the 3.6% COLA That's $900 more over a year for the average retired worker.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "average retired worker benefit $2,095 before the 3.6% COLA",
+   "type": "SOURCED",
+   "value": 2095,
+   "unit": "USD/mo",
+   "period": "Jan 2027 (estimate)",
+   "source_id": "ssa.press",
+   "evidence": "2027 COLA Fact Sheet, 'Estimated Average Monthly Social Security Benefits Payable in January 2027': All Retired Workers | $2,095 (before 3.6% COLA) | $2,170 (after 3.6% COLA); Aged Couple, Both Receiving Benefits | $3,238 | $3,355",
+   "fetched_at": "2026-12-19T10:55:00+00:00",
+   "status": "estimate",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "average retired worker benefit $2,170 after the 3.6% COLA",
+   "type": "SOURCED",
+   "value": 2170,
+   "unit": "USD/mo",
+   "period": "Jan 2027 (estimate)",
+   "source_id": "ssa.press",
+   "evidence": "2027 COLA Fact Sheet, 'Estimated Average Monthly Social Security Benefits Payable in January 2027': All Retired Workers | $2,095 (before 3.6% COLA) | $2,170 (after 3.6% COLA); Aged Couple, Both Receiving Benefits | $3,238 | $3,355",
+   "fetched_at": "2026-12-19T10:55:00+00:00",
+   "status": "estimate",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "aged couple, both receiving benefits: $3,238 before, $3,355 after (average)",
+   "type": "SOURCED",
+   "value": 3355,
+   "unit": "USD/mo",
+   "period": "Jan 2027 (estimate)",
+   "source_id": "ssa.press",
+   "evidence": "2027 COLA Fact Sheet, 'Estimated Average Monthly Social Security Benefits Payable in January 2027': All Retired Workers | $2,095 (before 3.6% COLA) | $2,170 (after 3.6% COLA); Aged Couple, Both Receiving Benefits | $3,238 | $3,355",
+   "fetched_at": "2026-12-19T10:55:00+00:00",
+   "status": "estimate",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c4",
+   "text": "3.6% cost-of-living increase for 2027",
+   "type": "SOURCED",
+   "value": 3.6,
+   "unit": "%",
+   "period": "2027",
+   "source_id": "ssa.press",
+   "evidence": "2027 COLA Fact Sheet: Social Security beneficiaries 'will receive a 3.6 percent COLA for 2027'",
+   "fetched_at": "2026-12-19T10:55:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c5",
+   "text": "$75 more per month",
+   "type": "DERIVED",
+   "value": 75,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "c2"
+   ],
+   "formula": "2170 - 2095 = 75",
+   "assumptions": ""
+  },
+  {
+   "id": "c6",
+   "text": "$900 more over a year",
+   "type": "DERIVED",
+   "value": 900,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c5"
+   ],
+   "formula": "75 * 12 = 900",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "24a0df79618d6d7311eddadbc5148a2e9101197a9c3d48dda0eea960d2449084"
+}

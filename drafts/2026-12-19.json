@@ -1,0 +1,552 @@
+{
+ "posts": [
+  {
+   "slot_id": "2026-12-19T07:30",
+   "platform": "facebook",
+   "tag": "HOUSING",
+   "headline": "New-home sales are about even with last year",
+   "big": "552,000",
+   "label": "New houses sold so far in 2026, through October",
+   "chips": [
+    "Same stretch of 2025: 569,000",
+    "Change: -3.0% (\u00b14.4%)"
+   ],
+   "meaning": "Census says a gap this size is within the margin of error.",
+   "note": "Not seasonally adjusted. October is preliminary.",
+   "source": "Source: U.S. Census Bureau / HUD, Nov 25, 2026",
+   "caption": "New-home sales are about even with last year. Through October, builders sold an estimated 552,000 new houses, compared with 569,000 over the same stretch of 2025, according to the Census Bureau and HUD. That's 3.0% fewer, but the margin of error is 4.4%, so Census can't say sales are really down. These counts aren't seasonally adjusted, and October is preliminary.\n\nSource: U.S. Census Bureau / HUD, New Residential Sales, Oct 2026.",
+   "first_comment": "Source: https://www.census.gov/construction/nrs/pdf/newressales.pdf",
+   "originality_element": "year-to-date new houses sold this year vs last year, with the margin of error",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "552,000 new houses sold, 2026 year to date",
+     "type": "SOURCED",
+     "value": 552000,
+     "unit": "houses",
+     "period": "Jan-Oct 2026 YTD",
+     "source_id": "census.new_res_sales",
+     "evidence": "Table 1b - Not seasonally adjusted, Sold during period (thousands), United States: 2025 Year to date 569; 2026 Year to date 552; Year to date percent change -3.0%; 90 percent confidence interval \u00b1 4.4",
+     "fetched_at": "2026-12-19T10:46:00+00:00",
+     "status": "preliminary"
+    },
+    {
+     "id": "c2",
+     "text": "569,000 new houses sold, 2025 year to date",
+     "type": "SOURCED",
+     "value": 569000,
+     "unit": "houses",
+     "period": "Jan-Oct 2025 YTD",
+     "source_id": "census.new_res_sales",
+     "evidence": "Table 1b - Not seasonally adjusted, Sold during period (thousands), United States: 2025 Year to date 569; 2026 Year to date 552; Year to date percent change -3.0%; 90 percent confidence interval \u00b1 4.4",
+     "fetched_at": "2026-12-19T10:46:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "year-to-date change -3.0%",
+     "type": "SOURCED",
+     "value": -3.0,
+     "unit": "%",
+     "period": "2026 YTD vs 2025 YTD",
+     "source_id": "census.new_res_sales",
+     "evidence": "Table 1b - Not seasonally adjusted, Sold during period (thousands), United States: 2025 Year to date 569; 2026 Year to date 552; Year to date percent change -3.0%; 90 percent confidence interval \u00b1 4.4",
+     "fetched_at": "2026-12-19T10:46:00+00:00",
+     "status": "preliminary"
+    },
+    {
+     "id": "c4",
+     "text": "margin of error \u00b14.4% (90% confidence interval), so the change is not statistically significant",
+     "type": "SOURCED",
+     "value": 4.4,
+     "unit": "%",
+     "period": "2026 YTD vs 2025 YTD",
+     "source_id": "census.new_res_sales",
+     "evidence": "Table 1b - Not seasonally adjusted, Sold during period (thousands), United States: 2025 Year to date 569; 2026 Year to date 552; Year to date percent change -3.0%; 90 percent confidence interval \u00b1 4.4 | Explanatory notes: 'If it does contain zero, the change is not statistically significant'",
+     "fetched_at": "2026-12-19T10:46:00+00:00",
+     "status": "preliminary"
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS"
+   }
+  },
+  {
+   "slot_id": "2026-12-19T10:00",
+   "platform": "facebook",
+   "tag": "MONEY",
+   "headline": "Fixing your car is getting pricier faster than buying one",
+   "big": "+6.5%",
+   "label": "Car maintenance and repair prices, 12 months to Nov 2026",
+   "chips": [
+    "New vehicles: +0.8%",
+    "A $500 repair: about $532.50"
+   ],
+   "meaning": "A $500 repair bill a year ago would be about $532.50 if it moved with the index.",
+   "note": "Hypothetical $500 bill. The index tracks average prices; what you pay depends on your shop.",
+   "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+   "caption": "Fixing your car is getting pricier faster than buying one. Motor vehicle maintenance and repair prices are up 6.5% from a year ago, the Bureau of Labor Statistics says, while new vehicle prices are up just 0.8%. In dollars, a $500 repair bill a year ago would be about $532.50 now if it moved with the index, though your shop's price will differ.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+   "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+   "originality_element": "car repair vs new vehicle prices, plus a $500 repair example",
+   "recompute": [
+    {
+     "fn": "pct_of",
+     "args": [
+      500,
+      6.5
+     ],
+     "expect": 32.5
+    }
+   ],
+   "claims": [
+    {
+     "id": "c1",
+     "text": "motor vehicle maintenance and repair +6.5% y/y",
+     "type": "SOURCED",
+     "value": 6.5,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), columns: relative importance Oct 2026 / unadjusted % change Nov 2025-Nov 2026 / unadjusted Oct-Nov / SA Aug-Sep, Sep-Oct, Oct-Nov: Motor vehicle maintenance and repair 1.069 | 6.5 | 0.6 | 0.7 | 0.6 | 0.6",
+     "fetched_at": "2026-12-18T12:45:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "new vehicles +0.8% y/y",
+     "type": "SOURCED",
+     "value": 0.8,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), columns: relative importance Oct 2026 / unadjusted % change Nov 2025-Nov 2026 / unadjusted Oct-Nov / SA Aug-Sep, Sep-Oct, Oct-Nov: | New vehicles | 3.726 | 0.8 | 0.0 | 0.2 | 0.2 | 0.2 |",
+     "fetched_at": "2026-12-18T12:45:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "a $500 repair bill a year ago",
+     "type": "HYPOTHETICAL",
+     "value": 500.0,
+     "unit": "USD",
+     "assumptions": "Hypothetical $500 repair bill a year ago, moving with the index"
+    },
+    {
+     "id": "c4",
+     "text": "$32.50 more",
+     "type": "DERIVED",
+     "value": 32.5,
+     "inputs": [
+      "c1",
+      "c3"
+     ],
+     "formula": "wallet.pct_of(500,6.5) = 32.50"
+    },
+    {
+     "id": "c5",
+     "text": "about $532.50 now",
+     "type": "DERIVED",
+     "value": 532.5,
+     "inputs": [
+      "c3",
+      "c4"
+     ],
+     "formula": "500 + 32.50 = 532.50"
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS",
+    "c5": "PASS"
+   }
+  },
+  {
+   "slot_id": "2026-12-19T12:30",
+   "platform": "facebook",
+   "tag": "HOUSING",
+   "headline": "A quarter of the CPI is homeowners' housing costs",
+   "big": "25.9%",
+   "label": "Weight of owners' equivalent rent in the CPI, Oct 2026",
+   "chips": [
+    "Owners' equivalent rent: +3.5%",
+    "Tenants' rent: +3.0%"
+   ],
+   "meaning": "Tenants' rent is a smaller piece of the index, 7.7%.",
+   "note": "Weights are BLS relative importance as of Oct 2026. Changes are 12 months to Nov 2026.",
+   "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+   "caption": "A quarter of the CPI is homeowners' housing costs. In the Bureau of Labor Statistics index, the line called owners' equivalent rent, its stand-in for what owning a home costs, makes up 25.9% of the basket. It's up 3.5% from a year ago. Rent paid by tenants is a smaller piece, 7.7% of the basket, and is up 3.0%. Weights are as of October 2026.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+   "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+   "originality_element": "how much of the CPI basket is owners' equivalent rent vs tenants' rent",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "owners' equivalent rent of residences is 25.9% of the CPI (relative importance, Oct 2026)",
+     "type": "SOURCED",
+     "value": 25.892,
+     "unit": "%",
+     "period": "Oct 2026 weight",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), columns: relative importance Oct 2026 / unadjusted % change Nov 2025-Nov 2026 / unadjusted Oct-Nov / SA Aug-Sep, Sep-Oct, Oct-Nov: Owners' equivalent rent of residences 25.892 | 3.5 | 0.3 | 0.3 | 0.3 | 0.3",
+     "fetched_at": "2026-12-18T12:45:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "owners' equivalent rent of residences +3.5% y/y",
+     "type": "SOURCED",
+     "value": 3.5,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), columns: relative importance Oct 2026 / unadjusted % change Nov 2025-Nov 2026 / unadjusted Oct-Nov / SA Aug-Sep, Sep-Oct, Oct-Nov: Owners' equivalent rent of residences 25.892 | 3.5 | 0.3 | 0.3 | 0.3 | 0.3",
+     "fetched_at": "2026-12-18T12:45:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "rent of primary residence is 7.7% of the CPI (relative importance, Oct 2026)",
+     "type": "SOURCED",
+     "value": 7.713,
+     "unit": "%",
+     "period": "Oct 2026 weight",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), columns: relative importance Oct 2026 / unadjusted % change Nov 2025-Nov 2026 / unadjusted Oct-Nov / SA Aug-Sep, Sep-Oct, Oct-Nov: Rent of primary residence 7.713 | 3.0 | 0.2 | 0.2 | 0.2 | 0.2",
+     "fetched_at": "2026-12-18T12:45:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c4",
+     "text": "rent of primary residence +3.0% y/y",
+     "type": "SOURCED",
+     "value": 3.0,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), columns: relative importance Oct 2026 / unadjusted % change Nov 2025-Nov 2026 / unadjusted Oct-Nov / SA Aug-Sep, Sep-Oct, Oct-Nov: Rent of primary residence 7.713 | 3.0 | 0.2 | 0.2 | 0.2 | 0.2",
+     "fetched_at": "2026-12-18T12:45:00+00:00",
+     "status": "final"
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS"
+   }
+  },
+  {
+   "slot_id": "2026-12-19T15:00",
+   "platform": "facebook",
+   "tag": "EXPLAINER",
+   "headline": "What a 3.3% rise in day care costs adds up to",
+   "big": "$39.60",
+   "label": "Extra per month on a $1,200 day care bill at +3.3%",
+   "chips": [
+    "Over 12 months: $475.20",
+    "College tuition and fees: +3.7%"
+   ],
+   "meaning": "At 3.3%, a $1,200 monthly day care bill goes up $39.60 a month, or $475.20 over a year.",
+   "note": "Hypothetical $1,200 monthly bill. The index tracks average prices; your provider's change may differ.",
+   "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+   "caption": "Day care is costing a bit more than a year ago. The Bureau of Labor Statistics has day care and preschool prices up 3.3% over 12 months, and college tuition and fees up 3.7%. Here's the math on a $1,200 monthly day care bill: 3.3% is $39.60 more each month, or $475.20 over a year. Your provider's actual increase may be different.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+   "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+   "originality_element": "paycheck-level math for the day care price change, with the yearly total",
+   "recompute": [
+    {
+     "fn": "pct_of",
+     "args": [
+      1200,
+      3.3
+     ],
+     "expect": 39.6
+    },
+    {
+     "fn": "pct_of",
+     "args": [
+      14400,
+      3.3
+     ],
+     "expect": 475.2
+    }
+   ],
+   "claims": [
+    {
+     "id": "c1",
+     "text": "day care and preschool +3.3% y/y",
+     "type": "SOURCED",
+     "value": 3.3,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), columns: relative importance Oct 2026 / unadjusted % change Nov 2025-Nov 2026 / unadjusted Oct-Nov / SA Aug-Sep, Sep-Oct, Oct-Nov: Day care and preschool 0.693 | 3.3 | 0.0 | -0.4 | 0.4 | 0.2",
+     "fetched_at": "2026-12-18T12:45:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "college tuition and fees +3.7% y/y",
+     "type": "SOURCED",
+     "value": 3.7,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), columns: relative importance Oct 2026 / unadjusted % change Nov 2025-Nov 2026 / unadjusted Oct-Nov / SA Aug-Sep, Sep-Oct, Oct-Nov: College tuition and fees 1.348 | 3.7 | -0.1 | 1.2 | 0.1 | 0.1",
+     "fetched_at": "2026-12-18T12:45:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "a $1,200 monthly day care bill",
+     "type": "HYPOTHETICAL",
+     "value": 1200.0,
+     "unit": "USD",
+     "assumptions": "Hypothetical $1,200 monthly day care bill, rising with the index"
+    },
+    {
+     "id": "c4",
+     "text": "$39.60 more per month",
+     "type": "DERIVED",
+     "value": 39.6,
+     "inputs": [
+      "c1",
+      "c3"
+     ],
+     "formula": "wallet.pct_of(1200,3.3) = 39.60"
+    },
+    {
+     "id": "c5",
+     "text": "$475.20 more over 12 months",
+     "type": "DERIVED",
+     "value": 475.2,
+     "inputs": [
+      "c4"
+     ],
+     "formula": "39.60 * 12 = 475.20; wallet.pct_of(14400,3.3) = 475.20"
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS",
+    "c5": "PASS"
+   }
+  },
+  {
+   "slot_id": "2026-12-19T17:30",
+   "platform": "facebook",
+   "tag": "MONEY",
+   "headline": "The average retiree check goes up $75 a month in January",
+   "big": "+$75",
+   "label": "Average retired worker benefit per month, after the 3.6% COLA",
+   "bars": [
+    [
+     "Before COLA",
+     2095
+    ],
+    [
+     "After COLA, Jan 2027",
+     2170
+    ]
+   ],
+   "bar_fmt": "money_plain",
+   "meaning": "That's $900 more over a year for the average retired worker.",
+   "note": "Estimated averages. Individual benefits vary.",
+   "source": "Source: Social Security Administration, 2027 COLA fact sheet",
+   "chart_source": "ssa.press",
+   "caption": "The average retiree check goes up $75 a month in January. The Social Security Administration estimates the average retired worker benefit will go from $2,095 to $2,170 after the 3.6% cost-of-living increase. That's $900 more over a year. For an aged couple with both receiving benefits, the average goes from $3,238 to $3,355.\n\nSource: Social Security Administration, 2027 COLA fact sheet.",
+   "first_comment": "Source: https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "originality_element": "before and after chart of the average retired worker benefit, with the yearly dollar change",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "average retired worker benefit $2,095 before the 3.6% COLA",
+     "type": "SOURCED",
+     "value": 2095,
+     "unit": "USD/mo",
+     "period": "Jan 2027 (estimate)",
+     "source_id": "ssa.press",
+     "evidence": "2027 COLA Fact Sheet, 'Estimated Average Monthly Social Security Benefits Payable in January 2027': All Retired Workers | $2,095 (before 3.6% COLA) | $2,170 (after 3.6% COLA); Aged Couple, Both Receiving Benefits | $3,238 | $3,355",
+     "fetched_at": "2026-12-19T10:55:00+00:00",
+     "status": "estimate"
+    },
+    {
+     "id": "c2",
+     "text": "average retired worker benefit $2,170 after the 3.6% COLA",
+     "type": "SOURCED",
+     "value": 2170,
+     "unit": "USD/mo",
+     "period": "Jan 2027 (estimate)",
+     "source_id": "ssa.press",
+     "evidence": "2027 COLA Fact Sheet, 'Estimated Average Monthly Social Security Benefits Payable in January 2027': All Retired Workers | $2,095 (before 3.6% COLA) | $2,170 (after 3.6% COLA); Aged Couple, Both Receiving Benefits | $3,238 | $3,355",
+     "fetched_at": "2026-12-19T10:55:00+00:00",
+     "status": "estimate"
+    },
+    {
+     "id": "c3",
+     "text": "aged couple, both receiving benefits: $3,238 before, $3,355 after (average)",
+     "type": "SOURCED",
+     "value": 3355,
+     "unit": "USD/mo",
+     "period": "Jan 2027 (estimate)",
+     "source_id": "ssa.press",
+     "evidence": "2027 COLA Fact Sheet, 'Estimated Average Monthly Social Security Benefits Payable in January 2027': All Retired Workers | $2,095 (before 3.6% COLA) | $2,170 (after 3.6% COLA); Aged Couple, Both Receiving Benefits | $3,238 | $3,355",
+     "fetched_at": "2026-12-19T10:55:00+00:00",
+     "status": "estimate"
+    },
+    {
+     "id": "c4",
+     "text": "3.6% cost-of-living increase for 2027",
+     "type": "SOURCED",
+     "value": 3.6,
+     "unit": "%",
+     "period": "2027",
+     "source_id": "ssa.press",
+     "evidence": "2027 COLA Fact Sheet: Social Security beneficiaries 'will receive a 3.6 percent COLA for 2027'",
+     "fetched_at": "2026-12-19T10:55:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c5",
+     "text": "$75 more per month",
+     "type": "DERIVED",
+     "value": 75,
+     "inputs": [
+      "c1",
+      "c2"
+     ],
+     "formula": "2170 - 2095 = 75"
+    },
+    {
+     "id": "c6",
+     "text": "$900 more over a year",
+     "type": "DERIVED",
+     "value": 900,
+     "inputs": [
+      "c5"
+     ],
+     "formula": "75 * 12 = 900"
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS",
+    "c5": "PASS",
+    "c6": "PASS"
+   }
+  },
+  {
+   "slot_id": "2026-12-19T20:00",
+   "platform": "facebook",
+   "tag": "MONEY",
+   "headline": "The IRS is putting $58 million into free tax help",
+   "big": "$58 million",
+   "label": "IRS grants for free tax return preparation, 2027 filing season",
+   "chips": [
+    "331 grants",
+    "2.9 million returns last season"
+   ],
+   "meaning": "VITA sites get $46 million and Tax Counseling for the Elderly gets $12 million.",
+   "note": "Grants go to organizations that run the free sites.",
+   "source": "Source: IRS, IR-2026-143, Nov. 18, 2026",
+   "caption": "The IRS is putting $58 million into free tax help for the 2027 filing season. The money is spread over 331 grants: 282 for Volunteer Income Tax Assistance, which serves underserved communities such as low- and moderate-income people, and 49 for Tax Counseling for the Elderly, which helps people 60 and older. Those sites prepared more than 2.9 million returns last filing season.\n\nSource: IRS, IR-2026-143, Nov. 18, 2026.",
+   "first_comment": "Source: https://www.irs.gov/newsroom/irs-announces-2027-tax-counseling-for-the-elderly-and-volunteer-income-tax-assistance-program-grants",
+   "originality_element": "free tax prep grant total split into the two programs, with last season's returns",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "$58 million in grants for free tax return preparation, 2027 filing season",
+     "type": "SOURCED",
+     "value": 58000000,
+     "unit": "USD",
+     "period": "2027 filing season",
+     "source_id": "irs.newsroom",
+     "evidence": "IR-2026-143, Nov. 18, 2026: 'Of the 331 grants, $12 million was awarded to TCEs and $46 million was awarded to VITA sites.' 'During the 2026 filing season, VITA and TCE sites prepared more than 2.9 million returns nationwide.' TCE: 'individuals who are age 60 or older'; VITA: 'underserved communities, such as low- and moderate-income individuals'; IRS announced $58 million in grants",
+     "fetched_at": "2026-12-18T04:03:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "331 grants",
+     "type": "SOURCED",
+     "value": 331,
+     "unit": "grants",
+     "period": "2027 filing season",
+     "source_id": "irs.newsroom",
+     "evidence": "IR-2026-143, Nov. 18, 2026: 'Of the 331 grants, $12 million was awarded to TCEs and $46 million was awarded to VITA sites.' 'During the 2026 filing season, VITA and TCE sites prepared more than 2.9 million returns nationwide.' TCE: 'individuals who are age 60 or older'; VITA: 'underserved communities, such as low- and moderate-income individuals'; IRS announced $58 million in grants",
+     "fetched_at": "2026-12-18T04:03:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "282 VITA grants, $46 million",
+     "type": "SOURCED",
+     "value": 282,
+     "unit": "grants",
+     "period": "2027 filing season",
+     "source_id": "irs.newsroom",
+     "evidence": "IR-2026-143, Nov. 18, 2026: 'Of the 331 grants, $12 million was awarded to TCEs and $46 million was awarded to VITA sites.' 'During the 2026 filing season, VITA and TCE sites prepared more than 2.9 million returns nationwide.' TCE: 'individuals who are age 60 or older'; VITA: 'underserved communities, such as low- and moderate-income individuals'; IRS announced $58 million in grants | VITA 282 grants, $46 million",
+     "fetched_at": "2026-12-18T04:03:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c4",
+     "text": "49 TCE grants, $12 million",
+     "type": "SOURCED",
+     "value": 49,
+     "unit": "grants",
+     "period": "2027 filing season",
+     "source_id": "irs.newsroom",
+     "evidence": "IR-2026-143, Nov. 18, 2026: 'Of the 331 grants, $12 million was awarded to TCEs and $46 million was awarded to VITA sites.' 'During the 2026 filing season, VITA and TCE sites prepared more than 2.9 million returns nationwide.' TCE: 'individuals who are age 60 or older'; VITA: 'underserved communities, such as low- and moderate-income individuals'; IRS announced $58 million in grants | TCE 49 grants, $12 million",
+     "fetched_at": "2026-12-18T04:03:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c5",
+     "text": "VITA and TCE sites prepared more than 2.9 million returns",
+     "type": "SOURCED",
+     "value": 2900000,
+     "unit": "returns",
+     "period": "2026 filing season",
+     "source_id": "irs.newsroom",
+     "evidence": "IR-2026-143, Nov. 18, 2026: 'Of the 331 grants, $12 million was awarded to TCEs and $46 million was awarded to VITA sites.' 'During the 2026 filing season, VITA and TCE sites prepared more than 2.9 million returns nationwide.' TCE: 'individuals who are age 60 or older'; VITA: 'underserved communities, such as low- and moderate-income individuals'; IRS announced $58 million in grants",
+     "fetched_at": "2026-12-18T04:03:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c6",
+     "text": "TCE serves people age 60 or older; VITA serves underserved communities such as low- and moderate-income individuals",
+     "type": "SOURCED",
+     "value": 60,
+     "unit": "years (min age, TCE)",
+     "period": "2027 filing season",
+     "source_id": "irs.newsroom",
+     "evidence": "IR-2026-143, Nov. 18, 2026: 'Of the 331 grants, $12 million was awarded to TCEs and $46 million was awarded to VITA sites.' 'During the 2026 filing season, VITA and TCE sites prepared more than 2.9 million returns nationwide.' TCE: 'individuals who are age 60 or older'; VITA: 'underserved communities, such as low- and moderate-income individuals'; IRS announced $58 million in grants",
+     "fetched_at": "2026-12-18T04:03:00+00:00",
+     "status": "final"
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS",
+    "c5": "PASS",
+    "c6": "PASS"
+   }
+  }
+ ]
+}
