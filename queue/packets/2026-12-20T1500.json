@@ -1,0 +1,137 @@
+{
+ "slot_id": "2026-12-20T15:00",
+ "platform": "facebook",
+ "tag": "EXPLAINER",
+ "headline": "Phone service is up 3.4% from a year ago. Internet is down 1.5%",
+ "big": "+3.4%",
+ "label": "Wireless phone service prices, 12 months to Nov 2026",
+ "chips": [
+  "Internet services: -1.5%",
+  "$80 bill: +$2.72 a month"
+ ],
+ "meaning": "On a hypothetical $80 phone bill, 3.4% is $2.72 more a month, or $32.64 over a year.",
+ "note": "Hypothetical $80 bill. The index tracks average prices; your plan will differ.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "Phone service costs more; internet service costs less. The Bureau of Labor Statistics has wireless phone services up 3.4% from a year ago, while internet services and electronic information providers are down 1.5%. Here's the math on an $80 monthly phone bill: 3.4% is $2.72 more a month, or $32.64 over a year. Your carrier's actual change may be different.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+ "originality_element": "wireless vs internet price change, plus an $80 phone bill example",
+ "recompute": [
+  {
+   "fn": "pct_of",
+   "args": [
+    80,
+    3.4
+   ],
+   "expect": 2.72
+  }
+ ],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "c4": "PASS",
+  "c5": "PASS"
+ },
+ "id": "2026-12-20T1500",
+ "image": "queue/packets/2026-12-20T1500.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "Phone service is up 3.4% from a year ago. Internet is down 1.5% +3.4% Wireless phone service prices, 12 months to Nov 2026 On a hypothetical $80 phone bill, 3.4% is $2.72 more a month, or $32.64 over a year.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "wireless telephone services +3.4% y/y",
+   "type": "SOURCED",
+   "value": 3.4,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), columns: relative importance Oct 2026 / unadjusted % change Nov 2025-Nov 2026 / unadjusted Oct-Nov / SA Aug-Sep, Sep-Oct, Oct-Nov: Wireless telephone services 1.356 | 3.4 | 1.4 | 0.0 | -0.2 | 1.4 ; Internet services and electronic information providers 0.883 | -1.5 | -0.3 | -1.3 | -0.5 | -0.3",
+   "fetched_at": "2026-12-20T03:16:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "internet services and electronic information providers -1.5% y/y",
+   "type": "SOURCED",
+   "value": -1.5,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), columns: relative importance Oct 2026 / unadjusted % change Nov 2025-Nov 2026 / unadjusted Oct-Nov / SA Aug-Sep, Sep-Oct, Oct-Nov: Wireless telephone services 1.356 | 3.4 | 1.4 | 0.0 | -0.2 | 1.4 ; Internet services and electronic information providers 0.883 | -1.5 | -0.3 | -1.3 | -0.5 | -0.3",
+   "fetched_at": "2026-12-20T03:16:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "an $80 monthly phone bill",
+   "type": "HYPOTHETICAL",
+   "value": 80.0,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [],
+   "formula": "",
+   "assumptions": "Hypothetical $80 monthly phone bill a year ago, moving with the index"
+  },
+  {
+   "id": "c4",
+   "text": "$2.72 more a month",
+   "type": "DERIVED",
+   "value": 2.72,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "c3"
+   ],
+   "formula": "wallet.pct_of(80,3.4) = 2.72",
+   "assumptions": ""
+  },
+  {
+   "id": "c5",
+   "text": "$32.64 over a year",
+   "type": "DERIVED",
+   "value": 32.64,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c4"
+   ],
+   "formula": "2.72 * 12 = 32.64",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "ac44d8dc93810e7823d141082582fa0f66b990489c9d171266158adf2b38c829"
+}

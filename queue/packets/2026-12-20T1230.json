@@ -1,0 +1,117 @@
+{
+ "slot_id": "2026-12-20T12:30",
+ "platform": "facebook",
+ "tag": "HOUSING",
+ "headline": "The average new house costs $106,400 more than the middle one",
+ "big": "+$106,400",
+ "label": "Average minus median new-house price, 2025",
+ "bars": [
+  [
+   "Median, 2025",
+   417400
+  ],
+  [
+   "Average, 2025",
+   523800
+  ]
+ ],
+ "bar_fmt": "money_plain",
+ "meaning": "The median is the middle sale. The average gets pulled up by the expensive ones.",
+ "note": "2025 annual, not seasonally adjusted. Survey estimates have sampling error.",
+ "source": "Source: U.S. Census Bureau / HUD, Nov 25, 2026",
+ "chart_source": "census.new_res_sales",
+ "caption": "The average new house costs $106,400 more than the middle one. Census and HUD say the median new house sold in 2025 went for $417,400, which means half sold for less. The average price was $523,800. Pricier sales pull the average up: about 6% of the new houses sold in 2025 went for $1 million or more. These are survey estimates.\n\nSource: U.S. Census Bureau / HUD, New Residential Sales, Oct 2026.",
+ "first_comment": "Source: https://www.census.gov/construction/nrs/pdf/newressales.pdf",
+ "originality_element": "median vs average new-house price chart for 2025, with the share of $1 million sales",
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "c4": "PASS"
+ },
+ "id": "2026-12-20T1230",
+ "image": "queue/packets/2026-12-20T1230.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "The average new house costs $106,400 more than the middle one +$106,400 Average minus median new-house price, 2025 The median is the middle sale. The average gets pulled up by the expensive ones.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "median sales price of new houses sold, 2025: $417,400",
+   "type": "SOURCED",
+   "value": 417400,
+   "unit": "USD",
+   "period": "2025 annual",
+   "source_id": "census.new_res_sales",
+   "evidence": "Table 1b - Not seasonally adjusted, 2025 Annual: Sold 678 (thousands); Median sales price $417,400; Average sales price $523,800 | Table 2b - Percent distribution, 2025 Annual: $1,000,000 and over 6",
+   "fetched_at": "2026-12-20T10:45:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "average sales price of new houses sold, 2025: $523,800",
+   "type": "SOURCED",
+   "value": 523800,
+   "unit": "USD",
+   "period": "2025 annual",
+   "source_id": "census.new_res_sales",
+   "evidence": "Table 1b - Not seasonally adjusted, 2025 Annual: Sold 678 (thousands); Median sales price $417,400; Average sales price $523,800 | Table 2b - Percent distribution, 2025 Annual: $1,000,000 and over 6",
+   "fetched_at": "2026-12-20T10:45:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "about 6% of 2025 new-house sales were $1,000,000 or more",
+   "type": "SOURCED",
+   "value": 6,
+   "unit": "%",
+   "period": "2025 annual",
+   "source_id": "census.new_res_sales",
+   "evidence": "Table 1b - Not seasonally adjusted, 2025 Annual: Sold 678 (thousands); Median sales price $417,400; Average sales price $523,800 | Table 2b - Percent distribution, 2025 Annual: $1,000,000 and over 6",
+   "fetched_at": "2026-12-20T10:45:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c4",
+   "text": "$106,400 more",
+   "type": "DERIVED",
+   "value": 106400,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "c2"
+   ],
+   "formula": "523,800 - 417,400 = 106,400",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "afcfc56b279dceda54c75bb1a29ce78fbba76f8fa9711b4c470eec3f6c0e0509"
+}

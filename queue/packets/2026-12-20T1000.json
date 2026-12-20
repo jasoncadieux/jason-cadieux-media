@@ -1,0 +1,92 @@
+{
+ "slot_id": "2026-12-20T10:00",
+ "platform": "facebook",
+ "tag": "MONEY",
+ "headline": "Pet services are rising faster than pet supplies",
+ "big": "+3.9%",
+ "label": "Pet services incl. veterinary, 12 months to Nov 2026",
+ "chips": [
+  "Pets and pet products: +2.4%"
+ ],
+ "meaning": "Over the year, pet services rose 1.5 percentage points more than pet products.",
+ "note": "National averages. What your vet or groomer charges will differ.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "Pet services are rising faster than pet supplies. The Bureau of Labor Statistics has pet services, a category that includes veterinary care, up 3.9% from a year ago in November, while pets and pet products are up 2.4%. Those are national averages, so what your own vet or groomer charges may be different.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+ "originality_element": "pet services vs pet products price change over the year",
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS"
+ },
+ "id": "2026-12-20T1000",
+ "image": "queue/packets/2026-12-20T1000.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "Pet services are rising faster than pet supplies +3.9% Pet services incl. veterinary, 12 months to Nov 2026 Over the year, pet services rose 1.5 percentage points more than pet products.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "pet services including veterinary +3.9% y/y",
+   "type": "SOURCED",
+   "value": 3.9,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), columns: relative importance Oct 2026 / unadjusted % change Nov 2025-Nov 2026 / unadjusted Oct-Nov / SA Aug-Sep, Sep-Oct, Oct-Nov: Pet services including veterinary 0.537 | 3.9 | 0.4 | -0.6 | 0.5 | 0.7 ; Pets and pet products 0.599 | 2.4 | 0.0 | -0.3 | 0.7 | 0.0",
+   "fetched_at": "2026-12-20T03:16:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "pets and pet products +2.4% y/y",
+   "type": "SOURCED",
+   "value": 2.4,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), columns: relative importance Oct 2026 / unadjusted % change Nov 2025-Nov 2026 / unadjusted Oct-Nov / SA Aug-Sep, Sep-Oct, Oct-Nov: Pet services including veterinary 0.537 | 3.9 | 0.4 | -0.6 | 0.5 | 0.7 ; Pets and pet products 0.599 | 2.4 | 0.0 | -0.3 | 0.7 | 0.0",
+   "fetched_at": "2026-12-20T03:16:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "1.5 percentage points more",
+   "type": "DERIVED",
+   "value": 1.5,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "c2"
+   ],
+   "formula": "3.9 - 2.4 = 1.5",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "96d189ff61d8359f48759d8403d45f6a3b699710f0ac007901a06ab51eb6255b"
+}
