@@ -1,0 +1,137 @@
+{
+ "slot_id": "2026-12-21T10:00",
+ "platform": "facebook",
+ "tag": "MONEY",
+ "headline": "Postage costs 13.3% more than a year ago",
+ "big": "+13.3%",
+ "label": "Postage prices, 12 months to Nov 2026",
+ "chips": [
+  "$20 of postage: about $22.66"
+ ],
+ "meaning": "On a hypothetical $20 of postage a year ago, 13.3% is $2.66 more.",
+ "note": "Hypothetical $20. The index tracks average prices; what you pay depends on what you mail.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "Postage is up 13.3% from a year ago, according to the Bureau of Labor Statistics. For comparison, prices overall are up 3.7%. In dollars, $20 of postage a year ago would be about $22.66 now if it moved with the index, which is $2.66 more. What you actually pay depends on what you mail.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+ "originality_element": "postage vs overall price change, plus a $20 example",
+ "recompute": [
+  {
+   "fn": "pct_of",
+   "args": [
+    20,
+    13.3
+   ],
+   "expect": 2.66
+  }
+ ],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "c4": "PASS",
+  "c5": "PASS"
+ },
+ "id": "2026-12-21T1000",
+ "image": "queue/packets/2026-12-21T1000.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "Postage costs 13.3% more than a year ago +13.3% Postage prices, 12 months to Nov 2026 On a hypothetical $20 of postage a year ago, 13.3% is $2.66 more.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "postage +13.3% y/y",
+   "type": "SOURCED",
+   "value": 13.3,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), columns: relative importance Oct 2026 / unadjusted % change Nov 2025-Nov 2026 / unadjusted Oct-Nov / SA Aug-Sep, Sep-Oct, Oct-Nov: Postage 0.064 | 13.3 | 0.0 | 0.5 | 1.7 | 0.5",
+   "fetched_at": "2026-12-20T12:57:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "all items +3.7% y/y",
+   "type": "SOURCED",
+   "value": 3.7,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "BLS Economics Daily: 'Over the year ending November 2026, consumer prices increased 3.7 percent.' (CPI all items, not seasonally adjusted); CPI release: All items 12-month change Nov 2026 3.7",
+   "fetched_at": "2026-12-20T21:44:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "$20 of postage a year ago",
+   "type": "HYPOTHETICAL",
+   "value": 20.0,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [],
+   "formula": "",
+   "assumptions": "Hypothetical $20 of postage a year ago, moving with the index"
+  },
+  {
+   "id": "c4",
+   "text": "$2.66 more",
+   "type": "DERIVED",
+   "value": 2.66,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "c3"
+   ],
+   "formula": "wallet.pct_of(20,13.3) = 2.66",
+   "assumptions": ""
+  },
+  {
+   "id": "c5",
+   "text": "about $22.66 now",
+   "type": "DERIVED",
+   "value": 22.66,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c3",
+    "c4"
+   ],
+   "formula": "20 + 2.66 = 22.66",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "1d84735a61ad994ba784db00992c332eefedc6764b53b3bac325d1b8189d094c"
+}

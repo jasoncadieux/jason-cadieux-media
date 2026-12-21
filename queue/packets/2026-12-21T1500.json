@@ -1,0 +1,184 @@
+{
+ "slot_id": "2026-12-21T15:00",
+ "platform": "facebook",
+ "tag": "EXPLAINER",
+ "headline": "Pay rose less than prices over the past year",
+ "big": "3.0% vs 3.7%",
+ "label": "Average hourly pay vs consumer prices, 12 months to Nov 2026",
+ "chips": [
+  "$1,000 a week: +$30 raise",
+  "Prices: +$37",
+  "Gap: $7 a week"
+ ],
+ "meaning": "On a hypothetical $1,000 a week, a 3.0% raise is $30 and 3.7% would be $37, a $7 weekly gap.",
+ "note": "Two different measures. Hypothetical $1,000 a week; your own pay and prices will differ.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026",
+ "caption": "Pay rose less than prices over the past year. The Bureau of Labor Statistics says average hourly earnings on private payrolls are up 3.0% from a year ago, while consumer prices are up 3.7%. Here's the math on a hypothetical $1,000 a week: a 3.0% raise is $30, but 3.7% would be $37, so that's $7 a week short, or $364 over 52 weeks. These are two different measures, so your own pay and your own prices may look different.\n\nSource: U.S. Bureau of Labor Statistics, Employment Situation and CPI, Nov 2026.",
+ "first_comment": "Sources: https://www.bls.gov/news.release/empsit.nr0.htm and https://www.bls.gov/news.release/cpi.nr0.htm",
+ "originality_element": "average hourly pay growth vs CPI side by side, with a $1,000 a week example",
+ "recompute": [
+  {
+   "fn": "pct_of",
+   "args": [
+    1000,
+    3.0
+   ],
+   "expect": 30.0
+  },
+  {
+   "fn": "pct_of",
+   "args": [
+    1000,
+    3.7
+   ],
+   "expect": 37.0
+  }
+ ],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "c4": "PASS",
+  "c5": "PASS",
+  "c6": "PASS",
+  "c7": "PASS"
+ },
+ "id": "2026-12-21T1500",
+ "image": "queue/packets/2026-12-21T1500.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "Pay rose less than prices over the past year 3.0% vs 3.7% Average hourly pay vs consumer prices, 12 months to Nov 2026 On a hypothetical $1,000 a week, a 3.0% raise is $30 and 3.7% would be $37, a $7 weekly gap.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "average hourly earnings, private payrolls, +3.0% over 12 months",
+   "type": "SOURCED",
+   "value": 3.0,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.empsit.news_release",
+   "evidence": "Employment Situation, Nov 2026: 'Over the past 12 months, average hourly earnings have increased by 3.0 percent.' | average hourly earnings of all employees on private nonfarm payrolls rose 8 cents, or 0.2 percent, to $38.10",
+   "fetched_at": "2026-12-20T19:57:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "consumer prices (CPI all items) +3.7% over 12 months",
+   "type": "SOURCED",
+   "value": 3.7,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "BLS Economics Daily: 'Over the year ending November 2026, consumer prices increased 3.7 percent.' (CPI all items, not seasonally adjusted); CPI release: All items 12-month change Nov 2026 3.7",
+   "fetched_at": "2026-12-20T21:44:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "$1,000 a week in pay",
+   "type": "HYPOTHETICAL",
+   "value": 1000.0,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [],
+   "formula": "",
+   "assumptions": "Hypothetical $1,000 weekly pay a year ago"
+  },
+  {
+   "id": "c4",
+   "text": "a 3.0% raise is $30",
+   "type": "DERIVED",
+   "value": 30.0,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "c3"
+   ],
+   "formula": "wallet.pct_of(1000,3.0) = 30.00",
+   "assumptions": ""
+  },
+  {
+   "id": "c5",
+   "text": "3.7% would be $37",
+   "type": "DERIVED",
+   "value": 37.0,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c2",
+    "c3"
+   ],
+   "formula": "wallet.pct_of(1000,3.7) = 37.00",
+   "assumptions": ""
+  },
+  {
+   "id": "c6",
+   "text": "$7 a week short",
+   "type": "DERIVED",
+   "value": 7.0,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c4",
+    "c5"
+   ],
+   "formula": "37 - 30 = 7",
+   "assumptions": ""
+  },
+  {
+   "id": "c7",
+   "text": "$364 over 52 weeks",
+   "type": "DERIVED",
+   "value": 364.0,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c6"
+   ],
+   "formula": "7 * 52 = 364",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "d4b648cac6bf98e293d2c73c8118b9a6186263468465701e7dface853cc73e52"
+}

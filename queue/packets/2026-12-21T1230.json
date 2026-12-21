@@ -1,0 +1,156 @@
+{
+ "slot_id": "2026-12-21T12:30",
+ "platform": "facebook",
+ "tag": "HOUSING",
+ "headline": "Housekeeping supplies cost 3.8% more than a year ago",
+ "big": "+3.8%",
+ "label": "Housekeeping supplies prices, 12 months to Nov 2026",
+ "chips": [
+  "Window and floor coverings and other linens: -1.5%",
+  "$50 of supplies: about $51.90"
+ ],
+ "meaning": "On a hypothetical $50 a month of housekeeping supplies, 3.8% is $1.90 more a month.",
+ "note": "Hypothetical $50 a month. The index tracks average prices; your cart will differ.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "Keeping the house stocked costs a bit more. The Bureau of Labor Statistics has housekeeping supplies up 3.8% from a year ago, while window and floor coverings and other linens are down 1.5%. Here's the math on $50 a month of supplies: 3.8% is $1.90 more a month, or $22.80 over a year. Your own mix of products will be different.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+ "originality_element": "housekeeping supplies vs window and floor coverings, plus a $50 a month example",
+ "recompute": [
+  {
+   "fn": "pct_of",
+   "args": [
+    50,
+    3.8
+   ],
+   "expect": 1.9
+  }
+ ],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "c4": "PASS",
+  "c5": "PASS",
+  "c6": "PASS"
+ },
+ "id": "2026-12-21T1230",
+ "image": "queue/packets/2026-12-21T1230.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "Housekeeping supplies cost 3.8% more than a year ago +3.8% Housekeeping supplies prices, 12 months to Nov 2026 On a hypothetical $50 a month of housekeeping supplies, 3.8% is $1.90 more a month.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "housekeeping supplies +3.8% y/y",
+   "type": "SOURCED",
+   "value": 3.8,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), columns: relative importance Oct 2026 / unadjusted % change Nov 2025-Nov 2026 / unadjusted Oct-Nov / SA Aug-Sep, Sep-Oct, Oct-Nov: Housekeeping supplies 0.830 | 3.8 | 1.4 | -0.1 | 0.9 | 1.4",
+   "fetched_at": "2026-12-20T12:57:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "window and floor coverings and other linens -1.5% y/y",
+   "type": "SOURCED",
+   "value": -1.5,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), columns: relative importance Oct 2026 / unadjusted % change Nov 2025-Nov 2026 / unadjusted Oct-Nov / SA Aug-Sep, Sep-Oct, Oct-Nov: Window and floor coverings and other linens 0.223 | -1.5 | 0.1 | -2.4 | -0.1 | 1.3",
+   "fetched_at": "2026-12-20T12:57:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "$50 a month of housekeeping supplies",
+   "type": "HYPOTHETICAL",
+   "value": 50.0,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [],
+   "formula": "",
+   "assumptions": "Hypothetical $50 a month of supplies a year ago, moving with the index"
+  },
+  {
+   "id": "c4",
+   "text": "$1.90 more a month",
+   "type": "DERIVED",
+   "value": 1.9,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "c3"
+   ],
+   "formula": "wallet.pct_of(50,3.8) = 1.90",
+   "assumptions": ""
+  },
+  {
+   "id": "c5",
+   "text": "$22.80 over a year",
+   "type": "DERIVED",
+   "value": 22.8,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c4"
+   ],
+   "formula": "1.90 * 12 = 22.80",
+   "assumptions": ""
+  },
+  {
+   "id": "c6",
+   "text": "about $51.90 a month now",
+   "type": "DERIVED",
+   "value": 51.9,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c3",
+    "c4"
+   ],
+   "formula": "50 + 1.90 = 51.90",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "0cd57205d2ea054507388b3900fc53e838afa841f5ce19510a8bcb21b4ac08d5"
+}

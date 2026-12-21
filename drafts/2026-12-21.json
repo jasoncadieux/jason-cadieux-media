@@ -1,0 +1,622 @@
+{
+ "posts": [
+  {
+   "slot_id": "2026-12-21T07:30",
+   "platform": "facebook",
+   "tag": "HOUSING",
+   "headline": "About 59% of new homes for sale are in the South",
+   "big": "59%",
+   "label": "Share of new houses for sale in the South, end of Oct 2026",
+   "chips": [
+    "South: 278,000",
+    "West: 105,000",
+    "Midwest: 58,000",
+    "Northeast: 33,000"
+   ],
+   "meaning": "Of about 474,000 new houses for sale at the end of October, 278,000 were in the South.",
+   "note": "Not seasonally adjusted. Preliminary survey estimates; regional counts are rough.",
+   "source": "Source: U.S. Census Bureau / HUD, Nov 25, 2026",
+   "caption": "Most new homes waiting for a buyer are in the South. At the end of October, the Census Bureau and HUD counted about 474,000 new houses for sale. The South had 278,000 of them, roughly 59%. The West had 105,000, the Midwest 58,000 and the Northeast 33,000. These counts aren't seasonally adjusted and the regional numbers are survey estimates, so treat them as rough.\n\nSource: U.S. Census Bureau / HUD, New Residential Sales, Oct 2026.",
+   "first_comment": "Source: https://www.census.gov/construction/nrs/pdf/newressales.pdf",
+   "originality_element": "where new houses for sale are, by region, as a share of the total",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "about 474,000 new houses for sale, end of Oct 2026",
+     "type": "SOURCED",
+     "value": 474000,
+     "unit": "houses",
+     "period": "Oct 2026",
+     "source_id": "census.new_res_sales",
+     "evidence": "Table 1b - Not seasonally adjusted, October 2026 (p), For sale at end of period (thousands): United States 474, Northeast 33, Midwest 58, South 278, West 105",
+     "fetched_at": "2026-12-21T10:47:00+00:00",
+     "status": "preliminary"
+    },
+    {
+     "id": "c2",
+     "text": "278,000 new houses for sale in the South",
+     "type": "SOURCED",
+     "value": 278000,
+     "unit": "houses",
+     "period": "Oct 2026",
+     "source_id": "census.new_res_sales",
+     "evidence": "Table 1b - Not seasonally adjusted, October 2026 (p), For sale at end of period (thousands): United States 474, Northeast 33, Midwest 58, South 278, West 105",
+     "fetched_at": "2026-12-21T10:47:00+00:00",
+     "status": "preliminary"
+    },
+    {
+     "id": "c3",
+     "text": "105,000 new houses for sale in the West",
+     "type": "SOURCED",
+     "value": 105000,
+     "unit": "houses",
+     "period": "Oct 2026",
+     "source_id": "census.new_res_sales",
+     "evidence": "Table 1b - Not seasonally adjusted, October 2026 (p), For sale at end of period (thousands): United States 474, Northeast 33, Midwest 58, South 278, West 105",
+     "fetched_at": "2026-12-21T10:47:00+00:00",
+     "status": "preliminary"
+    },
+    {
+     "id": "c4",
+     "text": "58,000 new houses for sale in the Midwest",
+     "type": "SOURCED",
+     "value": 58000,
+     "unit": "houses",
+     "period": "Oct 2026",
+     "source_id": "census.new_res_sales",
+     "evidence": "Table 1b - Not seasonally adjusted, October 2026 (p), For sale at end of period (thousands): United States 474, Northeast 33, Midwest 58, South 278, West 105",
+     "fetched_at": "2026-12-21T10:47:00+00:00",
+     "status": "preliminary"
+    },
+    {
+     "id": "c5",
+     "text": "33,000 new houses for sale in the Northeast",
+     "type": "SOURCED",
+     "value": 33000,
+     "unit": "houses",
+     "period": "Oct 2026",
+     "source_id": "census.new_res_sales",
+     "evidence": "Table 1b - Not seasonally adjusted, October 2026 (p), For sale at end of period (thousands): United States 474, Northeast 33, Midwest 58, South 278, West 105",
+     "fetched_at": "2026-12-21T10:47:00+00:00",
+     "status": "preliminary"
+    },
+    {
+     "id": "c6",
+     "text": "roughly 59% in the South",
+     "type": "DERIVED",
+     "value": 58.65,
+     "inputs": [
+      "c1",
+      "c2"
+     ],
+     "formula": "278,000 / 474,000 = 0.5865 -> about 59%"
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS",
+    "c5": "PASS",
+    "c6": "PASS"
+   }
+  },
+  {
+   "slot_id": "2026-12-21T10:00",
+   "platform": "facebook",
+   "tag": "MONEY",
+   "headline": "Postage costs 13.3% more than a year ago",
+   "big": "+13.3%",
+   "label": "Postage prices, 12 months to Nov 2026",
+   "chips": [
+    "$20 of postage: about $22.66"
+   ],
+   "meaning": "On a hypothetical $20 of postage a year ago, 13.3% is $2.66 more.",
+   "note": "Hypothetical $20. The index tracks average prices; what you pay depends on what you mail.",
+   "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+   "caption": "Postage is up 13.3% from a year ago, according to the Bureau of Labor Statistics. For comparison, prices overall are up 3.7%. In dollars, $20 of postage a year ago would be about $22.66 now if it moved with the index, which is $2.66 more. What you actually pay depends on what you mail.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+   "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+   "originality_element": "postage vs overall price change, plus a $20 example",
+   "recompute": [
+    {
+     "fn": "pct_of",
+     "args": [
+      20,
+      13.3
+     ],
+     "expect": 2.66
+    }
+   ],
+   "claims": [
+    {
+     "id": "c1",
+     "text": "postage +13.3% y/y",
+     "type": "SOURCED",
+     "value": 13.3,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), columns: relative importance Oct 2026 / unadjusted % change Nov 2025-Nov 2026 / unadjusted Oct-Nov / SA Aug-Sep, Sep-Oct, Oct-Nov: Postage 0.064 | 13.3 | 0.0 | 0.5 | 1.7 | 0.5",
+     "fetched_at": "2026-12-20T12:57:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "all items +3.7% y/y",
+     "type": "SOURCED",
+     "value": 3.7,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "BLS Economics Daily: 'Over the year ending November 2026, consumer prices increased 3.7 percent.' (CPI all items, not seasonally adjusted); CPI release: All items 12-month change Nov 2026 3.7",
+     "fetched_at": "2026-12-20T21:44:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "$20 of postage a year ago",
+     "type": "HYPOTHETICAL",
+     "value": 20.0,
+     "unit": "USD",
+     "assumptions": "Hypothetical $20 of postage a year ago, moving with the index"
+    },
+    {
+     "id": "c4",
+     "text": "$2.66 more",
+     "type": "DERIVED",
+     "value": 2.66,
+     "inputs": [
+      "c1",
+      "c3"
+     ],
+     "formula": "wallet.pct_of(20,13.3) = 2.66"
+    },
+    {
+     "id": "c5",
+     "text": "about $22.66 now",
+     "type": "DERIVED",
+     "value": 22.66,
+     "inputs": [
+      "c3",
+      "c4"
+     ],
+     "formula": "20 + 2.66 = 22.66"
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS",
+    "c5": "PASS"
+   }
+  },
+  {
+   "slot_id": "2026-12-21T12:30",
+   "platform": "facebook",
+   "tag": "HOUSING",
+   "headline": "Housekeeping supplies cost 3.8% more than a year ago",
+   "big": "+3.8%",
+   "label": "Housekeeping supplies prices, 12 months to Nov 2026",
+   "chips": [
+    "Window and floor coverings and other linens: -1.5%",
+    "$50 of supplies: about $51.90"
+   ],
+   "meaning": "On a hypothetical $50 a month of housekeeping supplies, 3.8% is $1.90 more a month.",
+   "note": "Hypothetical $50 a month. The index tracks average prices; your cart will differ.",
+   "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+   "caption": "Keeping the house stocked costs a bit more. The Bureau of Labor Statistics has housekeeping supplies up 3.8% from a year ago, while window and floor coverings and other linens are down 1.5%. Here's the math on $50 a month of supplies: 3.8% is $1.90 more a month, or $22.80 over a year. Your own mix of products will be different.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+   "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+   "originality_element": "housekeeping supplies vs window and floor coverings, plus a $50 a month example",
+   "recompute": [
+    {
+     "fn": "pct_of",
+     "args": [
+      50,
+      3.8
+     ],
+     "expect": 1.9
+    }
+   ],
+   "claims": [
+    {
+     "id": "c1",
+     "text": "housekeeping supplies +3.8% y/y",
+     "type": "SOURCED",
+     "value": 3.8,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), columns: relative importance Oct 2026 / unadjusted % change Nov 2025-Nov 2026 / unadjusted Oct-Nov / SA Aug-Sep, Sep-Oct, Oct-Nov: Housekeeping supplies 0.830 | 3.8 | 1.4 | -0.1 | 0.9 | 1.4",
+     "fetched_at": "2026-12-20T12:57:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "window and floor coverings and other linens -1.5% y/y",
+     "type": "SOURCED",
+     "value": -1.5,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), columns: relative importance Oct 2026 / unadjusted % change Nov 2025-Nov 2026 / unadjusted Oct-Nov / SA Aug-Sep, Sep-Oct, Oct-Nov: Window and floor coverings and other linens 0.223 | -1.5 | 0.1 | -2.4 | -0.1 | 1.3",
+     "fetched_at": "2026-12-20T12:57:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "$50 a month of housekeeping supplies",
+     "type": "HYPOTHETICAL",
+     "value": 50.0,
+     "unit": "USD",
+     "assumptions": "Hypothetical $50 a month of supplies a year ago, moving with the index"
+    },
+    {
+     "id": "c4",
+     "text": "$1.90 more a month",
+     "type": "DERIVED",
+     "value": 1.9,
+     "inputs": [
+      "c1",
+      "c3"
+     ],
+     "formula": "wallet.pct_of(50,3.8) = 1.90"
+    },
+    {
+     "id": "c5",
+     "text": "$22.80 over a year",
+     "type": "DERIVED",
+     "value": 22.8,
+     "inputs": [
+      "c4"
+     ],
+     "formula": "1.90 * 12 = 22.80"
+    },
+    {
+     "id": "c6",
+     "text": "about $51.90 a month now",
+     "type": "DERIVED",
+     "value": 51.9,
+     "inputs": [
+      "c3",
+      "c4"
+     ],
+     "formula": "50 + 1.90 = 51.90"
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS",
+    "c5": "PASS",
+    "c6": "PASS"
+   }
+  },
+  {
+   "slot_id": "2026-12-21T15:00",
+   "platform": "facebook",
+   "tag": "EXPLAINER",
+   "headline": "Pay rose less than prices over the past year",
+   "big": "3.0% vs 3.7%",
+   "label": "Average hourly pay vs consumer prices, 12 months to Nov 2026",
+   "chips": [
+    "$1,000 a week: +$30 raise",
+    "Prices: +$37",
+    "Gap: $7 a week"
+   ],
+   "meaning": "On a hypothetical $1,000 a week, a 3.0% raise is $30 and 3.7% would be $37, a $7 weekly gap.",
+   "note": "Two different measures. Hypothetical $1,000 a week; your own pay and prices will differ.",
+   "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026",
+   "caption": "Pay rose less than prices over the past year. The Bureau of Labor Statistics says average hourly earnings on private payrolls are up 3.0% from a year ago, while consumer prices are up 3.7%. Here's the math on a hypothetical $1,000 a week: a 3.0% raise is $30, but 3.7% would be $37, so that's $7 a week short, or $364 over 52 weeks. These are two different measures, so your own pay and your own prices may look different.\n\nSource: U.S. Bureau of Labor Statistics, Employment Situation and CPI, Nov 2026.",
+   "first_comment": "Sources: https://www.bls.gov/news.release/empsit.nr0.htm and https://www.bls.gov/news.release/cpi.nr0.htm",
+   "originality_element": "average hourly pay growth vs CPI side by side, with a $1,000 a week example",
+   "recompute": [
+    {
+     "fn": "pct_of",
+     "args": [
+      1000,
+      3.0
+     ],
+     "expect": 30.0
+    },
+    {
+     "fn": "pct_of",
+     "args": [
+      1000,
+      3.7
+     ],
+     "expect": 37.0
+    }
+   ],
+   "claims": [
+    {
+     "id": "c1",
+     "text": "average hourly earnings, private payrolls, +3.0% over 12 months",
+     "type": "SOURCED",
+     "value": 3.0,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.empsit.news_release",
+     "evidence": "Employment Situation, Nov 2026: 'Over the past 12 months, average hourly earnings have increased by 3.0 percent.' | average hourly earnings of all employees on private nonfarm payrolls rose 8 cents, or 0.2 percent, to $38.10",
+     "fetched_at": "2026-12-20T19:57:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "consumer prices (CPI all items) +3.7% over 12 months",
+     "type": "SOURCED",
+     "value": 3.7,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "BLS Economics Daily: 'Over the year ending November 2026, consumer prices increased 3.7 percent.' (CPI all items, not seasonally adjusted); CPI release: All items 12-month change Nov 2026 3.7",
+     "fetched_at": "2026-12-20T21:44:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "$1,000 a week in pay",
+     "type": "HYPOTHETICAL",
+     "value": 1000.0,
+     "unit": "USD",
+     "assumptions": "Hypothetical $1,000 weekly pay a year ago"
+    },
+    {
+     "id": "c4",
+     "text": "a 3.0% raise is $30",
+     "type": "DERIVED",
+     "value": 30.0,
+     "inputs": [
+      "c1",
+      "c3"
+     ],
+     "formula": "wallet.pct_of(1000,3.0) = 30.00"
+    },
+    {
+     "id": "c5",
+     "text": "3.7% would be $37",
+     "type": "DERIVED",
+     "value": 37.0,
+     "inputs": [
+      "c2",
+      "c3"
+     ],
+     "formula": "wallet.pct_of(1000,3.7) = 37.00"
+    },
+    {
+     "id": "c6",
+     "text": "$7 a week short",
+     "type": "DERIVED",
+     "value": 7.0,
+     "inputs": [
+      "c4",
+      "c5"
+     ],
+     "formula": "37 - 30 = 7"
+    },
+    {
+     "id": "c7",
+     "text": "$364 over 52 weeks",
+     "type": "DERIVED",
+     "value": 364.0,
+     "inputs": [
+      "c6"
+     ],
+     "formula": "7 * 52 = 364"
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS",
+    "c5": "PASS",
+    "c6": "PASS",
+    "c7": "PASS"
+   }
+  },
+  {
+   "slot_id": "2026-12-21T17:30",
+   "platform": "facebook",
+   "tag": "MONEY",
+   "headline": "The IRS lists two extra deductions for people 65 and older",
+   "big": "$6,000",
+   "label": "Enhanced deduction for seniors, up to, per eligible person, tax year 2026",
+   "bars": [
+    [
+     "Extra standard deduction",
+     2050
+    ],
+    [
+     "Senior deduction (up to)",
+     6000
+    ]
+   ],
+   "bar_fmt": "money_plain",
+   "meaning": "The extra standard deduction is $2,050 if unmarried. The IRS says you may be able to get both.",
+   "note": "Tax year 2026 returns. Income limits apply to the senior deduction.",
+   "source": "Source: IRS, Tax Tip 2026-89, Dec. 15, 2026",
+   "chart_source": "irs.newsroom",
+   "caption": "The IRS lists two extra deductions for people 65 and older. For tax year 2026, an enhanced deduction for seniors is up to an additional $6,000 per eligible person, whether you itemize or take the standard deduction. It starts to phase out when modified adjusted gross income goes over $75,000, or $150,000 for joint filers. Separately, people who take the standard deduction get an extra $2,050 if unmarried, or $1,650 for each eligible spouse filing jointly. To count as 65 for 2026, you must have been born before Jan. 2, 1962.\n\nSource: IRS, Tax Tip 2026-89, Dec. 15, 2026.",
+   "first_comment": "Source: https://www.irs.gov/newsroom/what-to-know-about-taxes-when-turning-65",
+   "originality_element": "the two age-65 deductions for tax year 2026 side by side in a chart",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "enhanced deduction for seniors up to $6,000 per eligible individual",
+     "type": "SOURCED",
+     "value": 6000,
+     "unit": "USD",
+     "period": "tax year 2026",
+     "source_id": "irs.newsroom",
+     "evidence": "IRS Tax Tip 2026-89 (Dec. 15, 2026): 'The deduction is up to an additional $6,000 per eligible individual' | 'The deduction begins to phase out for taxpayers with modified adjusted gross income over $75,000, or $150,000 for joint filers.' | 'It is available whether you itemize or take the standard deduction' | Additional standard deduction 2026: '$2,050 for unmarried taxpayers who aren't qualifying surviving spouses.' '$1,650 for each eligible spouse filing jointly' | 'For tax year 2026, taxpayers must be born before January 2, 1962, to be considered age 65.'",
+     "fetched_at": "2026-12-21T04:15:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "phase-out begins above $75,000 MAGI, $150,000 for joint filers",
+     "type": "SOURCED",
+     "value": 75000,
+     "unit": "USD",
+     "period": "tax year 2026",
+     "source_id": "irs.newsroom",
+     "evidence": "IRS Tax Tip 2026-89 (Dec. 15, 2026): 'The deduction is up to an additional $6,000 per eligible individual' | 'The deduction begins to phase out for taxpayers with modified adjusted gross income over $75,000, or $150,000 for joint filers.' | 'It is available whether you itemize or take the standard deduction' | Additional standard deduction 2026: '$2,050 for unmarried taxpayers who aren't qualifying surviving spouses.' '$1,650 for each eligible spouse filing jointly' | 'For tax year 2026, taxpayers must be born before January 2, 1962, to be considered age 65.'",
+     "fetched_at": "2026-12-21T04:15:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "extra standard deduction $2,050 for unmarried taxpayers",
+     "type": "SOURCED",
+     "value": 2050,
+     "unit": "USD",
+     "period": "tax year 2026",
+     "source_id": "irs.newsroom",
+     "evidence": "IRS Tax Tip 2026-89 (Dec. 15, 2026): 'The deduction is up to an additional $6,000 per eligible individual' | 'The deduction begins to phase out for taxpayers with modified adjusted gross income over $75,000, or $150,000 for joint filers.' | 'It is available whether you itemize or take the standard deduction' | Additional standard deduction 2026: '$2,050 for unmarried taxpayers who aren't qualifying surviving spouses.' '$1,650 for each eligible spouse filing jointly' | 'For tax year 2026, taxpayers must be born before January 2, 1962, to be considered age 65.'",
+     "fetched_at": "2026-12-21T04:15:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c4",
+     "text": "extra standard deduction $1,650 for each eligible spouse filing jointly",
+     "type": "SOURCED",
+     "value": 1650,
+     "unit": "USD",
+     "period": "tax year 2026",
+     "source_id": "irs.newsroom",
+     "evidence": "IRS Tax Tip 2026-89 (Dec. 15, 2026): 'The deduction is up to an additional $6,000 per eligible individual' | 'The deduction begins to phase out for taxpayers with modified adjusted gross income over $75,000, or $150,000 for joint filers.' | 'It is available whether you itemize or take the standard deduction' | Additional standard deduction 2026: '$2,050 for unmarried taxpayers who aren't qualifying surviving spouses.' '$1,650 for each eligible spouse filing jointly' | 'For tax year 2026, taxpayers must be born before January 2, 1962, to be considered age 65.'",
+     "fetched_at": "2026-12-21T04:15:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c5",
+     "text": "must be born before Jan. 2, 1962 to count as 65 for 2026",
+     "type": "SOURCED",
+     "value": 1962,
+     "unit": "year",
+     "period": "tax year 2026",
+     "source_id": "irs.newsroom",
+     "evidence": "IRS Tax Tip 2026-89 (Dec. 15, 2026): 'The deduction is up to an additional $6,000 per eligible individual' | 'The deduction begins to phase out for taxpayers with modified adjusted gross income over $75,000, or $150,000 for joint filers.' | 'It is available whether you itemize or take the standard deduction' | Additional standard deduction 2026: '$2,050 for unmarried taxpayers who aren't qualifying surviving spouses.' '$1,650 for each eligible spouse filing jointly' | 'For tax year 2026, taxpayers must be born before January 2, 1962, to be considered age 65.'",
+     "fetched_at": "2026-12-21T04:15:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c6",
+     "text": "senior deduction available whether you itemize or take the standard deduction",
+     "type": "SOURCED",
+     "value": 1,
+     "unit": "flag",
+     "period": "tax year 2026",
+     "source_id": "irs.newsroom",
+     "evidence": "IRS Tax Tip 2026-89 (Dec. 15, 2026): 'The deduction is up to an additional $6,000 per eligible individual' | 'The deduction begins to phase out for taxpayers with modified adjusted gross income over $75,000, or $150,000 for joint filers.' | 'It is available whether you itemize or take the standard deduction' | Additional standard deduction 2026: '$2,050 for unmarried taxpayers who aren't qualifying surviving spouses.' '$1,650 for each eligible spouse filing jointly' | 'For tax year 2026, taxpayers must be born before January 2, 1962, to be considered age 65.'",
+     "fetched_at": "2026-12-21T04:15:00+00:00",
+     "status": "final"
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS",
+    "c5": "PASS",
+    "c6": "PASS"
+   }
+  },
+  {
+   "slot_id": "2026-12-21T20:00",
+   "platform": "facebook",
+   "tag": "MONEY",
+   "headline": "Fewer people are out of work than a year ago",
+   "big": "4.0%",
+   "label": "U.S. unemployment rate, Nov 2026",
+   "chips": [
+    "A year earlier: 4.5%",
+    "Unemployed: 6.9 million (7.8 million a year ago)",
+    "Payrolls: -6,000"
+   ],
+   "meaning": "The rate is lower than a year ago, but payrolls were essentially flat in November.",
+   "note": "Payroll change is described by BLS as essentially unchanged.",
+   "source": "Source: U.S. Bureau of Labor Statistics, Employment Situation, Nov 2026",
+   "caption": "Fewer people are out of work than a year ago. The Bureau of Labor Statistics puts the unemployment rate at 4.0% in November, down from 4.5% a year earlier. That's 6.9 million unemployed people, compared with 7.8 million then. Hiring was flat, though: total payroll employment changed by -6,000 in November, which BLS calls essentially unchanged.\n\nSource: U.S. Bureau of Labor Statistics, Employment Situation, Nov 2026.",
+   "first_comment": "Source: https://www.bls.gov/news.release/empsit.nr0.htm",
+   "originality_element": "unemployment now vs a year earlier in rate and headcount, next to flat November payrolls",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "unemployment rate 4.0% in Nov 2026",
+     "type": "SOURCED",
+     "value": 4.0,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.empsit.news_release",
+     "evidence": "Employment Situation, Nov 2026: 'Both the unemployment rate, at 4.0 percent, and the number of unemployed people, at 6.9 million, changed little in November. These measures are lower than a year earlier, when the jobless rate was 4.5 percent and the number of unemployed people was 7.8 million.' | 'Total nonfarm payroll employment was essentially unchanged in November (-6,000)'",
+     "fetched_at": "2026-12-20T19:57:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "unemployment rate 4.5% a year earlier",
+     "type": "SOURCED",
+     "value": 4.5,
+     "unit": "%",
+     "period": "Nov 2025",
+     "source_id": "bls.empsit.news_release",
+     "evidence": "Employment Situation, Nov 2026: 'Both the unemployment rate, at 4.0 percent, and the number of unemployed people, at 6.9 million, changed little in November. These measures are lower than a year earlier, when the jobless rate was 4.5 percent and the number of unemployed people was 7.8 million.' | 'Total nonfarm payroll employment was essentially unchanged in November (-6,000)'",
+     "fetched_at": "2026-12-20T19:57:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "6.9 million unemployed in Nov 2026",
+     "type": "SOURCED",
+     "value": 6.9,
+     "unit": "million people",
+     "period": "Nov 2026",
+     "source_id": "bls.empsit.news_release",
+     "evidence": "Employment Situation, Nov 2026: 'Both the unemployment rate, at 4.0 percent, and the number of unemployed people, at 6.9 million, changed little in November. These measures are lower than a year earlier, when the jobless rate was 4.5 percent and the number of unemployed people was 7.8 million.' | 'Total nonfarm payroll employment was essentially unchanged in November (-6,000)'",
+     "fetched_at": "2026-12-20T19:57:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c4",
+     "text": "7.8 million unemployed a year earlier",
+     "type": "SOURCED",
+     "value": 7.8,
+     "unit": "million people",
+     "period": "Nov 2025",
+     "source_id": "bls.empsit.news_release",
+     "evidence": "Employment Situation, Nov 2026: 'Both the unemployment rate, at 4.0 percent, and the number of unemployed people, at 6.9 million, changed little in November. These measures are lower than a year earlier, when the jobless rate was 4.5 percent and the number of unemployed people was 7.8 million.' | 'Total nonfarm payroll employment was essentially unchanged in November (-6,000)'",
+     "fetched_at": "2026-12-20T19:57:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c5",
+     "text": "total nonfarm payroll employment -6,000 in Nov, essentially unchanged",
+     "type": "SOURCED",
+     "value": -6000,
+     "unit": "jobs",
+     "period": "Nov 2026",
+     "source_id": "bls.empsit.news_release",
+     "evidence": "Employment Situation, Nov 2026: 'Both the unemployment rate, at 4.0 percent, and the number of unemployed people, at 6.9 million, changed little in November. These measures are lower than a year earlier, when the jobless rate was 4.5 percent and the number of unemployed people was 7.8 million.' | 'Total nonfarm payroll employment was essentially unchanged in November (-6,000)'",
+     "fetched_at": "2026-12-20T19:57:00+00:00",
+     "status": "final"
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS",
+    "c5": "PASS"
+   }
+  }
+ ]
+}
