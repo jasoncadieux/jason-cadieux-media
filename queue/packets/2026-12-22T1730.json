@@ -1,0 +1,154 @@
+{
+ "slot_id": "2026-12-22T17:30",
+ "platform": "facebook",
+ "tag": "MONEY",
+ "headline": "Tickets cost more than a year ago",
+ "big": "+7.3%",
+ "label": "Admission prices, 12 months to Nov 2026",
+ "chips": [
+  "Movies, theaters, concerts: +3.3%",
+  "All prices: +3.7%"
+ ],
+ "meaning": "On a hypothetical $50 of tickets a year ago, 7.3% is $3.65 more.",
+ "note": "National average of many kinds of admissions. Hypothetical $50; your tickets may differ.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "Tickets cost more than they did a year ago.\n\nThe Bureau of Labor Statistics has admissions up 7.3%, about double the 3.7% rise in prices overall. Movies, theaters and concerts went up less, 3.3%. On a hypothetical $50 of tickets a year ago, 7.3% comes to $3.65 more. The show you pick could be well above or below that.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+ "originality_element": "all admissions vs the movies, theaters and concerts line vs all prices",
+ "recompute": [
+  {
+   "fn": "pct_of",
+   "args": [
+    50,
+    7.3
+   ],
+   "expect": 3.65
+  }
+ ],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "c4": "PASS",
+  "c5": "PASS",
+  "c6": "PASS"
+ },
+ "id": "2026-12-22T1730",
+ "image": "queue/packets/2026-12-22T1730.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "Tickets cost more than a year ago +7.3% Admission prices, 12 months to Nov 2026 On a hypothetical $50 of tickets a year ago, 7.3% is $3.65 more.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "admissions +7.3% y/y",
+   "type": "SOURCED",
+   "value": 7.3,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Admissions 0.689 | 7.3 | 1.5 | 0.7 | 1.2 | 1.5",
+   "fetched_at": "2026-12-22T04:24:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "movies, theaters, concerts +3.3% y/y",
+   "type": "SOURCED",
+   "value": 3.3,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Admission to movies, theaters, and concerts - | 3.3 | 2.4 | -0.8 | 0.4 | 2.4",
+   "fetched_at": "2026-12-22T04:24:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "all items +3.7% y/y",
+   "type": "SOURCED",
+   "value": 3.7,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: All items 100.000 | 3.7 | -0.4 | 0.6 | 0.4 | -0.1",
+   "fetched_at": "2026-12-21T13:10:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c4",
+   "text": "about double",
+   "type": "DERIVED",
+   "value": 2.0,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "c3"
+   ],
+   "formula": "7.3 / 3.7 = 1.97",
+   "assumptions": ""
+  },
+  {
+   "id": "c5",
+   "text": "$50 of tickets a year ago",
+   "type": "HYPOTHETICAL",
+   "value": 50.0,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [],
+   "formula": "",
+   "assumptions": "Hypothetical $50 of tickets"
+  },
+  {
+   "id": "c6",
+   "text": "$3.65 more",
+   "type": "DERIVED",
+   "value": 3.65,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "c5"
+   ],
+   "formula": "wallet.pct_of(50,7.3) = 3.65",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "3c3aeafd0a77e642711de7d38c545e1eb2a8f8930e69bbbcf7df9e4d54eca918"
+}

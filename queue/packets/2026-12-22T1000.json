@@ -1,0 +1,138 @@
+{
+ "slot_id": "2026-12-22T10:00",
+ "platform": "facebook",
+ "tag": "MONEY",
+ "headline": "Gas got cheaper in November but is still up",
+ "big": "-8.6%",
+ "label": "Gasoline prices, October to November 2026 (seasonally adjusted)",
+ "chips": [
+  "From a year ago: +22.2%",
+  "$40 a year ago: about $48.88"
+ ],
+ "meaning": "If you're driving over the holidays, gas was still well above last year's level in November.",
+ "note": "November data, national average. Hypothetical $40 fill; today's pump price may differ.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "Gas got cheaper in November. It's still up from last year.\n\nThe Bureau of Labor Statistics says gasoline prices fell 8.6% in November (seasonally adjusted), but they're up 22.2% from a year earlier. If you're driving to see family this week: a fill that cost $40 a year ago would be about $48.88 at that rate. These are November numbers, so the price at your pump today may be different.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+ "originality_element": "November drop next to the year-over-year rise, framed for holiday driving with a $40 fill",
+ "recompute": [
+  {
+   "fn": "pct_of",
+   "args": [
+    40,
+    22.2
+   ],
+   "expect": 8.88
+  }
+ ],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "c4": "PASS",
+  "c5": "PASS"
+ },
+ "id": "2026-12-22T1000",
+ "image": "queue/packets/2026-12-22T1000.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "Gas got cheaper in November but is still up -8.6% Gasoline prices, October to November 2026 (seasonally adjusted) If you're driving over the holidays, gas was still well above last year's level in November.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "gasoline -8.6% in November, SA",
+   "type": "SOURCED",
+   "value": -8.6,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Gasoline (all types) 4.045 | 22.2 | -11.3 | 9.1 | 1.0 | -8.6",
+   "fetched_at": "2026-12-22T04:24:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "gasoline +22.2% y/y",
+   "type": "SOURCED",
+   "value": 22.2,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Gasoline (all types) 4.045 | 22.2 | -11.3 | 9.1 | 1.0 | -8.6",
+   "fetched_at": "2026-12-22T04:24:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "a $40 fill a year ago",
+   "type": "HYPOTHETICAL",
+   "value": 40.0,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [],
+   "formula": "",
+   "assumptions": "Hypothetical $40 fill, moving with the index"
+  },
+  {
+   "id": "c4",
+   "text": "$8.88 more",
+   "type": "DERIVED",
+   "value": 8.88,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c2",
+    "c3"
+   ],
+   "formula": "wallet.pct_of(40,22.2) = 8.88",
+   "assumptions": ""
+  },
+  {
+   "id": "c5",
+   "text": "about $48.88",
+   "type": "DERIVED",
+   "value": 48.88,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c3",
+    "c4"
+   ],
+   "formula": "40 + 8.88 = 48.88",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "622080efd11a08a44b87881de1cba03f294326ce9fce7c171948bcb38ab60506"
+}

@@ -1,0 +1,162 @@
+{
+ "slot_id": "2026-12-22T15:00",
+ "platform": "facebook",
+ "tag": "EXPLAINER",
+ "headline": "Sit-down meals rose more than counter service",
+ "big": "4.2% vs 3.6%",
+ "label": "Full service vs limited service meals, 12 months to Nov 2026",
+ "chips": [
+  "$100 dinner: about $104.20",
+  "$12 lunch: about $12.43"
+ ],
+ "meaning": "On a hypothetical $100 dinner a year ago, 4.2% is $4.20 more today.",
+ "note": "Hypothetical bills. The index tracks average prices; your restaurant may differ.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "Sit-down meals went up a bit more than counter service.\n\nThe Bureau of Labor Statistics has full service meals up 4.2% from a year ago and limited service meals, like counter service, up 3.6%. Here's the math: a $100 dinner out a year ago would be about $104.20 now, and a $12 counter lunch would be about $12.43. Your own bill depends on where you go.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+ "originality_element": "full service vs limited service price growth, worked on a $100 dinner and a $12 lunch",
+ "recompute": [
+  {
+   "fn": "pct_of",
+   "args": [
+    100,
+    4.2
+   ],
+   "expect": 4.2
+  },
+  {
+   "fn": "pct_of",
+   "args": [
+    12,
+    3.6
+   ],
+   "expect": 0.43
+  }
+ ],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "c4": "PASS",
+  "c5": "PASS",
+  "c6": "PASS"
+ },
+ "id": "2026-12-22T1500",
+ "image": "queue/packets/2026-12-22T1500.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "Sit-down meals rose more than counter service 4.2% vs 3.6% Full service vs limited service meals, 12 months to Nov 2026 On a hypothetical $100 dinner a year ago, 4.2% is $4.20 more today.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "full service meals +4.2% y/y",
+   "type": "SOURCED",
+   "value": 4.2,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Full service meals and snacks 2.358 | 4.2 | 0.3 | 0.3 | 0.7 | 0.3",
+   "fetched_at": "2026-12-22T04:24:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "limited service meals +3.6% y/y",
+   "type": "SOURCED",
+   "value": 3.6,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Limited service meals and snacks 2.644 | 3.6 | 0.3 | 0.2 | 0.4 | 0.3",
+   "fetched_at": "2026-12-22T04:24:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "$100 dinner a year ago",
+   "type": "HYPOTHETICAL",
+   "value": 100.0,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [],
+   "formula": "",
+   "assumptions": "Hypothetical $100 full service bill"
+  },
+  {
+   "id": "c4",
+   "text": "$12 lunch a year ago",
+   "type": "HYPOTHETICAL",
+   "value": 12.0,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [],
+   "formula": "",
+   "assumptions": "Hypothetical $12 limited service lunch"
+  },
+  {
+   "id": "c5",
+   "text": "about $104.20",
+   "type": "DERIVED",
+   "value": 104.2,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "c3"
+   ],
+   "formula": "100 + wallet.pct_of(100,4.2) = 104.20",
+   "assumptions": ""
+  },
+  {
+   "id": "c6",
+   "text": "about $12.43",
+   "type": "DERIVED",
+   "value": 12.43,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c2",
+    "c4"
+   ],
+   "formula": "12 + wallet.pct_of(12,3.6) = 12.43",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "9998ab461abb128b0e6d5ccff25857b9591af7114d8e38e9b2bf8969d8b90f85"
+}

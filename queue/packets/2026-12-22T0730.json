@@ -1,0 +1,135 @@
+{
+ "slot_id": "2026-12-22T07:30",
+ "platform": "facebook",
+ "tag": "HOUSING",
+ "headline": "Propane and firewood cost more than last year",
+ "big": "+10.5%",
+ "label": "Propane, kerosene and firewood prices, 12 months to Nov 2026",
+ "chips": [
+  "November alone: +4.0%",
+  "All prices: +3.7% in a year"
+ ],
+ "meaning": "On a hypothetical $400 propane fill a year ago, 10.5% works out to $42 more.",
+ "note": "National index; the November figure is seasonally adjusted. Hypothetical $400; local prices differ.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "Propane and firewood cost more than they did last year.\n\nThe Bureau of Labor Statistics index for propane, kerosene and firewood is up 10.5% from a year ago, and 4.0% in November alone (seasonally adjusted). Prices overall are up 3.7% over the year. On a hypothetical $400 propane fill a year ago, 10.5% works out to $42 more. Your local dealer's price could be quite different.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+ "originality_element": "heating fuel index for propane and firewood vs all prices, with a $400 fill example",
+ "recompute": [
+  {
+   "fn": "pct_of",
+   "args": [
+    400,
+    10.5
+   ],
+   "expect": 42.0
+  }
+ ],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "c4": "PASS",
+  "c5": "PASS"
+ },
+ "id": "2026-12-22T0730",
+ "image": "queue/packets/2026-12-22T0730.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "Propane and firewood cost more than last year +10.5% Propane, kerosene and firewood prices, 12 months to Nov 2026 On a hypothetical $400 propane fill a year ago, 10.5% works out to $42 more.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "propane, kerosene, firewood +10.5% y/y",
+   "type": "SOURCED",
+   "value": 10.5,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Propane, kerosene, and firewood 0.057 | 10.5 | 4.9 | 0.2 | 1.8 | 4.0",
+   "fetched_at": "2026-12-22T04:24:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "+4.0% in November, SA",
+   "type": "SOURCED",
+   "value": 4.0,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Propane, kerosene, and firewood 0.057 | 10.5 | 4.9 | 0.2 | 1.8 | 4.0",
+   "fetched_at": "2026-12-22T04:24:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "all items +3.7% y/y",
+   "type": "SOURCED",
+   "value": 3.7,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: All items 100.000 | 3.7 | -0.4 | 0.6 | 0.4 | -0.1",
+   "fetched_at": "2026-12-21T13:10:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c4",
+   "text": "$400 propane fill a year ago",
+   "type": "HYPOTHETICAL",
+   "value": 400.0,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [],
+   "formula": "",
+   "assumptions": "Hypothetical $400 fill, moving with the index"
+  },
+  {
+   "id": "c5",
+   "text": "$42 more",
+   "type": "DERIVED",
+   "value": 42.0,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "c4"
+   ],
+   "formula": "wallet.pct_of(400,10.5) = 42.00",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "01e00b280b6c8935f85d46e965bc1ef7c6e8a9f18d64598004900358cf93bf1f"
+}

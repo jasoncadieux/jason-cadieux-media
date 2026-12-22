@@ -1,0 +1,135 @@
+{
+ "slot_id": "2026-12-22T20:00",
+ "platform": "facebook",
+ "tag": "HOUSING",
+ "headline": "Home fix-up supplies cost a bit more",
+ "big": "+3.7%",
+ "label": "Tools, hardware and supplies prices, 12 months to Nov 2026",
+ "chips": [
+  "Outdoor equipment and supplies: +1.3%",
+  "All prices: +3.7%"
+ ],
+ "meaning": "On a hypothetical $200 hardware run a year ago, 3.7% is $7.40 more.",
+ "note": "National index. Hypothetical $200; what you buy and where will change the number.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "Home fix-up supplies cost a bit more than last year.\n\nThe Bureau of Labor Statistics has tools, hardware and supplies up 3.7% from a year ago, the same as prices overall. Outdoor equipment and supplies rose less, 1.3%. On a hypothetical $200 hardware store run a year ago, 3.7% is $7.40 more.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+ "originality_element": "tools and hardware vs outdoor equipment, with a $200 hardware run",
+ "recompute": [
+  {
+   "fn": "pct_of",
+   "args": [
+    200,
+    3.7
+   ],
+   "expect": 7.4
+  }
+ ],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "c4": "PASS",
+  "c5": "PASS"
+ },
+ "id": "2026-12-22T2000",
+ "image": "queue/packets/2026-12-22T2000.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "Home fix-up supplies cost a bit more +3.7% Tools, hardware and supplies prices, 12 months to Nov 2026 On a hypothetical $200 hardware run a year ago, 3.7% is $7.40 more.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "tools, hardware and supplies +3.7% y/y",
+   "type": "SOURCED",
+   "value": 3.7,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Tools, hardware and supplies 0.210 | 3.7 | -0.3 | -0.3 | 1.4 | 0.2",
+   "fetched_at": "2026-12-22T04:24:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "outdoor equipment and supplies +1.3% y/y",
+   "type": "SOURCED",
+   "value": 1.3,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Outdoor equipment and supplies 0.285 | 1.3 | 0.0 | 0.6 | -0.4 | 0.0",
+   "fetched_at": "2026-12-22T04:24:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "all items +3.7% y/y",
+   "type": "SOURCED",
+   "value": 3.7,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: All items 100.000 | 3.7 | -0.4 | 0.6 | 0.4 | -0.1",
+   "fetched_at": "2026-12-21T13:10:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c4",
+   "text": "$200 hardware run a year ago",
+   "type": "HYPOTHETICAL",
+   "value": 200.0,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [],
+   "formula": "",
+   "assumptions": "Hypothetical $200 purchase"
+  },
+  {
+   "id": "c5",
+   "text": "$7.40 more",
+   "type": "DERIVED",
+   "value": 7.4,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "c4"
+   ],
+   "formula": "wallet.pct_of(200,3.7) = 7.40",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "683643ef7ed8bdd5737bf26eb6a30b84a183e866c9b2c146968d92550fae520e"
+}
