@@ -1,0 +1,119 @@
+{
+ "slot_id": "2026-12-23T07:30",
+ "platform": "facebook",
+ "tag": "MONEY",
+ "headline": "Haircuts cost more than last year",
+ "big": "+4.3%",
+ "label": "Haircuts and other personal care services, 12 months to Nov 2026",
+ "meaning": "On a hypothetical $40 cut a year ago, 4.3% is about $1.72 more.",
+ "note": "National index. Hypothetical $40; your salon or barber may differ.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "Haircuts cost more than they did last year.\n\nBooking one before the holidays? The Bureau of Labor Statistics has haircuts and other personal care services up 4.3% from a year ago, a bit more than the 3.7% for prices overall. On a hypothetical $40 cut last year, that's about $1.72 more. Your own salon or barber could be different.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+ "originality_element": "personal care services vs all prices, with a $40 haircut example",
+ "recompute": [
+  {
+   "fn": "pct_of",
+   "args": [
+    40,
+    4.3
+   ],
+   "expect": 1.72
+  }
+ ],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "c4": "PASS"
+ },
+ "chips": [
+  "All prices: +3.7% in a year",
+  "$40 cut: about $1.72 more"
+ ],
+ "id": "2026-12-23T0730",
+ "image": "queue/packets/2026-12-23T0730.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "Haircuts cost more than last year +4.3% Haircuts and other personal care services, 12 months to Nov 2026 On a hypothetical $40 cut a year ago, 4.3% is about $1.72 more.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "haircuts and other personal care services +4.3% y/y",
+   "type": "SOURCED",
+   "value": 4.3,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Haircuts and other personal care services 0.668 | 4.3 | 0.7 | 0.4 | 0.2 | 0.7",
+   "fetched_at": "2026-12-23T10:50:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "all items +3.7% y/y",
+   "type": "SOURCED",
+   "value": 3.7,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: All items 100.000 | 3.7 | -0.4 | 0.6 | 0.4 | -0.1",
+   "fetched_at": "2026-12-23T10:50:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "$40 haircut a year ago",
+   "type": "HYPOTHETICAL",
+   "value": 40,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [],
+   "formula": "",
+   "assumptions": "Hypothetical $40 haircut moving with the index"
+  },
+  {
+   "id": "c4",
+   "text": "$1.72 more",
+   "type": "DERIVED",
+   "value": 1.72,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "c3"
+   ],
+   "formula": "wallet.pct_of(40,4.3) = 1.72",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "444c68263ababb1e8f1e7bd8cf0a496e0b03ee8131ab03ad84a924a5e0b5c3fc"
+}

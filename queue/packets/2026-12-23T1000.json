@@ -1,0 +1,135 @@
+{
+ "slot_id": "2026-12-23T10:00",
+ "platform": "facebook",
+ "tag": "HOUSING",
+ "headline": "Dishes and flatware cost more than last year",
+ "big": "+12.1%",
+ "label": "Dishes and flatware prices, 12 months to Nov 2026",
+ "meaning": "A few extra plates for the holiday table likely cost more than a year ago.",
+ "note": "National index; the November figure is seasonally adjusted. Hypothetical $80 set.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "New dishes cost a lot more than a year ago.\n\nShort a few plates for the holiday table? The Bureau of Labor Statistics index for dishes and flatware is up 12.1% over the year, even after falling 2.5% in November (seasonally adjusted). Non-electric cookware and tableware rose 4.1% over the year. On a hypothetical $80 set, 12.1% is $9.68 more.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+ "originality_element": "dishes and flatware vs cookware and tableware, with an $80 set example",
+ "recompute": [
+  {
+   "fn": "pct_of",
+   "args": [
+    80,
+    12.1
+   ],
+   "expect": 9.68
+  }
+ ],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "c4": "PASS",
+  "c5": "PASS"
+ },
+ "chips": [
+  "November alone: -2.5%",
+  "Cookware and tableware: +4.1%"
+ ],
+ "id": "2026-12-23T1000",
+ "image": "queue/packets/2026-12-23T1000.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "Dishes and flatware cost more than last year +12.1% Dishes and flatware prices, 12 months to Nov 2026 A few extra plates for the holiday table likely cost more than a year ago.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "dishes and flatware +12.1% y/y",
+   "type": "SOURCED",
+   "value": 12.1,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Dishes and flatware 0.045 | 12.1 | -2.5 | 0.9 | 1.3 | -2.5",
+   "fetched_at": "2026-12-23T10:50:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "dishes and flatware -2.5% in November, SA",
+   "type": "SOURCED",
+   "value": -2.5,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Dishes and flatware 0.045 | 12.1 | -2.5 | 0.9 | 1.3 | -2.5",
+   "fetched_at": "2026-12-23T10:50:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "nonelectric cookware and tableware +4.1% y/y",
+   "type": "SOURCED",
+   "value": 4.1,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Nonelectric cookware and tableware 0.069 | 4.1 | 0.1 | 1.8 | 0.6 | 1.0",
+   "fetched_at": "2026-12-23T10:50:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c4",
+   "text": "$80 set a year ago",
+   "type": "HYPOTHETICAL",
+   "value": 80,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [],
+   "formula": "",
+   "assumptions": "Hypothetical $80 set moving with the index"
+  },
+  {
+   "id": "c5",
+   "text": "$9.68 more",
+   "type": "DERIVED",
+   "value": 9.68,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "c4"
+   ],
+   "formula": "wallet.pct_of(80,12.1) = 9.68",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "cd383d42bcfe139ce2f3d714cf38dc682deb7b31077f209e78df124a54f834da"
+}

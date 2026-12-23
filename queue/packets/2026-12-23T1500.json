@@ -1,0 +1,129 @@
+{
+ "slot_id": "2026-12-23T15:00",
+ "platform": "facebook",
+ "tag": "EXPLAINER",
+ "headline": "A weekly fare adds up over a year",
+ "big": "+16.5%",
+ "label": "Intracity transportation prices, 12 months to Nov 2026",
+ "meaning": "A hypothetical $30 a week a year ago is $4.95 more now, or $257.40 over 52 weeks.",
+ "note": "National index. Hypothetical $30 a week; local fares differ.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "Getting around town costs more than it did last year.\n\nThe Bureau of Labor Statistics index for intracity transportation is up 16.5% from a year ago. Here's the math on a hypothetical $30 a week: 16.5% is $4.95 more each week, and over 52 weeks that comes to $257.40. Your local fares may have moved differently.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+ "originality_element": "weekly-to-yearly worked example of the intracity transportation index",
+ "recompute": [
+  {
+   "fn": "pct_of",
+   "args": [
+    30,
+    16.5
+   ],
+   "expect": 4.95
+  },
+  {
+   "fn": "pct_of",
+   "args": [
+    1560,
+    16.5
+   ],
+   "expect": 257.4
+  }
+ ],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "c4": "PASS"
+ },
+ "chips": [
+  "$4.95 more a week",
+  "$257.40 more a year"
+ ],
+ "id": "2026-12-23T1500",
+ "image": "queue/packets/2026-12-23T1500.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "A weekly fare adds up over a year +16.5% Intracity transportation prices, 12 months to Nov 2026 A hypothetical $30 a week a year ago is $4.95 more now, or $257.40 over 52 weeks.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "intracity transportation +16.5% y/y",
+   "type": "SOURCED",
+   "value": 16.5,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Intracity transportation 0.390 | 16.5 | -0.6 | 2.2 | 6.6 | -0.6",
+   "fetched_at": "2026-12-23T10:50:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "$30 a week a year ago",
+   "type": "HYPOTHETICAL",
+   "value": 30,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [],
+   "formula": "",
+   "assumptions": "Hypothetical $30 a week, 52 weeks, moving with the index"
+  },
+  {
+   "id": "c3",
+   "text": "$4.95 more a week",
+   "type": "DERIVED",
+   "value": 4.95,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "c2"
+   ],
+   "formula": "wallet.pct_of(30,16.5) = 4.95",
+   "assumptions": ""
+  },
+  {
+   "id": "c4",
+   "text": "$257.40 over 52 weeks",
+   "type": "DERIVED",
+   "value": 257.4,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c3"
+   ],
+   "formula": "4.95 * 52 = wallet.pct_of(1560,16.5) = 257.40",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "e2aa9ff3f9fba9006e39702bbc7665fd109df986346f9762328613b1f5f10ab7"
+}

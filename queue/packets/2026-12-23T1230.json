@@ -1,0 +1,135 @@
+{
+ "slot_id": "2026-12-23T12:30",
+ "platform": "facebook",
+ "tag": "MONEY",
+ "headline": "Jewelry costs more than it did a year ago",
+ "big": "+12.5%",
+ "label": "Jewelry prices, 12 months to Nov 2026",
+ "meaning": "Something that was $200 a year ago would be $225 at the jewelry rate.",
+ "note": "National index. Hypothetical $200; price tags vary by piece and store.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "Jewelry prices are up a lot from a year ago.\n\nStill shopping? The Bureau of Labor Statistics has jewelry up 12.5% over the year to November and watches up 8.0%, while prices overall rose 3.7%. As a rough example, a $200 piece from a year ago would be $225 at the jewelry rate. Real price tags vary a lot by piece and store.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+ "originality_element": "jewelry vs watches vs all prices, with a $200 gift example",
+ "recompute": [
+  {
+   "fn": "pct_of",
+   "args": [
+    200,
+    12.5
+   ],
+   "expect": 25.0
+  }
+ ],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "c4": "PASS",
+  "c5": "PASS"
+ },
+ "chips": [
+  "Watches: +8.0%",
+  "All prices: +3.7%"
+ ],
+ "id": "2026-12-23T1230",
+ "image": "queue/packets/2026-12-23T1230.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "Jewelry costs more than it did a year ago +12.5% Jewelry prices, 12 months to Nov 2026 Something that was $200 a year ago would be $225 at the jewelry rate.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "jewelry +12.5% y/y",
+   "type": "SOURCED",
+   "value": 12.5,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Jewelry 0.143 | 12.5 | -1.5 | 1.9 | 1.9 | 2.8",
+   "fetched_at": "2026-12-23T10:50:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "watches +8.0% y/y",
+   "type": "SOURCED",
+   "value": 8.0,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Watches 0.036 | 8.0 | 1.5 | 0.4 | -0.6 | 1.5",
+   "fetched_at": "2026-12-23T10:50:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "all items +3.7% y/y",
+   "type": "SOURCED",
+   "value": 3.7,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: All items 100.000 | 3.7 | -0.4 | 0.6 | 0.4 | -0.1",
+   "fetched_at": "2026-12-23T10:50:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c4",
+   "text": "$200 piece a year ago",
+   "type": "HYPOTHETICAL",
+   "value": 200,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [],
+   "formula": "",
+   "assumptions": "Hypothetical $200 piece moving with the index"
+  },
+  {
+   "id": "c5",
+   "text": "$225",
+   "type": "DERIVED",
+   "value": 225,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "c4"
+   ],
+   "formula": "200 + wallet.pct_of(200,12.5) = 225.00",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "12f7655ce95be001e3c4b19faf2333cd93af3a819d058d7046461b4727f4a557"
+}

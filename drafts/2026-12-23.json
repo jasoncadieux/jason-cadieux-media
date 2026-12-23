@@ -1,0 +1,571 @@
+{
+ "posts": [
+  {
+   "slot_id": "2026-12-23T07:30",
+   "platform": "facebook",
+   "tag": "MONEY",
+   "headline": "Haircuts cost more than last year",
+   "big": "+4.3%",
+   "label": "Haircuts and other personal care services, 12 months to Nov 2026",
+   "meaning": "On a hypothetical $40 cut a year ago, 4.3% is about $1.72 more.",
+   "note": "National index. Hypothetical $40; your salon or barber may differ.",
+   "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+   "caption": "Haircuts cost more than they did last year.\n\nBooking one before the holidays? The Bureau of Labor Statistics has haircuts and other personal care services up 4.3% from a year ago, a bit more than the 3.7% for prices overall. On a hypothetical $40 cut last year, that's about $1.72 more. Your own salon or barber could be different.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+   "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+   "originality_element": "personal care services vs all prices, with a $40 haircut example",
+   "recompute": [
+    {
+     "fn": "pct_of",
+     "args": [
+      40,
+      4.3
+     ],
+     "expect": 1.72
+    }
+   ],
+   "claims": [
+    {
+     "id": "c1",
+     "text": "haircuts and other personal care services +4.3% y/y",
+     "type": "SOURCED",
+     "value": 4.3,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Haircuts and other personal care services 0.668 | 4.3 | 0.7 | 0.4 | 0.2 | 0.7",
+     "fetched_at": "2026-12-23T10:50:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "all items +3.7% y/y",
+     "type": "SOURCED",
+     "value": 3.7,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: All items 100.000 | 3.7 | -0.4 | 0.6 | 0.4 | -0.1",
+     "fetched_at": "2026-12-23T10:50:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "$40 haircut a year ago",
+     "type": "HYPOTHETICAL",
+     "value": 40,
+     "unit": "USD",
+     "assumptions": "Hypothetical $40 haircut moving with the index"
+    },
+    {
+     "id": "c4",
+     "text": "$1.72 more",
+     "type": "DERIVED",
+     "value": 1.72,
+     "inputs": [
+      "c1",
+      "c3"
+     ],
+     "formula": "wallet.pct_of(40,4.3) = 1.72"
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS"
+   },
+   "chips": [
+    "All prices: +3.7% in a year",
+    "$40 cut: about $1.72 more"
+   ]
+  },
+  {
+   "slot_id": "2026-12-23T10:00",
+   "platform": "facebook",
+   "tag": "HOUSING",
+   "headline": "Dishes and flatware cost more than last year",
+   "big": "+12.1%",
+   "label": "Dishes and flatware prices, 12 months to Nov 2026",
+   "meaning": "A few extra plates for the holiday table likely cost more than a year ago.",
+   "note": "National index; the November figure is seasonally adjusted. Hypothetical $80 set.",
+   "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+   "caption": "New dishes cost a lot more than a year ago.\n\nShort a few plates for the holiday table? The Bureau of Labor Statistics index for dishes and flatware is up 12.1% over the year, even after falling 2.5% in November (seasonally adjusted). Non-electric cookware and tableware rose 4.1% over the year. On a hypothetical $80 set, 12.1% is $9.68 more.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+   "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+   "originality_element": "dishes and flatware vs cookware and tableware, with an $80 set example",
+   "recompute": [
+    {
+     "fn": "pct_of",
+     "args": [
+      80,
+      12.1
+     ],
+     "expect": 9.68
+    }
+   ],
+   "claims": [
+    {
+     "id": "c1",
+     "text": "dishes and flatware +12.1% y/y",
+     "type": "SOURCED",
+     "value": 12.1,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Dishes and flatware 0.045 | 12.1 | -2.5 | 0.9 | 1.3 | -2.5",
+     "fetched_at": "2026-12-23T10:50:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "dishes and flatware -2.5% in November, SA",
+     "type": "SOURCED",
+     "value": -2.5,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Dishes and flatware 0.045 | 12.1 | -2.5 | 0.9 | 1.3 | -2.5",
+     "fetched_at": "2026-12-23T10:50:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "nonelectric cookware and tableware +4.1% y/y",
+     "type": "SOURCED",
+     "value": 4.1,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Nonelectric cookware and tableware 0.069 | 4.1 | 0.1 | 1.8 | 0.6 | 1.0",
+     "fetched_at": "2026-12-23T10:50:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c4",
+     "text": "$80 set a year ago",
+     "type": "HYPOTHETICAL",
+     "value": 80,
+     "unit": "USD",
+     "assumptions": "Hypothetical $80 set moving with the index"
+    },
+    {
+     "id": "c5",
+     "text": "$9.68 more",
+     "type": "DERIVED",
+     "value": 9.68,
+     "inputs": [
+      "c1",
+      "c4"
+     ],
+     "formula": "wallet.pct_of(80,12.1) = 9.68"
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS",
+    "c5": "PASS"
+   },
+   "chips": [
+    "November alone: -2.5%",
+    "Cookware and tableware: +4.1%"
+   ]
+  },
+  {
+   "slot_id": "2026-12-23T12:30",
+   "platform": "facebook",
+   "tag": "MONEY",
+   "headline": "Jewelry costs more than it did a year ago",
+   "big": "+12.5%",
+   "label": "Jewelry prices, 12 months to Nov 2026",
+   "meaning": "Something that was $200 a year ago would be $225 at the jewelry rate.",
+   "note": "National index. Hypothetical $200; price tags vary by piece and store.",
+   "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+   "caption": "Jewelry prices are up a lot from a year ago.\n\nStill shopping? The Bureau of Labor Statistics has jewelry up 12.5% over the year to November and watches up 8.0%, while prices overall rose 3.7%. As a rough example, a $200 piece from a year ago would be $225 at the jewelry rate. Real price tags vary a lot by piece and store.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+   "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+   "originality_element": "jewelry vs watches vs all prices, with a $200 gift example",
+   "recompute": [
+    {
+     "fn": "pct_of",
+     "args": [
+      200,
+      12.5
+     ],
+     "expect": 25.0
+    }
+   ],
+   "claims": [
+    {
+     "id": "c1",
+     "text": "jewelry +12.5% y/y",
+     "type": "SOURCED",
+     "value": 12.5,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Jewelry 0.143 | 12.5 | -1.5 | 1.9 | 1.9 | 2.8",
+     "fetched_at": "2026-12-23T10:50:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "watches +8.0% y/y",
+     "type": "SOURCED",
+     "value": 8.0,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Watches 0.036 | 8.0 | 1.5 | 0.4 | -0.6 | 1.5",
+     "fetched_at": "2026-12-23T10:50:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "all items +3.7% y/y",
+     "type": "SOURCED",
+     "value": 3.7,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: All items 100.000 | 3.7 | -0.4 | 0.6 | 0.4 | -0.1",
+     "fetched_at": "2026-12-23T10:50:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c4",
+     "text": "$200 piece a year ago",
+     "type": "HYPOTHETICAL",
+     "value": 200,
+     "unit": "USD",
+     "assumptions": "Hypothetical $200 piece moving with the index"
+    },
+    {
+     "id": "c5",
+     "text": "$225",
+     "type": "DERIVED",
+     "value": 225,
+     "inputs": [
+      "c1",
+      "c4"
+     ],
+     "formula": "200 + wallet.pct_of(200,12.5) = 225.00"
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS",
+    "c5": "PASS"
+   },
+   "chips": [
+    "Watches: +8.0%",
+    "All prices: +3.7%"
+   ]
+  },
+  {
+   "slot_id": "2026-12-23T15:00",
+   "platform": "facebook",
+   "tag": "EXPLAINER",
+   "headline": "A weekly fare adds up over a year",
+   "big": "+16.5%",
+   "label": "Intracity transportation prices, 12 months to Nov 2026",
+   "meaning": "A hypothetical $30 a week a year ago is $4.95 more now, or $257.40 over 52 weeks.",
+   "note": "National index. Hypothetical $30 a week; local fares differ.",
+   "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+   "caption": "Getting around town costs more than it did last year.\n\nThe Bureau of Labor Statistics index for intracity transportation is up 16.5% from a year ago. Here's the math on a hypothetical $30 a week: 16.5% is $4.95 more each week, and over 52 weeks that comes to $257.40. Your local fares may have moved differently.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+   "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+   "originality_element": "weekly-to-yearly worked example of the intracity transportation index",
+   "recompute": [
+    {
+     "fn": "pct_of",
+     "args": [
+      30,
+      16.5
+     ],
+     "expect": 4.95
+    },
+    {
+     "fn": "pct_of",
+     "args": [
+      1560,
+      16.5
+     ],
+     "expect": 257.4
+    }
+   ],
+   "claims": [
+    {
+     "id": "c1",
+     "text": "intracity transportation +16.5% y/y",
+     "type": "SOURCED",
+     "value": 16.5,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Intracity transportation 0.390 | 16.5 | -0.6 | 2.2 | 6.6 | -0.6",
+     "fetched_at": "2026-12-23T10:50:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "$30 a week a year ago",
+     "type": "HYPOTHETICAL",
+     "value": 30,
+     "unit": "USD",
+     "assumptions": "Hypothetical $30 a week, 52 weeks, moving with the index"
+    },
+    {
+     "id": "c3",
+     "text": "$4.95 more a week",
+     "type": "DERIVED",
+     "value": 4.95,
+     "inputs": [
+      "c1",
+      "c2"
+     ],
+     "formula": "wallet.pct_of(30,16.5) = 4.95"
+    },
+    {
+     "id": "c4",
+     "text": "$257.40 over 52 weeks",
+     "type": "DERIVED",
+     "value": 257.4,
+     "inputs": [
+      "c3"
+     ],
+     "formula": "4.95 * 52 = wallet.pct_of(1560,16.5) = 257.40"
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS"
+   },
+   "chips": [
+    "$4.95 more a week",
+    "$257.40 more a year"
+   ]
+  },
+  {
+   "slot_id": "2026-12-23T17:30",
+   "platform": "facebook",
+   "tag": "MONEY",
+   "headline": "SSI's federal payment standard goes up for 2027",
+   "big": "+$35/mo",
+   "label": "SSI federal payment standard for one person, 2027 vs 2026",
+   "meaning": "For a couple it goes from $1,491 to $1,544 a month.",
+   "note": "Federal figures; your own payment may differ. Higher payments begin Dec. 31, 2026.",
+   "source": "Source: Social Security Administration, 2027 COLA fact sheet",
+   "caption": "SSI payments go up starting Dec. 31.\n\nThe Social Security Administration lists the federal payment standard for one person at $1,029 a month for 2027, up from $994. For a couple it's $1,544, up from $1,491. That comes from the 3.6% cost-of-living increase. Your own payment may be different from these federal figures.\n\nSource: Social Security Administration, 2027 COLA fact sheet.",
+   "first_comment": "Source: https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "originality_element": "2026 vs 2027 SSI federal payment standard chart, individual and couple",
+   "recompute": [],
+   "claims": [
+    {
+     "id": "c1",
+     "text": "SSI individual 2026 $994/month",
+     "type": "SOURCED",
+     "value": 994,
+     "unit": "USD",
+     "period": "2026",
+     "source_id": "ssa.press",
+     "evidence": "2027 COLA fact sheet, SSI Federal Payment Standard: Individual $ 994/mo. (2026) | $1,029/mo. (2027)",
+     "fetched_at": "2026-12-23T10:50:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "SSI individual 2027 $1,029/month",
+     "type": "SOURCED",
+     "value": 1029,
+     "unit": "USD",
+     "period": "2027",
+     "source_id": "ssa.press",
+     "evidence": "2027 COLA fact sheet, SSI Federal Payment Standard: Individual $ 994/mo. (2026) | $1,029/mo. (2027)",
+     "fetched_at": "2026-12-23T10:50:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "SSI couple 2026 $1,491/month",
+     "type": "SOURCED",
+     "value": 1491,
+     "unit": "USD",
+     "period": "2026",
+     "source_id": "ssa.press",
+     "evidence": "2027 COLA fact sheet, SSI Federal Payment Standard: Couple $1,491/mo. (2026) | $1,544/mo. (2027)",
+     "fetched_at": "2026-12-23T10:50:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c4",
+     "text": "SSI couple 2027 $1,544/month",
+     "type": "SOURCED",
+     "value": 1544,
+     "unit": "USD",
+     "period": "2027",
+     "source_id": "ssa.press",
+     "evidence": "2027 COLA fact sheet, SSI Federal Payment Standard: Couple $1,491/mo. (2026) | $1,544/mo. (2027)",
+     "fetched_at": "2026-12-23T10:50:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c5",
+     "text": "3.6% COLA for 2027",
+     "type": "SOURCED",
+     "value": 3.6,
+     "unit": "%",
+     "period": "2027",
+     "source_id": "ssa.press",
+     "evidence": "Press release Oct. 14, 2026: 'announced a 3.6 percent benefit increase for 2027'",
+     "fetched_at": "2026-12-23T10:50:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c6",
+     "text": "higher SSI payments begin Dec. 31, 2026",
+     "type": "SOURCED",
+     "value": 31,
+     "unit": "day",
+     "period": "Dec 2026",
+     "source_id": "ssa.press",
+     "evidence": "Press release Oct. 14, 2026: 'Increased payments to about 7.3 million people receiving SSI will begin on December 31, 2026.'",
+     "fetched_at": "2026-12-23T10:50:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c7",
+     "text": "+$35 a month for one person",
+     "type": "DERIVED",
+     "value": 35,
+     "inputs": [
+      "c1",
+      "c2"
+     ],
+     "formula": "1,029 - 994 = 35"
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS",
+    "c5": "PASS",
+    "c6": "PASS",
+    "c7": "PASS"
+   },
+   "bars": [
+    [
+     "One person, 2026",
+     994
+    ],
+    [
+     "One person, 2027",
+     1029
+    ]
+   ],
+   "bar_fmt": "money_plain",
+   "chart_source": "ssa.press"
+  },
+  {
+   "slot_id": "2026-12-23T20:00",
+   "platform": "facebook",
+   "tag": "HOUSING",
+   "headline": "Home goods rose less than prices overall",
+   "big": "+1.4%",
+   "label": "Household furnishings and supplies, 12 months to Nov 2026",
+   "meaning": "On a hypothetical $500 of home goods a year ago, 1.4% is $7 more.",
+   "note": "National index; the November figure is seasonally adjusted. Single items can differ a lot.",
+   "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+   "caption": "Stuff for the house went up less than prices overall.\n\nThe Bureau of Labor Statistics has household furnishings and supplies up 1.4% from a year ago, compared with 3.7% for everything. It did climb 0.9% in November alone (seasonally adjusted). On a hypothetical $500 of home goods last year, 1.4% works out to $7 more. Single items can look very different.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+   "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+   "originality_element": "household furnishings and supplies roll-up vs all prices, with a $500 example",
+   "recompute": [
+    {
+     "fn": "pct_of",
+     "args": [
+      500,
+      1.4
+     ],
+     "expect": 7.0
+    }
+   ],
+   "claims": [
+    {
+     "id": "c1",
+     "text": "household furnishings and supplies +1.4% y/y",
+     "type": "SOURCED",
+     "value": 1.4,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Household furnishings and supplies 3.306 | 1.4 | 0.3 | -0.2 | 0.7 | 0.9",
+     "fetched_at": "2026-12-23T10:50:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "household furnishings and supplies +0.9% in November, SA",
+     "type": "SOURCED",
+     "value": 0.9,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Household furnishings and supplies 3.306 | 1.4 | 0.3 | -0.2 | 0.7 | 0.9",
+     "fetched_at": "2026-12-23T10:50:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "all items +3.7% y/y",
+     "type": "SOURCED",
+     "value": 3.7,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: All items 100.000 | 3.7 | -0.4 | 0.6 | 0.4 | -0.1",
+     "fetched_at": "2026-12-23T10:50:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c4",
+     "text": "$500 of home goods a year ago",
+     "type": "HYPOTHETICAL",
+     "value": 500,
+     "unit": "USD",
+     "assumptions": "Hypothetical $500 moving with the index"
+    },
+    {
+     "id": "c5",
+     "text": "$7 more",
+     "type": "DERIVED",
+     "value": 7.0,
+     "inputs": [
+      "c1",
+      "c4"
+     ],
+     "formula": "wallet.pct_of(500,1.4) = 7.00"
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS",
+    "c5": "PASS"
+   },
+   "chips": [
+    "All prices: +3.7% in a year",
+    "November alone: +0.9%"
+   ]
+  }
+ ]
+}
