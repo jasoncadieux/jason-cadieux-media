@@ -1,0 +1,567 @@
+{
+ "posts": [
+  {
+   "slot_id": "2026-12-24T07:30",
+   "platform": "facebook",
+   "tag": "MONEY",
+   "headline": "Gift wrap and stationery cost more than last year",
+   "big": "+5.7%",
+   "label": "Stationery, stationery supplies and gift wrap, 12 months to Nov 2026",
+   "meaning": "On a hypothetical $30 of wrap and stationery a year ago, 5.7% is about $1.71 more.",
+   "note": "National index. Hypothetical $30; store prices differ.",
+   "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+   "caption": "Wrapping supplies cost more this year.\n\nStill wrapping this morning? The Bureau of Labor Statistics has the group that covers stationery and gift wrap up 5.7% from a year ago, more than the 3.7% for prices overall. If you spent a hypothetical $30 on that stuff last year, that's about $1.71 more.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+   "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+   "originality_element": "gift wrap and stationery vs all prices, with a $30 example",
+   "recompute": [
+    {
+     "fn": "pct_of",
+     "args": [
+      30,
+      5.7
+     ],
+     "expect": 1.71
+    }
+   ],
+   "claims": [
+    {
+     "id": "c1",
+     "text": "stationery, stationery supplies, gift wrap +5.7% y/y",
+     "type": "SOURCED",
+     "value": 5.7,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Stationery, stationery supplies, gift wrap - | 5.7 | 1.5 | 2.9 | -1.3 | -0.3",
+     "fetched_at": "2026-12-24T10:48:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "all items +3.7% y/y",
+     "type": "SOURCED",
+     "value": 3.7,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: All items 100.000 | 3.7 | -0.4 | 0.6 | 0.4 | -0.1",
+     "fetched_at": "2026-12-24T10:48:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "$30 of wrap and stationery a year ago",
+     "type": "HYPOTHETICAL",
+     "value": 30,
+     "unit": "USD",
+     "assumptions": "Hypothetical $30 moving with the index"
+    },
+    {
+     "id": "c4",
+     "text": "$1.71 more",
+     "type": "DERIVED",
+     "value": 1.71,
+     "inputs": [
+      "c1",
+      "c3"
+     ],
+     "formula": "wallet.pct_of(30,5.7) = 1.71"
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS"
+   },
+   "chips": [
+    "All prices: +3.7% in a year",
+    "$30 last year: about $1.71 more"
+   ]
+  },
+  {
+   "slot_id": "2026-12-24T10:00",
+   "platform": "facebook",
+   "tag": "HOUSING",
+   "headline": "New home sales slowed from last year",
+   "big": "-25.8%",
+   "label": "New houses sold, Nov 2026 vs Nov 2025 (annual pace, seasonally adjusted)",
+   "meaning": "Builders are selling fewer homes than a year ago, with about 471,000 new houses still for sale.",
+   "note": "Preliminary. Margin of error on the yearly change: ±9.5 points (90% confidence).",
+   "source": "Source: U.S. Census Bureau and HUD, New Residential Sales, Nov 2026",
+   "caption": "New home sales slowed a lot from last year.\n\nThe Census Bureau and HUD put November's pace at 562,000 new houses a year (seasonally adjusted), down 25.8% from 757,000 a year earlier. That drop has a margin of error of ±9.5 points. The 11.1% dip from October is smaller than its ±11.5 margin, so that one isn't a clear change yet. About 471,000 new houses were still for sale.\n\nSource: U.S. Census Bureau and HUD, New Residential Sales, Nov 2026.",
+   "first_comment": "Source: https://www.census.gov/construction/nrs/pdf/newressales.pdf",
+   "originality_element": "yearly vs monthly change, each with its margin of error",
+   "recompute": [],
+   "claims": [
+    {
+     "id": "c1",
+     "text": "sales pace 562,000, Nov 2026",
+     "type": "SOURCED",
+     "value": 562000,
+     "unit": "houses",
+     "period": "Nov 2026",
+     "source_id": "census.new_res_sales",
+     "evidence": "Table 1a, seasonally adjusted: November 2025 sold 757, for sale 486; November (p) 2026 sold 562, for sale 471 (thousands). Text: 'seasonally-adjusted annual rate of 562,000'",
+     "fetched_at": "2026-12-24T10:45:36+00:00",
+     "status": "preliminary"
+    },
+    {
+     "id": "c2",
+     "text": "sales pace 757,000, Nov 2025",
+     "type": "SOURCED",
+     "value": 757000,
+     "unit": "houses",
+     "period": "Nov 2025",
+     "source_id": "census.new_res_sales",
+     "evidence": "Table 1a, seasonally adjusted: November 2025 sold 757, for sale 486; November (p) 2026 sold 562, for sale 471 (thousands). Text: 'the November 2025 rate of 757,000'",
+     "fetched_at": "2026-12-24T10:45:36+00:00",
+     "status": "preliminary"
+    },
+    {
+     "id": "c3",
+     "text": "-25.8% y/y",
+     "type": "SOURCED",
+     "value": -25.8,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "census.new_res_sales",
+     "evidence": "'25.8 percent (±9.5 percent) below the November 2025 rate of 757,000'",
+     "fetched_at": "2026-12-24T10:45:36+00:00",
+     "status": "preliminary"
+    },
+    {
+     "id": "c4",
+     "text": "margin of error ±9.5 on the yearly change",
+     "type": "SOURCED",
+     "value": 9.5,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "census.new_res_sales",
+     "evidence": "'25.8 percent (±9.5 percent) below'; 90-percent confidence intervals",
+     "fetched_at": "2026-12-24T10:45:36+00:00",
+     "status": "preliminary"
+    },
+    {
+     "id": "c5",
+     "text": "-11.1% from October",
+     "type": "SOURCED",
+     "value": -11.1,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "census.new_res_sales",
+     "evidence": "'11.1 percent (±11.5 percent)* below the October 2026 rate of 632,000'",
+     "fetched_at": "2026-12-24T10:45:36+00:00",
+     "status": "preliminary"
+    },
+    {
+     "id": "c6",
+     "text": "margin of error ±11.5 on the monthly change, includes zero",
+     "type": "SOURCED",
+     "value": 11.5,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "census.new_res_sales",
+     "evidence": "'11.1 percent (±11.5 percent)*'; footnote: the 90 percent confidence interval includes zero",
+     "fetched_at": "2026-12-24T10:45:36+00:00",
+     "status": "preliminary"
+    },
+    {
+     "id": "c7",
+     "text": "471,000 new houses for sale",
+     "type": "SOURCED",
+     "value": 471000,
+     "unit": "houses",
+     "period": "end of Nov 2026",
+     "source_id": "census.new_res_sales",
+     "evidence": "'new houses for sale at the end of November 2026 was 471,000'",
+     "fetched_at": "2026-12-24T10:45:36+00:00",
+     "status": "preliminary"
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS",
+    "c5": "PASS",
+    "c6": "PASS",
+    "c7": "PASS"
+   },
+   "chips": [
+    "Nov 2026 pace: 562,000",
+    "Nov 2025 pace: 757,000"
+   ]
+  },
+  {
+   "slot_id": "2026-12-24T12:30",
+   "platform": "facebook",
+   "tag": "MONEY",
+   "headline": "Wine and spirits are a bit cheaper than last year",
+   "big": "-2.5%",
+   "label": "Distilled spirits bought for home, 12 months to Nov 2026",
+   "meaning": "On a hypothetical $40 bottle of spirits a year ago, 2.5% is $1 less.",
+   "note": "National index. Hypothetical $40; prices vary by store and state.",
+   "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+   "caption": "Wine and liquor are a little cheaper than last year.\n\nPicking something up for tonight? The Bureau of Labor Statistics has wine bought for home down 1.5% from a year ago and distilled spirits down 2.5%. Beer went the other way, up 1.5%, and drinks bought away from home are up 2.6%. On a hypothetical $40 bottle of spirits last year, 2.5% is $1 less.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+   "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+   "originality_element": "wine, spirits and beer at home vs drinks away from home, with a $40 bottle example",
+   "recompute": [
+    {
+     "fn": "pct_of",
+     "args": [
+      40,
+      -2.5
+     ],
+     "expect": -1.0
+    }
+   ],
+   "claims": [
+    {
+     "id": "c1",
+     "text": "distilled spirits at home -2.5% y/y",
+     "type": "SOURCED",
+     "value": -2.5,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Distilled spirits at home 0.086 | -2.5 | -0.5 | -0.2 | -0.9 | -0.5",
+     "fetched_at": "2026-12-24T10:48:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "wine at home -1.5% y/y",
+     "type": "SOURCED",
+     "value": -1.5,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Wine at home 0.164 | -1.5 | -0.4 | 0.2 | 0.0 | -0.2",
+     "fetched_at": "2026-12-24T10:48:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "beer at home +1.5% y/y",
+     "type": "SOURCED",
+     "value": 1.5,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Beer, ale, and other malt beverages at home 0.132 | 1.5 | -0.1 | 0.0 | 0.1 | -0.1",
+     "fetched_at": "2026-12-24T10:48:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c4",
+     "text": "alcoholic beverages away from home +2.6% y/y",
+     "type": "SOURCED",
+     "value": 2.6,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Alcoholic beverages away from home 0.435 | 2.6 | 0.0 | -0.1 | 0.2 | 0.0",
+     "fetched_at": "2026-12-24T10:48:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c5",
+     "text": "$40 bottle a year ago",
+     "type": "HYPOTHETICAL",
+     "value": 40,
+     "unit": "USD",
+     "assumptions": "Hypothetical $40 bottle moving with the spirits index"
+    },
+    {
+     "id": "c6",
+     "text": "$1 less",
+     "type": "DERIVED",
+     "value": -1.0,
+     "inputs": [
+      "c1",
+      "c5"
+     ],
+     "formula": "wallet.pct_of(40,-2.5) = -1.00"
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS",
+    "c5": "PASS",
+    "c6": "PASS"
+   },
+   "chips": [
+    "Wine at home: -1.5%",
+    "Beer at home: +1.5%",
+    "Drinks out: +2.6%"
+   ]
+  },
+  {
+   "slot_id": "2026-12-24T15:00",
+   "platform": "facebook",
+   "tag": "EXPLAINER",
+   "headline": "Fresh vegetables cost more than last year",
+   "big": "+9.5%",
+   "label": "Fresh vegetables, 12 months to Nov 2026",
+   "meaning": "On a hypothetical $50 of fresh vegetables a year ago, 9.5% is $4.75 more.",
+   "note": "National index. Hypothetical amounts; your store may differ.",
+   "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+   "caption": "Fresh vegetables cost a fair bit more than a year ago.\n\nIf you're cooking Christmas dinner, here's the math. The Bureau of Labor Statistics has fresh vegetables up 9.5% over the year to November, with tomatoes up 24.0% and lettuce up 11.7%. On a hypothetical $50 of fresh vegetables last year, 9.5% is $4.75 more. On $10 of tomatoes, 24% is $2.40 more.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+   "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+   "originality_element": "worked dollar examples for fresh vegetables and tomatoes",
+   "recompute": [
+    {
+     "fn": "pct_of",
+     "args": [
+      50,
+      9.5
+     ],
+     "expect": 4.75
+    },
+    {
+     "fn": "pct_of",
+     "args": [
+      10,
+      24.0
+     ],
+     "expect": 2.4
+    }
+   ],
+   "claims": [
+    {
+     "id": "c1",
+     "text": "fresh vegetables +9.5% y/y",
+     "type": "SOURCED",
+     "value": 9.5,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Fresh vegetables 0.486 | 9.5 | 2.5 | 0.1 | 2.2 | 2.5",
+     "fetched_at": "2026-12-24T10:48:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "tomatoes +24.0% y/y",
+     "type": "SOURCED",
+     "value": 24.0,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Tomatoes 0.066 | 24.0 | 14.5 | 1.4 | 1.7 | 11.5",
+     "fetched_at": "2026-12-24T10:48:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "lettuce +11.7% y/y",
+     "type": "SOURCED",
+     "value": 11.7,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Lettuce 0.044 | 11.7 | 5.3 | 3.9 | 7.9 | 1.4",
+     "fetched_at": "2026-12-24T10:48:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c4",
+     "text": "$50 of fresh vegetables a year ago",
+     "type": "HYPOTHETICAL",
+     "value": 50,
+     "unit": "USD",
+     "assumptions": "Hypothetical $50 moving with the index"
+    },
+    {
+     "id": "c5",
+     "text": "$4.75 more",
+     "type": "DERIVED",
+     "value": 4.75,
+     "inputs": [
+      "c1",
+      "c4"
+     ],
+     "formula": "wallet.pct_of(50,9.5) = 4.75"
+    },
+    {
+     "id": "c6",
+     "text": "$10 of tomatoes a year ago",
+     "type": "HYPOTHETICAL",
+     "value": 10,
+     "unit": "USD",
+     "assumptions": "Hypothetical $10 moving with the index"
+    },
+    {
+     "id": "c7",
+     "text": "$2.40 more",
+     "type": "DERIVED",
+     "value": 2.4,
+     "inputs": [
+      "c2",
+      "c6"
+     ],
+     "formula": "wallet.pct_of(10,24.0) = 2.40"
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS",
+    "c5": "PASS",
+    "c6": "PASS",
+    "c7": "PASS"
+   },
+   "chips": [
+    "Tomatoes: +24.0%",
+    "Lettuce: +11.7%"
+   ]
+  },
+  {
+   "slot_id": "2026-12-24T17:30",
+   "platform": "facebook",
+   "tag": "HOUSING",
+   "headline": "Finished new homes are waiting a bit longer",
+   "big": "3.2 months",
+   "label": "Median time for sale since completion, finished new houses, Nov 2026",
+   "meaning": "Half of the finished new houses for sale had been waiting longer than that, half less.",
+   "note": "Preliminary sample estimates, so small moves can be noise.",
+   "source": "Source: U.S. Census Bureau and HUD, New Residential Sales, Nov 2026",
+   "caption": "Finished new homes are sitting a little longer.\n\nIn the latest Census and HUD numbers, finished new houses still for sale in November had been waiting a median of 3.2 months since completion. A year earlier it was 2.8 months. There are also fewer of them, 116,000 compared with 124,000 a year ago (seasonally adjusted). These are sample estimates, so small moves can be noise.\n\nSource: U.S. Census Bureau and HUD, New Residential Sales, Nov 2026.",
+   "first_comment": "Source: https://www.census.gov/construction/nrs/pdf/newressales.pdf",
+   "originality_element": "waiting time and count of finished unsold new homes, year over year",
+   "recompute": [],
+   "claims": [
+    {
+     "id": "c1",
+     "text": "median 3.2 months since completion, Nov 2026",
+     "type": "SOURCED",
+     "value": 3.2,
+     "unit": "months",
+     "period": "Nov 2026",
+     "source_id": "census.new_res_sales",
+     "evidence": "Table 3b, median months for sale since completion: November (p) 2026 = 3.2",
+     "fetched_at": "2026-12-24T10:45:36+00:00",
+     "status": "preliminary"
+    },
+    {
+     "id": "c2",
+     "text": "median 2.8 months, Nov 2025",
+     "type": "SOURCED",
+     "value": 2.8,
+     "unit": "months",
+     "period": "Nov 2025",
+     "source_id": "census.new_res_sales",
+     "evidence": "Table 3b, median months for sale since completion: November 2025 = 2.8",
+     "fetched_at": "2026-12-24T10:45:36+00:00",
+     "status": "preliminary"
+    },
+    {
+     "id": "c3",
+     "text": "116,000 completed houses for sale, Nov 2026",
+     "type": "SOURCED",
+     "value": 116000,
+     "unit": "houses",
+     "period": "end of Nov 2026",
+     "source_id": "census.new_res_sales",
+     "evidence": "Table 3a (seasonally adjusted), for sale, completed: November (p) 2026 = 116 thousand",
+     "fetched_at": "2026-12-24T10:45:36+00:00",
+     "status": "preliminary"
+    },
+    {
+     "id": "c4",
+     "text": "124,000 completed houses for sale, Nov 2025",
+     "type": "SOURCED",
+     "value": 124000,
+     "unit": "houses",
+     "period": "end of Nov 2025",
+     "source_id": "census.new_res_sales",
+     "evidence": "Table 3a (seasonally adjusted), for sale, completed: November 2025 = 124 thousand",
+     "fetched_at": "2026-12-24T10:45:36+00:00",
+     "status": "preliminary"
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS"
+   },
+   "chips": [
+    "Nov 2025: 2.8 months",
+    "Finished homes for sale: 116,000"
+   ]
+  },
+  {
+   "slot_id": "2026-12-24T20:00",
+   "platform": "facebook",
+   "tag": "MONEY",
+   "headline": "Smartphones are down, computers are up",
+   "big": "+10.5%",
+   "label": "Computers, peripherals and smart home assistants, 12 months to Nov 2026",
+   "meaning": "Two gadgets under the same tree can have very different price trends.",
+   "note": "National price indexes. Prices of specific models can differ.",
+   "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+   "caption": "Phones are down. Computers are up.\n\nIf there's tech under the tree tonight, here's how prices moved over the year to November. The Bureau of Labor Statistics index for smartphones is down 8.5%. Computers, peripherals and smart home assistants are up 10.5%, and TVs are up 3.8%. These are price indexes, so the tag on a particular model can look different.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+   "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+   "originality_element": "three gadget price indexes side by side",
+   "recompute": [],
+   "claims": [
+    {
+     "id": "c1",
+     "text": "computers, peripherals, smart home assistants +10.5% y/y",
+     "type": "SOURCED",
+     "value": 10.5,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Computers, peripherals, and smart home assistants 0.323 | 10.5 | -2.5 | 1.4 | 0.5 | -2.5",
+     "fetched_at": "2026-12-24T10:48:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "smartphones -8.5% y/y",
+     "type": "SOURCED",
+     "value": -8.5,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Smartphones - | -8.5 | 0.0 | 0.4 | 1.4 | 0.0",
+     "fetched_at": "2026-12-24T10:48:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "televisions +3.8% y/y",
+     "type": "SOURCED",
+     "value": 3.8,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Televisions 0.110 | 3.8 | -1.2 | -1.9 | 3.3 | 0.9",
+     "fetched_at": "2026-12-24T10:48:00+00:00",
+     "status": "final"
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS"
+   },
+   "chips": [
+    "Smartphones: -8.5%",
+    "TVs: +3.8%"
+   ]
+  }
+ ]
+}

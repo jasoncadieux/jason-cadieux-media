@@ -1,0 +1,119 @@
+{
+ "slot_id": "2026-12-24T07:30",
+ "platform": "facebook",
+ "tag": "MONEY",
+ "headline": "Gift wrap and stationery cost more than last year",
+ "big": "+5.7%",
+ "label": "Stationery, stationery supplies and gift wrap, 12 months to Nov 2026",
+ "meaning": "On a hypothetical $30 of wrap and stationery a year ago, 5.7% is about $1.71 more.",
+ "note": "National index. Hypothetical $30; store prices differ.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "Wrapping supplies cost more this year.\n\nStill wrapping this morning? The Bureau of Labor Statistics has the group that covers stationery and gift wrap up 5.7% from a year ago, more than the 3.7% for prices overall. If you spent a hypothetical $30 on that stuff last year, that's about $1.71 more.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+ "originality_element": "gift wrap and stationery vs all prices, with a $30 example",
+ "recompute": [
+  {
+   "fn": "pct_of",
+   "args": [
+    30,
+    5.7
+   ],
+   "expect": 1.71
+  }
+ ],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "c4": "PASS"
+ },
+ "chips": [
+  "All prices: +3.7% in a year",
+  "$30 last year: about $1.71 more"
+ ],
+ "id": "2026-12-24T0730",
+ "image": "queue/packets/2026-12-24T0730.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "Gift wrap and stationery cost more than last year +5.7% Stationery, stationery supplies and gift wrap, 12 months to Nov 2026 On a hypothetical $30 of wrap and stationery a year ago, 5.7% is about $1.71 more.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "stationery, stationery supplies, gift wrap +5.7% y/y",
+   "type": "SOURCED",
+   "value": 5.7,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Stationery, stationery supplies, gift wrap - | 5.7 | 1.5 | 2.9 | -1.3 | -0.3",
+   "fetched_at": "2026-12-24T10:48:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "all items +3.7% y/y",
+   "type": "SOURCED",
+   "value": 3.7,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: All items 100.000 | 3.7 | -0.4 | 0.6 | 0.4 | -0.1",
+   "fetched_at": "2026-12-24T10:48:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "$30 of wrap and stationery a year ago",
+   "type": "HYPOTHETICAL",
+   "value": 30,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [],
+   "formula": "",
+   "assumptions": "Hypothetical $30 moving with the index"
+  },
+  {
+   "id": "c4",
+   "text": "$1.71 more",
+   "type": "DERIVED",
+   "value": 1.71,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "c3"
+   ],
+   "formula": "wallet.pct_of(30,5.7) = 1.71",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "0c3fe737de3d1a8b5ffaa3bcb604509c6ca3d1ef0562eb53fdb884f377473f9b"
+}

@@ -1,0 +1,91 @@
+{
+ "slot_id": "2026-12-24T20:00",
+ "platform": "facebook",
+ "tag": "MONEY",
+ "headline": "Smartphones are down, computers are up",
+ "big": "+10.5%",
+ "label": "Computers, peripherals and smart home assistants, 12 months to Nov 2026",
+ "meaning": "Two gadgets under the same tree can have very different price trends.",
+ "note": "National price indexes. Prices of specific models can differ.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "Phones are down. Computers are up.\n\nIf there's tech under the tree tonight, here's how prices moved over the year to November. The Bureau of Labor Statistics index for smartphones is down 8.5%. Computers, peripherals and smart home assistants are up 10.5%, and TVs are up 3.8%. These are price indexes, so the tag on a particular model can look different.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+ "originality_element": "three gadget price indexes side by side",
+ "recompute": [],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS"
+ },
+ "chips": [
+  "Smartphones: -8.5%",
+  "TVs: +3.8%"
+ ],
+ "id": "2026-12-24T2000",
+ "image": "queue/packets/2026-12-24T2000.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "Smartphones are down, computers are up +10.5% Computers, peripherals and smart home assistants, 12 months to Nov 2026 Two gadgets under the same tree can have very different price trends.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "computers, peripherals, smart home assistants +10.5% y/y",
+   "type": "SOURCED",
+   "value": 10.5,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Computers, peripherals, and smart home assistants 0.323 | 10.5 | -2.5 | 1.4 | 0.5 | -2.5",
+   "fetched_at": "2026-12-24T10:48:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "smartphones -8.5% y/y",
+   "type": "SOURCED",
+   "value": -8.5,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Smartphones - | -8.5 | 0.0 | 0.4 | 1.4 | 0.0",
+   "fetched_at": "2026-12-24T10:48:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "televisions +3.8% y/y",
+   "type": "SOURCED",
+   "value": 3.8,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Televisions 0.110 | 3.8 | -1.2 | -1.9 | 3.3 | 0.9",
+   "fetched_at": "2026-12-24T10:48:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "acf6127c8dc10ffa80ae684fd6e654227815970762507d42ade38ba959d576e3"
+}

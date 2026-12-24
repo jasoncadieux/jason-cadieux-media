@@ -1,0 +1,178 @@
+{
+ "slot_id": "2026-12-24T15:00",
+ "platform": "facebook",
+ "tag": "EXPLAINER",
+ "headline": "Fresh vegetables cost more than last year",
+ "big": "+9.5%",
+ "label": "Fresh vegetables, 12 months to Nov 2026",
+ "meaning": "On a hypothetical $50 of fresh vegetables a year ago, 9.5% is $4.75 more.",
+ "note": "National index. Hypothetical amounts; your store may differ.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "Fresh vegetables cost a fair bit more than a year ago.\n\nIf you're cooking Christmas dinner, here's the math. The Bureau of Labor Statistics has fresh vegetables up 9.5% over the year to November, with tomatoes up 24.0% and lettuce up 11.7%. On a hypothetical $50 of fresh vegetables last year, 9.5% is $4.75 more. On $10 of tomatoes, 24% is $2.40 more.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+ "originality_element": "worked dollar examples for fresh vegetables and tomatoes",
+ "recompute": [
+  {
+   "fn": "pct_of",
+   "args": [
+    50,
+    9.5
+   ],
+   "expect": 4.75
+  },
+  {
+   "fn": "pct_of",
+   "args": [
+    10,
+    24.0
+   ],
+   "expect": 2.4
+  }
+ ],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "c4": "PASS",
+  "c5": "PASS",
+  "c6": "PASS",
+  "c7": "PASS"
+ },
+ "chips": [
+  "Tomatoes: +24.0%",
+  "Lettuce: +11.7%"
+ ],
+ "id": "2026-12-24T1500",
+ "image": "queue/packets/2026-12-24T1500.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "Fresh vegetables cost more than last year +9.5% Fresh vegetables, 12 months to Nov 2026 On a hypothetical $50 of fresh vegetables a year ago, 9.5% is $4.75 more.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "fresh vegetables +9.5% y/y",
+   "type": "SOURCED",
+   "value": 9.5,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Fresh vegetables 0.486 | 9.5 | 2.5 | 0.1 | 2.2 | 2.5",
+   "fetched_at": "2026-12-24T10:48:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "tomatoes +24.0% y/y",
+   "type": "SOURCED",
+   "value": 24.0,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Tomatoes 0.066 | 24.0 | 14.5 | 1.4 | 1.7 | 11.5",
+   "fetched_at": "2026-12-24T10:48:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "lettuce +11.7% y/y",
+   "type": "SOURCED",
+   "value": 11.7,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Lettuce 0.044 | 11.7 | 5.3 | 3.9 | 7.9 | 1.4",
+   "fetched_at": "2026-12-24T10:48:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c4",
+   "text": "$50 of fresh vegetables a year ago",
+   "type": "HYPOTHETICAL",
+   "value": 50,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [],
+   "formula": "",
+   "assumptions": "Hypothetical $50 moving with the index"
+  },
+  {
+   "id": "c5",
+   "text": "$4.75 more",
+   "type": "DERIVED",
+   "value": 4.75,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "c4"
+   ],
+   "formula": "wallet.pct_of(50,9.5) = 4.75",
+   "assumptions": ""
+  },
+  {
+   "id": "c6",
+   "text": "$10 of tomatoes a year ago",
+   "type": "HYPOTHETICAL",
+   "value": 10,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [],
+   "formula": "",
+   "assumptions": "Hypothetical $10 moving with the index"
+  },
+  {
+   "id": "c7",
+   "text": "$2.40 more",
+   "type": "DERIVED",
+   "value": 2.4,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c2",
+    "c6"
+   ],
+   "formula": "wallet.pct_of(10,24.0) = 2.40",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "1897cf849bc1e0244d49da5b881174b9ff8071c119b1e4e70749a549fa051e8a"
+}

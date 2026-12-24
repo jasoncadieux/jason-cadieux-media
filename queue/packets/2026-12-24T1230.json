@@ -1,0 +1,152 @@
+{
+ "slot_id": "2026-12-24T12:30",
+ "platform": "facebook",
+ "tag": "MONEY",
+ "headline": "Wine and spirits are a bit cheaper than last year",
+ "big": "-2.5%",
+ "label": "Distilled spirits bought for home, 12 months to Nov 2026",
+ "meaning": "On a hypothetical $40 bottle of spirits a year ago, 2.5% is $1 less.",
+ "note": "National index. Hypothetical $40; prices vary by store and state.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "Wine and liquor are a little cheaper than last year.\n\nPicking something up for tonight? The Bureau of Labor Statistics has wine bought for home down 1.5% from a year ago and distilled spirits down 2.5%. Beer went the other way, up 1.5%, and drinks bought away from home are up 2.6%. On a hypothetical $40 bottle of spirits last year, 2.5% is $1 less.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+ "originality_element": "wine, spirits and beer at home vs drinks away from home, with a $40 bottle example",
+ "recompute": [
+  {
+   "fn": "pct_of",
+   "args": [
+    40,
+    -2.5
+   ],
+   "expect": -1.0
+  }
+ ],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "c4": "PASS",
+  "c5": "PASS",
+  "c6": "PASS"
+ },
+ "chips": [
+  "Wine at home: -1.5%",
+  "Beer at home: +1.5%",
+  "Drinks out: +2.6%"
+ ],
+ "id": "2026-12-24T1230",
+ "image": "queue/packets/2026-12-24T1230.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "Wine and spirits are a bit cheaper than last year -2.5% Distilled spirits bought for home, 12 months to Nov 2026 On a hypothetical $40 bottle of spirits a year ago, 2.5% is $1 less.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "distilled spirits at home -2.5% y/y",
+   "type": "SOURCED",
+   "value": -2.5,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Distilled spirits at home 0.086 | -2.5 | -0.5 | -0.2 | -0.9 | -0.5",
+   "fetched_at": "2026-12-24T10:48:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "wine at home -1.5% y/y",
+   "type": "SOURCED",
+   "value": -1.5,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Wine at home 0.164 | -1.5 | -0.4 | 0.2 | 0.0 | -0.2",
+   "fetched_at": "2026-12-24T10:48:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "beer at home +1.5% y/y",
+   "type": "SOURCED",
+   "value": 1.5,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Beer, ale, and other malt beverages at home 0.132 | 1.5 | -0.1 | 0.0 | 0.1 | -0.1",
+   "fetched_at": "2026-12-24T10:48:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c4",
+   "text": "alcoholic beverages away from home +2.6% y/y",
+   "type": "SOURCED",
+   "value": 2.6,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Alcoholic beverages away from home 0.435 | 2.6 | 0.0 | -0.1 | 0.2 | 0.0",
+   "fetched_at": "2026-12-24T10:48:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c5",
+   "text": "$40 bottle a year ago",
+   "type": "HYPOTHETICAL",
+   "value": 40,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [],
+   "formula": "",
+   "assumptions": "Hypothetical $40 bottle moving with the spirits index"
+  },
+  {
+   "id": "c6",
+   "text": "$1 less",
+   "type": "DERIVED",
+   "value": -1.0,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "c5"
+   ],
+   "formula": "wallet.pct_of(40,-2.5) = -1.00",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "95ddadf0ee3a4513a995331b5ed4fedfcb13e96714c629f085c083f431781a12"
+}
