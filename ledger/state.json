@@ -411,7 +411,15 @@
    "content_hash": "0c3fe737de3d1a8b5ffaa3bcb604509c6ca3d1ef0562eb53fdb884f377473f9b",
    "epoch": 2,
    "status": "SCHEDULED"
+  },
+  {
+   "attempt_id": "b56b24526bb847c5a47a66dc17974526",
+   "op": "publish_news",
+   "slot": "2026-12-24T10:00",
+   "content_hash": "8a34056f825ae78e636a9aa3c0cc6af0852c25cb28f09debf438b95f529e1e51",
+   "epoch": 2,
+   "status": "SCHEDULED"
   }
  ],
- "version": 153
+ "version": 156
 }
