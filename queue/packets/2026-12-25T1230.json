@@ -1,0 +1,91 @@
+{
+ "slot_id": "2026-12-25T12:30",
+ "platform": "facebook",
+ "tag": "MONEY",
+ "headline": "Renting and subscribing to video costs more",
+ "big": "+6.9%",
+ "label": "Purchase, subscription and rental of video, 12 months to Nov 2026",
+ "meaning": "If movie night runs on rentals or video subscriptions, that piece of it costs more than a year ago.",
+ "note": "National index. Your own plans and prices may differ.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "Movie night at home costs more than last year.\n\nBuying, subscribing to or renting video is up 6.9% from a year ago, per the Bureau of Labor Statistics. Cable, satellite and live streaming TV service rose 2.4%, which is less than the 3.7% for prices overall.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+ "originality_element": "two kinds of at-home viewing compared with all prices",
+ "recompute": [],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS"
+ },
+ "chips": [
+  "Cable and live TV: +2.4%",
+  "All prices: +3.7%"
+ ],
+ "id": "2026-12-25T1230",
+ "image": "queue/packets/2026-12-25T1230.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "Renting and subscribing to video costs more +6.9% Purchase, subscription and rental of video, 12 months to Nov 2026 If movie night runs on rentals or video subscriptions, that piece of it costs more than a year ago.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "video purchase/subscription/rental +6.9% y/y",
+   "type": "SOURCED",
+   "value": 6.9,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Purchase, subscription, and rental of video 0.180 | 6.9 | -0.2 | -2.5 | -0.2 | -0.2",
+   "fetched_at": "2026-12-24T13:18:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "cable, satellite and live streaming TV +2.4% y/y",
+   "type": "SOURCED",
+   "value": 2.4,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Cable, satellite, and live streaming television service 0.594 | 2.4 | -0.8 | 0.6 | 0.7 | -0.5",
+   "fetched_at": "2026-12-24T13:18:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "all items +3.7% y/y",
+   "type": "SOURCED",
+   "value": 3.7,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: All items 100.000 | 3.7 | -0.4 | 0.6 | 0.4 | -0.1",
+   "fetched_at": "2026-12-24T13:18:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "0865d1db0a158c05576d20564c1870b8fd910cf6a2f757335b7ab535a0dba59a"
+}

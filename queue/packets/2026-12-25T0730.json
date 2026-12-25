@@ -1,0 +1,91 @@
+{
+ "slot_id": "2026-12-25T07:30",
+ "platform": "facebook",
+ "tag": "MONEY",
+ "headline": "Milk rose more than cookies this year",
+ "big": "+4.0%",
+ "label": "Milk, 12 months to Nov 2026",
+ "meaning": "The milk half of Santa's plate went up faster than the cookie half.",
+ "note": "National average. Store prices differ.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "Santa's milk went up more than his cookies.\n\nMerry Christmas! The Bureau of Labor Statistics has milk up 4.0% from a year ago and cookies up 1.8%. Prices overall rose 3.7%, so milk ran a little ahead of that and cookies stayed well under it.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+ "originality_element": "milk vs cookies on Christmas morning, against all prices",
+ "recompute": [],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS"
+ },
+ "chips": [
+  "Cookies: +1.8%",
+  "All prices: +3.7%"
+ ],
+ "id": "2026-12-25T0730",
+ "image": "queue/packets/2026-12-25T0730.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "Milk rose more than cookies this year +4.0% Milk, 12 months to Nov 2026 The milk half of Santa's plate went up faster than the cookie half.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "milk +4.0% y/y",
+   "type": "SOURCED",
+   "value": 4.0,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Milk 0.187 | 4.0 | 1.1 | -2.0 | -0.3 | 1.1",
+   "fetched_at": "2026-12-24T13:18:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "cookies +1.8% y/y",
+   "type": "SOURCED",
+   "value": 1.8,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Cookies - | 1.8 | -0.6 | -1.2 | 1.5 | -0.6",
+   "fetched_at": "2026-12-24T13:18:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "all items +3.7% y/y",
+   "type": "SOURCED",
+   "value": 3.7,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: All items 100.000 | 3.7 | -0.4 | 0.6 | 0.4 | -0.1",
+   "fetched_at": "2026-12-24T13:18:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "607080b21552a03619555bc03237031eda61ce2455ac6dc6992e6df5c2989180"
+}

@@ -1,0 +1,91 @@
+{
+ "slot_id": "2026-12-25T20:00",
+ "platform": "facebook",
+ "tag": "MONEY",
+ "headline": "Leftover sandwiches: bread up, cheese down",
+ "big": "+4.1%",
+ "label": "Bread, 12 months to Nov 2026",
+ "meaning": "Bread for tomorrow's sandwich costs more than a year ago, while cheese eased a little.",
+ "note": "National averages. Store prices differ.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "Leftover sandwich tonight? Bread's up, cheese is down.\n\nThe Bureau of Labor Statistics has bread up 4.1% from a year ago. Cheese and related products are down 1.2%. For comparison, prices overall rose 3.7%.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+ "originality_element": "leftover sandwich framing: bread and cheese moving opposite ways",
+ "recompute": [],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS"
+ },
+ "chips": [
+  "Cheese: -1.2%",
+  "All prices: +3.7%"
+ ],
+ "id": "2026-12-25T2000",
+ "image": "queue/packets/2026-12-25T2000.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "Leftover sandwiches: bread up, cheese down +4.1% Bread, 12 months to Nov 2026 Bread for tomorrow's sandwich costs more than a year ago, while cheese eased a little.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "bread +4.1% y/y",
+   "type": "SOURCED",
+   "value": 4.1,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Bread 0.169 | 4.1 | 1.9 | -0.1 | -0.6 | 1.9",
+   "fetched_at": "2026-12-24T13:18:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "cheese and related products -1.2% y/y",
+   "type": "SOURCED",
+   "value": -1.2,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Cheese and related products 0.250 | -1.2 | -2.6 | 0.2 | 1.3 | -2.6",
+   "fetched_at": "2026-12-24T13:18:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "all items +3.7% y/y",
+   "type": "SOURCED",
+   "value": 3.7,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: All items 100.000 | 3.7 | -0.4 | 0.6 | 0.4 | -0.1",
+   "fetched_at": "2026-12-24T13:18:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "f07ac7ccf17439e14365f5da678fd49ad31d237f791e1d2c5ba91cf1f914040c"
+}

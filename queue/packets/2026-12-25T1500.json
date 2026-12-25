@@ -1,0 +1,103 @@
+{
+ "slot_id": "2026-12-25T15:00",
+ "platform": "facebook",
+ "tag": "EXPLAINER",
+ "headline": "A new bike costs a bit more than last year",
+ "big": "+$12",
+ "label": "Extra on a hypothetical $300 bike at the 4.0% yearly change",
+ "meaning": "A $300 bike a year ago works out to about $312 now, if it moved with the national average.",
+ "note": "Hypothetical $300. The index covers sports vehicles including bicycles, not one bike or store.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "A new bike under the tree costs a bit more.\n\nThe Bureau of Labor Statistics group that includes bicycles is up 4.0% from a year ago. Take a hypothetical $300 bike: 4.0% is $12, so about $312. It's a national average for the whole group, so the price at your shop can be different.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+ "originality_element": "yearly index change turned into dollars on a $300 gift",
+ "recompute": [
+  {
+   "fn": "pct_of",
+   "args": [
+    300,
+    4.0
+   ],
+   "expect": 12
+  }
+ ],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS"
+ },
+ "chips": [
+  "4.0% in a year",
+  "$300 to about $312"
+ ],
+ "id": "2026-12-25T1500",
+ "image": "queue/packets/2026-12-25T1500.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "A new bike costs a bit more than last year +$12 Extra on a hypothetical $300 bike at the 4.0% yearly change A $300 bike a year ago works out to about $312 now, if it moved with the national average.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "sports vehicles including bicycles +4.0% y/y",
+   "type": "SOURCED",
+   "value": 4.0,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Sports vehicles including bicycles 0.289 | 4.0 | -2.4 | 0.9 | -0.7 | -2.4",
+   "fetched_at": "2026-12-24T13:18:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "$300 bike a year ago",
+   "type": "HYPOTHETICAL",
+   "value": 300,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [],
+   "formula": "",
+   "assumptions": "Hypothetical $300 bike moving with the index"
+  },
+  {
+   "id": "c3",
+   "text": "$12 more, about $312",
+   "type": "DERIVED",
+   "value": 12,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "c2"
+   ],
+   "formula": "wallet.pct_of(300,4.0) = 12; 300+12 = 312",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "8fc98a0983211238341fc3553785737c50f00801846c275e0df548514980ebd5"
+}
