@@ -1,0 +1,91 @@
+{
+ "slot_id": "2026-12-26T07:30",
+ "platform": "facebook",
+ "tag": "MONEY",
+ "headline": "Bacon is cheaper than a year ago",
+ "big": "-3.9%",
+ "label": "Bacon and related products, 12 months to Nov 2026",
+ "meaning": "A bit of relief for the weekend breakfast, while prices overall went up.",
+ "note": "National average. Store prices differ.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "Good news for brunch: bacon got cheaper.\n\nThe Bureau of Labor Statistics has bacon and related products down 3.9% from a year ago. Breakfast sausage barely moved, up 0.6%, while prices overall rose 3.7%.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+ "originality_element": "a weekend breakfast plate compared with all prices",
+ "recompute": [],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS"
+ },
+ "chips": [
+  "Breakfast sausage: +0.6%",
+  "All prices: +3.7%"
+ ],
+ "id": "2026-12-26T0730",
+ "image": "queue/packets/2026-12-26T0730.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "Bacon is cheaper than a year ago -3.9% Bacon and related products, 12 months to Nov 2026 A bit of relief for the weekend breakfast, while prices overall went up.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "bacon and related products -3.9% y/y",
+   "type": "SOURCED",
+   "value": -3.9,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Bacon and related products - | -3.9 | -3.5 | -0.5 | -0.5 | -2.3",
+   "fetched_at": "2026-12-25T05:30:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "breakfast sausage +0.6% y/y",
+   "type": "SOURCED",
+   "value": 0.6,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Breakfast sausage and related products - | 0.6 | -5.7 | 1.0 | 1.3 | -3.1",
+   "fetched_at": "2026-12-25T05:30:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "all items +3.7% y/y",
+   "type": "SOURCED",
+   "value": 3.7,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: All items 100.000 | 3.7 | -0.4 | 0.6 | 0.4 | -0.1",
+   "fetched_at": "2026-12-25T05:30:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "f318ecc34a398359798c56bb203040575e063a3ec018e8b96573234768ac49e3"
+}

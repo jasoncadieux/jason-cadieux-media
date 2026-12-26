@@ -1,0 +1,119 @@
+{
+ "slot_id": "2026-12-26T15:00",
+ "platform": "facebook",
+ "tag": "EXPLAINER",
+ "headline": "Club fees went up less than prices overall",
+ "big": "+$0.95",
+ "label": "Extra per month on a hypothetical $50 fee at the 1.9% yearly change",
+ "meaning": "A $50 monthly fee a year ago works out to about $50.95 now, if it moved with the national average.",
+ "note": "Hypothetical $50. The index covers club memberships and participant sports fees, not one gym or club.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "Club fees went up less than prices overall.\n\nThinking about signing up for something in January? The Bureau of Labor Statistics group that covers club memberships and participant sports fees is up 1.9% from a year ago, against 3.7% for all prices. On a hypothetical $50 a month, that's 95 cents more, or $11.40 over a year. Your own club may charge something different.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+ "originality_element": "yearly index change turned into dollars on a January sign-up",
+ "recompute": [
+  {
+   "fn": "pct_of",
+   "args": [
+    50,
+    1.9
+   ],
+   "expect": 0.95
+  }
+ ],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "c4": "PASS"
+ },
+ "chips": [
+  "1.9% in a year",
+  "$11.40 more over 12 months"
+ ],
+ "id": "2026-12-26T1500",
+ "image": "queue/packets/2026-12-26T1500.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "Club fees went up less than prices overall +$0.95 Extra per month on a hypothetical $50 fee at the 1.9% yearly change A $50 monthly fee a year ago works out to about $50.95 now, if it moved with the national average.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "club memberships and participant sports fees +1.9% y/y",
+   "type": "SOURCED",
+   "value": 1.9,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Club membership for shopping clubs, fraternal, or other organizations, or participant sports fees 0.744 | 1.9 | 0.2 | 0.8 | 1.2 | -0.1",
+   "fetched_at": "2026-12-25T05:30:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "all items +3.7% y/y",
+   "type": "SOURCED",
+   "value": 3.7,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: All items 100.000 | 3.7 | -0.4 | 0.6 | 0.4 | -0.1",
+   "fetched_at": "2026-12-25T05:30:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "$50 monthly fee a year ago",
+   "type": "HYPOTHETICAL",
+   "value": 50,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [],
+   "formula": "",
+   "assumptions": "Hypothetical $50 monthly fee moving with the index"
+  },
+  {
+   "id": "c4",
+   "text": "$0.95 more a month, $11.40 over 12 months, about $50.95",
+   "type": "DERIVED",
+   "value": 0.95,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "c3"
+   ],
+   "formula": "wallet.pct_of(50,1.9) = 0.95; 0.95*12 = 11.40",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "45ae6e7cfa527466830198677bd75d49d74e6424c1bbc22d17ced77f6c0393b7"
+}

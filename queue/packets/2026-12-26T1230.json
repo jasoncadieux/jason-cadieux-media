@@ -1,0 +1,91 @@
+{
+ "slot_id": "2026-12-26T12:30",
+ "platform": "facebook",
+ "tag": "MONEY",
+ "headline": "Soda rose more than snacks",
+ "big": "+5.4%",
+ "label": "Carbonated drinks, 12 months to Nov 2026",
+ "meaning": "For a New Year's Eve shop, the drinks went up more than the snacks.",
+ "note": "National averages. Store prices differ.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "Soda went up more than snacks over the past year.\n\nShopping for New Year's Eve? The Bureau of Labor Statistics has carbonated drinks up 5.4% from a year ago and snacks up 2.6%. Prices overall rose 3.7%, so soda ran ahead and snacks stayed behind.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+ "originality_element": "party drinks versus party snacks before New Year's Eve",
+ "recompute": [],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS"
+ },
+ "chips": [
+  "Snacks: +2.6%",
+  "All prices: +3.7%"
+ ],
+ "id": "2026-12-26T1230",
+ "image": "queue/packets/2026-12-26T1230.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "Soda rose more than snacks +5.4% Carbonated drinks, 12 months to Nov 2026 For a New Year's Eve shop, the drinks went up more than the snacks.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "carbonated drinks +5.4% y/y",
+   "type": "SOURCED",
+   "value": 5.4,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Carbonated drinks 0.331 | 5.4 | -1.2 | 1.5 | -0.3 | 0.2",
+   "fetched_at": "2026-12-25T05:30:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "snacks +2.6% y/y",
+   "type": "SOURCED",
+   "value": 2.6,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Snacks 0.362 | 2.6 | 0.8 | -1.6 | 1.0 | 1.6",
+   "fetched_at": "2026-12-25T05:30:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "all items +3.7% y/y",
+   "type": "SOURCED",
+   "value": 3.7,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: All items 100.000 | 3.7 | -0.4 | 0.6 | 0.4 | -0.1",
+   "fetched_at": "2026-12-25T05:30:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "dee4882eb8d9b452c65620c5d846c03350a2b1e70b585de2f9a9a8623419b34b"
+}

@@ -1,0 +1,90 @@
+{
+ "slot_id": "2026-12-26T20:00",
+ "platform": "facebook",
+ "tag": "MONEY",
+ "headline": "Fewer people are stuck in part-time work",
+ "big": "4.5M",
+ "label": "Working part time for economic reasons, Nov 2026",
+ "meaning": "These are people who would have preferred full-time work, because of cut hours or no full-time job.",
+ "note": "Seasonally adjusted survey estimate. One month of data.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 Employment Situation",
+ "caption": "Fewer people are stuck in part-time work.\n\nIn November, 4.5 million people were working part time but would have preferred full time, according to the Bureau of Labor Statistics. That's 384,000 fewer than the month before, more than undoing October's rise. The group includes people whose hours were cut and people who couldn't find a full-time job.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 Employment Situation.",
+ "first_comment": "Source: https://www.bls.gov/news.release/empsit.nr0.htm",
+ "originality_element": "explains who is counted, beyond the unemployment rate",
+ "recompute": [],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS"
+ },
+ "chips": [
+  "384,000 fewer than in October"
+ ],
+ "id": "2026-12-26T2000",
+ "image": "queue/packets/2026-12-26T2000.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "Fewer people are stuck in part-time work 4.5M Working part time for economic reasons, Nov 2026 These are people who would have preferred full-time work, because of cut hours or no full-time job.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "4.5 million part time for economic reasons",
+   "type": "SOURCED",
+   "value": 4500000,
+   "unit": "people",
+   "period": "Nov 2026",
+   "source_id": "bls.empsit.news_release",
+   "evidence": "'The number of people employed part time for economic reasons decreased by 384,000 to 4.5 million' in November, more than offsetting a rise in the prior month",
+   "fetched_at": "2026-12-25T14:18:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "down 384,000 from October",
+   "type": "SOURCED",
+   "value": 384000,
+   "unit": "people",
+   "period": "Nov 2026",
+   "source_id": "bls.empsit.news_release",
+   "evidence": "'decreased by 384,000 to 4.5 million in November', more than offsetting a rise in the prior month",
+   "fetched_at": "2026-12-25T14:18:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "preferred full time; hours cut or could not find full time",
+   "type": "SOURCED",
+   "value": 4500000,
+   "unit": "people",
+   "period": "Nov 2026",
+   "source_id": "bls.empsit.news_release",
+   "evidence": "'These individuals would have preferred full-time employment but were working part time' because their hours had been reduced or they were unable to find full-time jobs",
+   "fetched_at": "2026-12-25T14:18:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "15a18b8094d3213bd6c919b437a7aaeb585b33c4fd68bdbd1a14dbc640725e07"
+}

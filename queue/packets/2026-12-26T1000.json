@@ -1,0 +1,74 @@
+{
+ "slot_id": "2026-12-26T10:00",
+ "platform": "facebook",
+ "tag": "HOUSING",
+ "headline": "Natural gas costs a bit more than a year ago",
+ "big": "+3.5%",
+ "label": "Utility (piped) gas service, 12 months to Nov 2026",
+ "meaning": "If your home heats with gas, its price rose about as much as prices in general.",
+ "note": "National index. Your bill also depends on your local rate and how much you use.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "Gas heat costs a bit more than a year ago.\n\nThe Bureau of Labor Statistics has piped gas service up 3.5% over 12 months, close to the 3.7% for prices overall. That's the price index, not your bill. What you pay also depends on your local rate and how much you use.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+ "originality_element": "home heating gas during winter, price versus bill",
+ "recompute": [],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS"
+ },
+ "chips": [
+  "All prices: +3.7%"
+ ],
+ "id": "2026-12-26T1000",
+ "image": "queue/packets/2026-12-26T1000.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "Natural gas costs a bit more than a year ago +3.5% Utility (piped) gas service, 12 months to Nov 2026 If your home heats with gas, its price rose about as much as prices in general.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "utility piped gas +3.5% y/y",
+   "type": "SOURCED",
+   "value": 3.5,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Utility (piped) gas service 0.730 | 3.5 | 1.1 | -0.3 | -0.8 | -1.7",
+   "fetched_at": "2026-12-25T05:30:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "all items +3.7% y/y",
+   "type": "SOURCED",
+   "value": 3.7,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: All items 100.000 | 3.7 | -0.4 | 0.6 | 0.4 | -0.1",
+   "fetched_at": "2026-12-25T05:30:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "83ef9fb97ede10a6569ac5e31430cba2aceab3aca127ad2dba4e6852b38f1512"
+}
