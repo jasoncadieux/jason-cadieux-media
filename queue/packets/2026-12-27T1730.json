@@ -1,0 +1,74 @@
+{
+ "slot_id": "2026-12-27T17:30",
+ "platform": "facebook",
+ "tag": "HOUSING",
+ "headline": "Moving and storage got a little cheaper",
+ "big": "-1.3%",
+ "label": "Moving, storage and freight expense, 12 months to Nov 2026",
+ "meaning": "Planning a move? The national price index for it slipped while prices overall went up.",
+ "note": "National index for a small category. Quotes vary by mover, distance and date.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "Moving and storage got a bit cheaper.\n\nThe Bureau of Labor Statistics group for moving, storage and freight is down 1.3% from a year ago. Prices overall went the other way, up 3.7%. It's a national index, so the quote you get from a mover can still be higher.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+ "originality_element": "a household cost that moved against overall inflation",
+ "recompute": [],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS"
+ },
+ "chips": [
+  "All prices: +3.7%"
+ ],
+ "id": "2026-12-27T1730",
+ "image": "queue/packets/2026-12-27T1730.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "Moving and storage got a little cheaper -1.3% Moving, storage and freight expense, 12 months to Nov 2026 Planning a move? The national price index for it slipped while prices overall went up.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "moving, storage, freight expense -1.3% y/y",
+   "type": "SOURCED",
+   "value": -1.3,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Moving, storage, freight expense 0.074 | -1.3 | 0.4 | -2.3 | 3.0 | 1.4",
+   "fetched_at": "2026-12-26T21:41:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "all items +3.7% y/y",
+   "type": "SOURCED",
+   "value": 3.7,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: All items 100.000 | 3.7 | -0.4 | 0.6 | 0.4 | -0.1",
+   "fetched_at": "2026-12-26T21:41:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "83b9b7a7774f2e3ecb4eeb14e46c1a5d9ea2bab81a922f388318253adb313ead"
+}

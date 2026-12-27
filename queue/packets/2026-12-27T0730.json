@@ -1,0 +1,91 @@
+{
+ "slot_id": "2026-12-27T07:30",
+ "platform": "facebook",
+ "tag": "MONEY",
+ "headline": "Dental prices rose faster than prices overall",
+ "big": "+5.9%",
+ "label": "Dental services, 12 months to Nov 2026",
+ "meaning": "A visit to the dentist is one of the costs that ran ahead of general inflation this past year.",
+ "note": "National index. Your bill depends on your dentist and your coverage.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "The dentist costs more than a year ago.\n\nThe Bureau of Labor Statistics has dental services up 5.9% over 12 months. Medical care as a whole is up only 1.6%, and prices overall are up 3.7%. What you actually pay depends on your dentist and your coverage.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+ "originality_element": "dental set against all medical care and all prices",
+ "recompute": [],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS"
+ },
+ "chips": [
+  "All medical care: +1.6%",
+  "All prices: +3.7%"
+ ],
+ "id": "2026-12-27T0730",
+ "image": "queue/packets/2026-12-27T0730.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "Dental prices rose faster than prices overall +5.9% Dental services, 12 months to Nov 2026 A visit to the dentist is one of the costs that ran ahead of general inflation this past year.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "dental services +5.9% y/y",
+   "type": "SOURCED",
+   "value": 5.9,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Dental services 0.918 | 5.9 | -0.4 | 0.5 | 0.8 | -0.4",
+   "fetched_at": "2026-12-26T21:41:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "medical care +1.6% y/y",
+   "type": "SOURCED",
+   "value": 1.6,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "CPI news release text: over the last year 'medical care (+1.6 percent)'",
+   "fetched_at": "2026-12-26T16:57:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "all items +3.7% y/y",
+   "type": "SOURCED",
+   "value": 3.7,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "'The all items index rose 3.7 percent for the 12 months ending November.'",
+   "fetched_at": "2026-12-26T16:57:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "8ad816d56a1f8e2cc6954ddffd00612352baf2f48bd723437ae9b0c1908acd76"
+}

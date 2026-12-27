@@ -1,0 +1,91 @@
+{
+ "slot_id": "2026-12-27T10:00",
+ "platform": "facebook",
+ "tag": "HOUSING",
+ "headline": "Fewer new homes have sold this year",
+ "big": "-6%",
+ "label": "New houses sold, January to November 2026 vs. the same months of 2025",
+ "meaning": "Builders have sold fewer new houses this year than they had by the same point last year.",
+ "note": "Estimates, not seasonally adjusted. December is not in yet, and figures can be revised.",
+ "source": "Source: U.S. Census Bureau and HUD, New Residential Sales, Nov 2026",
+ "caption": "Fewer new homes have sold this year than last.\n\nCensus and HUD put January through November at about 584,000 new houses sold. Over the same months of 2025 it was 622,000, so this year is running about 6% behind. December still has to come in.\n\nSource: U.S. Census Bureau and HUD, New Residential Sales, Nov 2026.",
+ "first_comment": "Source: https://www.census.gov/construction/nrs/pdf/newressales.pdf",
+ "originality_element": "year-to-date total instead of one noisy month",
+ "recompute": [],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS"
+ },
+ "chips": [
+  "2026: 584,000",
+  "2025: 622,000"
+ ],
+ "id": "2026-12-27T1000",
+ "image": "queue/packets/2026-12-27T1000.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "Fewer new homes have sold this year -6% New houses sold, January to November 2026 vs. the same months of 2025 Builders have sold fewer new houses this year than they had by the same point last year.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "584,000 new houses sold Jan-Nov 2026",
+   "type": "SOURCED",
+   "value": 584000,
+   "unit": "houses",
+   "period": "Jan-Nov 2026",
+   "source_id": "census.new_res_sales",
+   "evidence": "Table 1b not seasonally adjusted, houses sold (thousands), year to date: 2025 = 622 | 2026 = 584 | year to date percent change -6.0% (90% CI \u00b13.6)",
+   "fetched_at": "2026-12-27T10:46:00+00:00",
+   "status": "preliminary",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "622,000 new houses sold Jan-Nov 2025",
+   "type": "SOURCED",
+   "value": 622000,
+   "unit": "houses",
+   "period": "Jan-Nov 2025",
+   "source_id": "census.new_res_sales",
+   "evidence": "Table 1b not seasonally adjusted, houses sold (thousands), year to date: 2025 = 622 | 2026 = 584 | year to date percent change -6.0% (90% CI \u00b13.6)",
+   "fetched_at": "2026-12-27T10:46:00+00:00",
+   "status": "preliminary",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "year to date -6.0%",
+   "type": "SOURCED",
+   "value": -6.0,
+   "unit": "%",
+   "period": "Jan-Nov 2026",
+   "source_id": "census.new_res_sales",
+   "evidence": "Table 1b not seasonally adjusted, houses sold (thousands), year to date: 2025 = 622 | 2026 = 584 | year to date percent change -6.0% (90% CI \u00b13.6)",
+   "fetched_at": "2026-12-27T10:46:00+00:00",
+   "status": "preliminary",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "98e430d5ff4a39fd853a185e221955c418d443606fec43b58b4f31c4bd21a92a"
+}

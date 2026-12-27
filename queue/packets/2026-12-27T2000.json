@@ -1,0 +1,94 @@
+{
+ "slot_id": "2026-12-27T20:00",
+ "platform": "facebook",
+ "tag": "MONEY",
+ "headline": "A Social Security work credit takes more pay in 2027",
+ "big": "$1,970",
+ "label": "Earnings for one quarter of coverage (work credit) in 2027",
+ "meaning": "That is $80 more in earnings per credit than in 2026.",
+ "note": "A quarter of coverage is often called a work credit.",
+ "source": "Source: Social Security Administration, 2027 COLA fact sheet",
+ "caption": "Earning a Social Security credit takes a bit more pay next year.\n\nIn 2027, one quarter of coverage, what most of us call a work credit, takes $1,970 in earnings. In 2026 it's $1,890, so that's $80 more. Those credits are how you qualify for benefits.\n\nSource: Social Security Administration, 2027 COLA fact sheet.",
+ "first_comment": "Source: https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+ "originality_element": "the small eligibility number behind the yearly COLA news",
+ "recompute": [],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS"
+ },
+ "chips": [
+  "2026: $1,890",
+  "$80 more"
+ ],
+ "id": "2026-12-27T2000",
+ "image": "queue/packets/2026-12-27T2000.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "A Social Security work credit takes more pay in 2027 $1,970 Earnings for one quarter of coverage (work credit) in 2027 That is $80 more in earnings per credit than in 2026.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "$1,970 per quarter of coverage in 2027",
+   "type": "SOURCED",
+   "value": 1970,
+   "unit": "USD",
+   "period": "2027",
+   "source_id": "ssa.press",
+   "evidence": "2027 COLA fact sheet, Quarter of Coverage: 2026 $1,890 | 2027 $1,970",
+   "fetched_at": "2026-12-27T10:48:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "$1,890 in 2026",
+   "type": "SOURCED",
+   "value": 1890,
+   "unit": "USD",
+   "period": "2026",
+   "source_id": "ssa.press",
+   "evidence": "2027 COLA fact sheet, Quarter of Coverage: 2026 $1,890 | 2027 $1,970",
+   "fetched_at": "2026-12-27T10:48:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "$80 more",
+   "type": "DERIVED",
+   "value": 80,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "c2"
+   ],
+   "formula": "1970-1890 = 80",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "ef01b08a48cd4bf2c5733e8f1a752a4bf5c240a1ddaf86d115c8f6df19914bcc"
+}

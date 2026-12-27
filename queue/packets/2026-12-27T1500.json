@@ -1,0 +1,103 @@
+{
+ "slot_id": "2026-12-27T15:00",
+ "platform": "facebook",
+ "tag": "EXPLAINER",
+ "headline": "What a 3% rent increase adds up to",
+ "big": "+$45",
+ "label": "Extra per month on a hypothetical $1,500 rent at the 3.0% yearly change",
+ "meaning": "Over 12 months that is $540 more on the same hypothetical rent.",
+ "note": "Hypothetical $1,500. National average; your lease may differ.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "Rent is still going up, about 3% in a year.\n\nThe Bureau of Labor Statistics has rent of primary residence up 3.0% from a year ago. On a hypothetical $1,500 rent, that's $45 more a month, or $540 over 12 months. It's a national average, so your own lease could look very different.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+ "originality_element": "yearly rent index turned into monthly and annual dollars",
+ "recompute": [
+  {
+   "fn": "pct_of",
+   "args": [
+    1500,
+    3.0
+   ],
+   "expect": 45
+  }
+ ],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS"
+ },
+ "chips": [
+  "3.0% in a year",
+  "$540 more over 12 months"
+ ],
+ "id": "2026-12-27T1500",
+ "image": "queue/packets/2026-12-27T1500.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "What a 3% rent increase adds up to +$45 Extra per month on a hypothetical $1,500 rent at the 3.0% yearly change Over 12 months that is $540 more on the same hypothetical rent.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "rent of primary residence +3.0% y/y",
+   "type": "SOURCED",
+   "value": 3.0,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Rent of primary residence 7.713 | 3.0 | 0.2 | 0.2 | 0.2 | 0.2",
+   "fetched_at": "2026-12-26T21:41:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "$1,500 monthly rent a year ago",
+   "type": "HYPOTHETICAL",
+   "value": 1500,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [],
+   "formula": "",
+   "assumptions": "Hypothetical $1,500 monthly rent moving with the national index"
+  },
+  {
+   "id": "c3",
+   "text": "$45 more a month, $540 over 12 months",
+   "type": "DERIVED",
+   "value": 45,
+   "unit": "",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "c2"
+   ],
+   "formula": "wallet.pct_of(1500,3.0) = 45; 45*12 = 540",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "843c7cf95504dc43667e927090bf1f72890ae66f60af522c30cae463f4a5e242"
+}

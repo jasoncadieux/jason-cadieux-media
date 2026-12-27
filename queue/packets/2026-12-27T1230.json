@@ -1,0 +1,91 @@
+{
+ "slot_id": "2026-12-27T12:30",
+ "platform": "facebook",
+ "tag": "MONEY",
+ "headline": "Cash gifts to charity can count even if you don't itemize",
+ "big": "$1,000",
+ "label": "Most non-itemizers can deduct for 2026 in qualifying cash gifts ($2,000 married filing jointly)",
+ "meaning": "This applies to cash given during 2026. The year ends Thursday.",
+ "note": "Qualified charities only. Goods don't count. Donor advised funds and supporting organizations are excluded.",
+ "source": "Source: IRS, IR-2026-135, Nov 10, 2026",
+ "caption": "Cash you gave to charity this year may count at tax time.\n\nStarting with tax year 2026, the IRS says people who don't itemize can deduct up to $1,000 in qualifying cash gifts, or $2,000 for married couples filing jointly. Donated goods don't count. Neither do gifts to donor advised funds or supporting organizations. And 2026 ends Thursday.\n\nSource: IRS, IR-2026-135.",
+ "first_comment": "Source: https://www.irs.gov/newsroom/irs-reminder-permanent-charitable-contribution-deduction-begins-for-returns-filed-next-year-for-taxpayers-who-do-not-itemize",
+ "originality_element": "year-end timing for people who take the standard deduction",
+ "recompute": [],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS"
+ },
+ "chips": [
+  "Cash only",
+  "Married filing jointly: $2,000"
+ ],
+ "id": "2026-12-27T1230",
+ "image": "queue/packets/2026-12-27T1230.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "Cash gifts to charity can count even if you don't itemize $1,000 Most non-itemizers can deduct for 2026 in qualifying cash gifts ($2,000 married filing jointly) This applies to cash given during 2026. The year ends Thursday.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "up to $1,000 qualifying cash, tax year 2026, non-itemizers",
+   "type": "SOURCED",
+   "value": 1000,
+   "unit": "USD",
+   "period": "tax year 2026",
+   "source_id": "irs.newsroom",
+   "evidence": "IR-2026-135: 'Beginning with tax year 2026, individuals who do not itemize may deduct up to $1,000' in qualifying cash contributions",
+   "fetched_at": "2026-12-26T20:45:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "$2,000 married filing jointly",
+   "type": "SOURCED",
+   "value": 2000,
+   "unit": "USD",
+   "period": "tax year 2026",
+   "source_id": "irs.newsroom",
+   "evidence": "IR-2026-135: 'or $2,000 for married couples filing jointly'",
+   "fetched_at": "2026-12-26T20:45:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "cash only; donor advised funds and supporting organizations excluded",
+   "type": "SOURCED",
+   "value": 2026,
+   "unit": "tax year",
+   "period": "tax year 2026",
+   "source_id": "irs.newsroom",
+   "evidence": "IR-2026-135: 'Noncash contributions do not qualify.'; cash to supporting organizations or to establish or maintain a donor advised fund is excluded; 'contributions made during 2026'",
+   "fetched_at": "2026-12-26T20:45:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "6ea43deaa9d12249d369961acd2c060381a9b4d184b7510db099433d3caa7a8f"
+}

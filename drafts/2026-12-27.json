@@ -1,0 +1,371 @@
+{
+ "posts": [
+  {
+   "slot_id": "2026-12-27T07:30",
+   "platform": "facebook",
+   "tag": "MONEY",
+   "headline": "Dental prices rose faster than prices overall",
+   "big": "+5.9%",
+   "label": "Dental services, 12 months to Nov 2026",
+   "meaning": "A visit to the dentist is one of the costs that ran ahead of general inflation this past year.",
+   "note": "National index. Your bill depends on your dentist and your coverage.",
+   "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+   "caption": "The dentist costs more than a year ago.\n\nThe Bureau of Labor Statistics has dental services up 5.9% over 12 months. Medical care as a whole is up only 1.6%, and prices overall are up 3.7%. What you actually pay depends on your dentist and your coverage.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+   "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+   "originality_element": "dental set against all medical care and all prices",
+   "recompute": [],
+   "claims": [
+    {
+     "id": "c1",
+     "text": "dental services +5.9% y/y",
+     "type": "SOURCED",
+     "value": 5.9,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Dental services 0.918 | 5.9 | -0.4 | 0.5 | 0.8 | -0.4",
+     "fetched_at": "2026-12-26T21:41:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "medical care +1.6% y/y",
+     "type": "SOURCED",
+     "value": 1.6,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "CPI news release text: over the last year 'medical care (+1.6 percent)'",
+     "fetched_at": "2026-12-26T16:57:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "all items +3.7% y/y",
+     "type": "SOURCED",
+     "value": 3.7,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "'The all items index rose 3.7 percent for the 12 months ending November.'",
+     "fetched_at": "2026-12-26T16:57:00+00:00",
+     "status": "final"
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS"
+   },
+   "chips": [
+    "All medical care: +1.6%",
+    "All prices: +3.7%"
+   ]
+  },
+  {
+   "slot_id": "2026-12-27T10:00",
+   "platform": "facebook",
+   "tag": "HOUSING",
+   "headline": "Fewer new homes have sold this year",
+   "big": "-6%",
+   "label": "New houses sold, January to November 2026 vs. the same months of 2025",
+   "meaning": "Builders have sold fewer new houses this year than they had by the same point last year.",
+   "note": "Estimates, not seasonally adjusted. December is not in yet, and figures can be revised.",
+   "source": "Source: U.S. Census Bureau and HUD, New Residential Sales, Nov 2026",
+   "caption": "Fewer new homes have sold this year than last.\n\nCensus and HUD put January through November at about 584,000 new houses sold. Over the same months of 2025 it was 622,000, so this year is running about 6% behind. December still has to come in.\n\nSource: U.S. Census Bureau and HUD, New Residential Sales, Nov 2026.",
+   "first_comment": "Source: https://www.census.gov/construction/nrs/pdf/newressales.pdf",
+   "originality_element": "year-to-date total instead of one noisy month",
+   "recompute": [],
+   "claims": [
+    {
+     "id": "c1",
+     "text": "584,000 new houses sold Jan-Nov 2026",
+     "type": "SOURCED",
+     "value": 584000,
+     "unit": "houses",
+     "period": "Jan-Nov 2026",
+     "source_id": "census.new_res_sales",
+     "evidence": "Table 1b not seasonally adjusted, houses sold (thousands), year to date: 2025 = 622 | 2026 = 584 | year to date percent change -6.0% (90% CI \u00b13.6)",
+     "fetched_at": "2026-12-27T10:46:00+00:00",
+     "status": "preliminary"
+    },
+    {
+     "id": "c2",
+     "text": "622,000 new houses sold Jan-Nov 2025",
+     "type": "SOURCED",
+     "value": 622000,
+     "unit": "houses",
+     "period": "Jan-Nov 2025",
+     "source_id": "census.new_res_sales",
+     "evidence": "Table 1b not seasonally adjusted, houses sold (thousands), year to date: 2025 = 622 | 2026 = 584 | year to date percent change -6.0% (90% CI \u00b13.6)",
+     "fetched_at": "2026-12-27T10:46:00+00:00",
+     "status": "preliminary"
+    },
+    {
+     "id": "c3",
+     "text": "year to date -6.0%",
+     "type": "SOURCED",
+     "value": -6.0,
+     "unit": "%",
+     "period": "Jan-Nov 2026",
+     "source_id": "census.new_res_sales",
+     "evidence": "Table 1b not seasonally adjusted, houses sold (thousands), year to date: 2025 = 622 | 2026 = 584 | year to date percent change -6.0% (90% CI \u00b13.6)",
+     "fetched_at": "2026-12-27T10:46:00+00:00",
+     "status": "preliminary"
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS"
+   },
+   "chips": [
+    "2026: 584,000",
+    "2025: 622,000"
+   ]
+  },
+  {
+   "slot_id": "2026-12-27T12:30",
+   "platform": "facebook",
+   "tag": "MONEY",
+   "headline": "Cash gifts to charity can count even if you don't itemize",
+   "big": "$1,000",
+   "label": "Most non-itemizers can deduct for 2026 in qualifying cash gifts ($2,000 married filing jointly)",
+   "meaning": "This applies to cash given during 2026. The year ends Thursday.",
+   "note": "Qualified charities only. Goods don't count. Donor advised funds and supporting organizations are excluded.",
+   "source": "Source: IRS, IR-2026-135, Nov 10, 2026",
+   "caption": "Cash you gave to charity this year may count at tax time.\n\nStarting with tax year 2026, the IRS says people who don't itemize can deduct up to $1,000 in qualifying cash gifts, or $2,000 for married couples filing jointly. Donated goods don't count. Neither do gifts to donor advised funds or supporting organizations. And 2026 ends Thursday.\n\nSource: IRS, IR-2026-135.",
+   "first_comment": "Source: https://www.irs.gov/newsroom/irs-reminder-permanent-charitable-contribution-deduction-begins-for-returns-filed-next-year-for-taxpayers-who-do-not-itemize",
+   "originality_element": "year-end timing for people who take the standard deduction",
+   "recompute": [],
+   "claims": [
+    {
+     "id": "c1",
+     "text": "up to $1,000 qualifying cash, tax year 2026, non-itemizers",
+     "type": "SOURCED",
+     "value": 1000,
+     "unit": "USD",
+     "period": "tax year 2026",
+     "source_id": "irs.newsroom",
+     "evidence": "IR-2026-135: 'Beginning with tax year 2026, individuals who do not itemize may deduct up to $1,000' in qualifying cash contributions",
+     "fetched_at": "2026-12-26T20:45:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "$2,000 married filing jointly",
+     "type": "SOURCED",
+     "value": 2000,
+     "unit": "USD",
+     "period": "tax year 2026",
+     "source_id": "irs.newsroom",
+     "evidence": "IR-2026-135: 'or $2,000 for married couples filing jointly'",
+     "fetched_at": "2026-12-26T20:45:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "cash only; donor advised funds and supporting organizations excluded",
+     "type": "SOURCED",
+     "value": 2026,
+     "unit": "tax year",
+     "period": "tax year 2026",
+     "source_id": "irs.newsroom",
+     "evidence": "IR-2026-135: 'Noncash contributions do not qualify.'; cash to supporting organizations or to establish or maintain a donor advised fund is excluded; 'contributions made during 2026'",
+     "fetched_at": "2026-12-26T20:45:00+00:00",
+     "status": "final"
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS"
+   },
+   "chips": [
+    "Cash only",
+    "Married filing jointly: $2,000"
+   ]
+  },
+  {
+   "slot_id": "2026-12-27T15:00",
+   "platform": "facebook",
+   "tag": "EXPLAINER",
+   "headline": "What a 3% rent increase adds up to",
+   "big": "+$45",
+   "label": "Extra per month on a hypothetical $1,500 rent at the 3.0% yearly change",
+   "meaning": "Over 12 months that is $540 more on the same hypothetical rent.",
+   "note": "Hypothetical $1,500. National average; your lease may differ.",
+   "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+   "caption": "Rent is still going up, about 3% in a year.\n\nThe Bureau of Labor Statistics has rent of primary residence up 3.0% from a year ago. On a hypothetical $1,500 rent, that's $45 more a month, or $540 over 12 months. It's a national average, so your own lease could look very different.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+   "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+   "originality_element": "yearly rent index turned into monthly and annual dollars",
+   "recompute": [
+    {
+     "fn": "pct_of",
+     "args": [
+      1500,
+      3.0
+     ],
+     "expect": 45
+    }
+   ],
+   "claims": [
+    {
+     "id": "c1",
+     "text": "rent of primary residence +3.0% y/y",
+     "type": "SOURCED",
+     "value": 3.0,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Rent of primary residence 7.713 | 3.0 | 0.2 | 0.2 | 0.2 | 0.2",
+     "fetched_at": "2026-12-26T21:41:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "$1,500 monthly rent a year ago",
+     "type": "HYPOTHETICAL",
+     "value": 1500,
+     "unit": "USD",
+     "assumptions": "Hypothetical $1,500 monthly rent moving with the national index"
+    },
+    {
+     "id": "c3",
+     "text": "$45 more a month, $540 over 12 months",
+     "type": "DERIVED",
+     "value": 45,
+     "inputs": [
+      "c1",
+      "c2"
+     ],
+     "formula": "wallet.pct_of(1500,3.0) = 45; 45*12 = 540"
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS"
+   },
+   "chips": [
+    "3.0% in a year",
+    "$540 more over 12 months"
+   ]
+  },
+  {
+   "slot_id": "2026-12-27T17:30",
+   "platform": "facebook",
+   "tag": "HOUSING",
+   "headline": "Moving and storage got a little cheaper",
+   "big": "-1.3%",
+   "label": "Moving, storage and freight expense, 12 months to Nov 2026",
+   "meaning": "Planning a move? The national price index for it slipped while prices overall went up.",
+   "note": "National index for a small category. Quotes vary by mover, distance and date.",
+   "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+   "caption": "Moving and storage got a bit cheaper.\n\nThe Bureau of Labor Statistics group for moving, storage and freight is down 1.3% from a year ago. Prices overall went the other way, up 3.7%. It's a national index, so the quote you get from a mover can still be higher.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+   "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+   "originality_element": "a household cost that moved against overall inflation",
+   "recompute": [],
+   "claims": [
+    {
+     "id": "c1",
+     "text": "moving, storage, freight expense -1.3% y/y",
+     "type": "SOURCED",
+     "value": -1.3,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Moving, storage, freight expense 0.074 | -1.3 | 0.4 | -2.3 | 3.0 | 1.4",
+     "fetched_at": "2026-12-26T21:41:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "all items +3.7% y/y",
+     "type": "SOURCED",
+     "value": 3.7,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: All items 100.000 | 3.7 | -0.4 | 0.6 | 0.4 | -0.1",
+     "fetched_at": "2026-12-26T21:41:00+00:00",
+     "status": "final"
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS"
+   },
+   "chips": [
+    "All prices: +3.7%"
+   ]
+  },
+  {
+   "slot_id": "2026-12-27T20:00",
+   "platform": "facebook",
+   "tag": "MONEY",
+   "headline": "A Social Security work credit takes more pay in 2027",
+   "big": "$1,970",
+   "label": "Earnings for one quarter of coverage (work credit) in 2027",
+   "meaning": "That is $80 more in earnings per credit than in 2026.",
+   "note": "A quarter of coverage is often called a work credit.",
+   "source": "Source: Social Security Administration, 2027 COLA fact sheet",
+   "caption": "Earning a Social Security credit takes a bit more pay next year.\n\nIn 2027, one quarter of coverage, what most of us call a work credit, takes $1,970 in earnings. In 2026 it's $1,890, so that's $80 more. Those credits are how you qualify for benefits.\n\nSource: Social Security Administration, 2027 COLA fact sheet.",
+   "first_comment": "Source: https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "originality_element": "the small eligibility number behind the yearly COLA news",
+   "recompute": [],
+   "claims": [
+    {
+     "id": "c1",
+     "text": "$1,970 per quarter of coverage in 2027",
+     "type": "SOURCED",
+     "value": 1970,
+     "unit": "USD",
+     "period": "2027",
+     "source_id": "ssa.press",
+     "evidence": "2027 COLA fact sheet, Quarter of Coverage: 2026 $1,890 | 2027 $1,970",
+     "fetched_at": "2026-12-27T10:48:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "$1,890 in 2026",
+     "type": "SOURCED",
+     "value": 1890,
+     "unit": "USD",
+     "period": "2026",
+     "source_id": "ssa.press",
+     "evidence": "2027 COLA fact sheet, Quarter of Coverage: 2026 $1,890 | 2027 $1,970",
+     "fetched_at": "2026-12-27T10:48:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "$80 more",
+     "type": "DERIVED",
+     "value": 80,
+     "inputs": [
+      "c1",
+      "c2"
+     ],
+     "formula": "1970-1890 = 80"
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS"
+   },
+   "chips": [
+    "2026: $1,890",
+    "$80 more"
+   ]
+  }
+ ]
+}
