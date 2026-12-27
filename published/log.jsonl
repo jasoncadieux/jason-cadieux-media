@@ -157,3 +157,5 @@
 {"slot_id": "2026-12-26T20:00#ig", "outcome": "ERROR: Graph POST 17841457010614870/media_publish failed: HTTP 500 OAuthException 2: An unexpected error has occurred. Please retry your request later.", "at": "2026-12-26T20:00:31.151862-05:00"}
 {"slot_id": "2026-12-27T07:30", "outcome": "1408862238987005_122116937619561110", "at": "2026-12-27T07:30:29.339416-05:00", "content_hash": "8ad816d56a1f8e2cc6954ddffd00612352baf2f48bd723437ae9b0c1908acd76"}
 {"slot_id": "2026-12-27T07:30#ig", "outcome": "ERROR: Graph POST 17841457010614870/media_publish failed: HTTP 403 OAuthException 4: Application request limit reached", "at": "2026-12-27T07:30:29.339416-05:00"}
+{"slot_id": "2026-12-27T10:00", "outcome": "1408862238987005_122116985949561110", "at": "2026-12-27T10:00:31.572133-05:00", "content_hash": "98e430d5ff4a39fd853a185e221955c418d443606fec43b58b4f31c4bd21a92a"}
+{"slot_id": "2026-12-27T10:00#ig", "outcome": "ERROR: Graph POST 17841457010614870/media_publish failed: HTTP 403 OAuthException 4: Application request limit reached", "at": "2026-12-27T10:00:31.572133-05:00"}
