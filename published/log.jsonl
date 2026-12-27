@@ -161,3 +161,5 @@
 {"slot_id": "2026-12-27T10:00#ig", "outcome": "ERROR: Graph POST 17841457010614870/media_publish failed: HTTP 403 OAuthException 4: Application request limit reached", "at": "2026-12-27T10:00:31.572133-05:00"}
 {"slot_id": "2026-12-27T12:30", "outcome": "1408862238987005_122117035359561110", "at": "2026-12-27T12:30:28.971214-05:00", "content_hash": "6ea43deaa9d12249d369961acd2c060381a9b4d184b7510db099433d3caa7a8f"}
 {"slot_id": "2026-12-27T12:30#ig", "outcome": "ERROR: Graph POST 17841457010614870/media_publish failed: HTTP 403 OAuthException 4: Application request limit reached", "at": "2026-12-27T12:30:28.971214-05:00"}
+{"slot_id": "2026-12-27T15:00", "outcome": "1408862238987005_122117081067561110", "at": "2026-12-27T15:00:33.377484-05:00", "content_hash": "843c7cf95504dc43667e927090bf1f72890ae66f60af522c30cae463f4a5e242"}
+{"slot_id": "2026-12-27T15:00#ig", "outcome": "ERROR: Graph POST 17841457010614870/media_publish failed: HTTP 403 OAuthException 4: Application request limit reached", "at": "2026-12-27T15:00:33.377484-05:00"}
