@@ -1,2 +1,0 @@
-POSTED 1408862238987005_122117420973561110
-CHECK {"id": "1408862238987005_122117420973561110", "permalink_url": "https://www.facebook.com/122117420979561110/posts/122117420973561110", "is_published": true, "created_time": "2026-12-28T17:34:18+0000", "message": "...", "attachments": {"data": [{"media_type": "photo"}]}, "message_exact": true}

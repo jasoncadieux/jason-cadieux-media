@@ -1,3 +1,0 @@
-DELETE {"success": true}
-GONE: Graph GET 1408862238987005_122117419377561110 failed: HTTP 400 OAuthException 10: (#10) Object does not exist, cannot be
-PHOTO POST {'id': '1408862238987005_122117420973561110', 'permalink_url': 'https://www.facebook.com/122117420979561110/posts/122117420973561110', 'is_published': True}
