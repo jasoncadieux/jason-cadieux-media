@@ -603,7 +603,15 @@
    "content_hash": "4a2fcf1534717f255977237c824368884cef009f5a8554644007396268bc268e",
    "epoch": 2,
    "status": "SCHEDULED"
+  },
+  {
+   "attempt_id": "26edbf346e824e58961e4d955a0003a0",
+   "op": "publish_news",
+   "slot": "2026-12-28T10:00",
+   "content_hash": "469ba6d34f6bb7687012a3edc5861acd69ce66d44ffae8b5499b82d8b2770ae5",
+   "epoch": 2,
+   "status": "SCHEDULED"
   }
  ],
- "version": 225
+ "version": 228
 }
