@@ -1,0 +1,91 @@
+{
+ "slot_id": "2026-12-28T10:00",
+ "platform": "facebook",
+ "tag": "HOUSING",
+ "headline": "New home sales in the South are down sharply",
+ "big": "-25.9%",
+ "label": "New houses sold in the South, Nov 2026 vs. Nov 2025",
+ "meaning": "Builders in the biggest new-home region are selling fewer houses than a year ago.",
+ "note": "Preliminary, seasonally adjusted annual rates. 90% margin of error: \u00b115.5 points.",
+ "source": "Source: U.S. Census Bureau and HUD, New Residential Sales, Nov 2026",
+ "caption": "New home sales in the South are down about a quarter.\n\nCensus and HUD put November's pace in the South at 341,000 new houses a year. In November 2025 it was 460,000. That's 25.9% lower. The margin of error is 15.5 points either way, so the drop looks real but its exact size is fuzzy, and the numbers can still be revised.\n\nSource: U.S. Census Bureau and HUD, New Residential Sales, Nov 2026.",
+ "first_comment": "Source: https://www.census.gov/construction/nrs/pdf/newressales.pdf",
+ "originality_element": "South region on its own, with the margin of error",
+ "recompute": [],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS"
+ },
+ "chips": [
+  "Nov 2026: 341,000",
+  "Nov 2025: 460,000"
+ ],
+ "id": "2026-12-28T1000",
+ "image": "queue/packets/2026-12-28T1000.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "New home sales in the South are down sharply -25.9% New houses sold in the South, Nov 2026 vs. Nov 2025 Builders in the biggest new-home region are selling fewer houses than a year ago.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "South pace 341,000 in Nov 2026",
+   "type": "SOURCED",
+   "value": 341000,
+   "unit": "houses, annual rate",
+   "period": "Nov 2026",
+   "source_id": "census.new_res_sales",
+   "evidence": "Table 1a seasonally adjusted, South, sold: November (p) 2026 = 341 (thousands); November 2025 = 460",
+   "fetched_at": "2026-12-28T10:47:58+00:00",
+   "status": "preliminary",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "South pace 460,000 in Nov 2025",
+   "type": "SOURCED",
+   "value": 460000,
+   "unit": "houses, annual rate",
+   "period": "Nov 2025",
+   "source_id": "census.new_res_sales",
+   "evidence": "Table 1a seasonally adjusted, South, sold: November 2025 = 460 (thousands)",
+   "fetched_at": "2026-12-28T10:47:58+00:00",
+   "status": "preliminary",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "South -25.9% y/y, margin 15.5",
+   "type": "SOURCED",
+   "value": -25.9,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "census.new_res_sales",
+   "evidence": "Table 1a, Nov. 2026 from Nov. 2025, South: -25.9% (90 percent confidence interval \u00b115.5)",
+   "fetched_at": "2026-12-28T10:47:58+00:00",
+   "status": "preliminary",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "469ba6d34f6bb7687012a3edc5861acd69ce66d44ffae8b5499b82d8b2770ae5"
+}

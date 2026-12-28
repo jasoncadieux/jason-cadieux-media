@@ -1,0 +1,138 @@
+{
+ "slot_id": "2026-12-28T12:30",
+ "platform": "facebook",
+ "tag": "MONEY",
+ "headline": "Used car prices are down from a year ago",
+ "big": "-4.9%",
+ "label": "Used cars and trucks, 12 months to Nov 2026",
+ "meaning": "On a hypothetical $20,000 used car a year ago, that pace is about $980 less.",
+ "note": "National index. Example only; your price depends on the car and seller.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "Used cars got cheaper over the past year.\n\nThe Bureau of Labor Statistics index for used cars and trucks is down 4.9% since last November, while new vehicles are up 0.8%. As a rough example, a used car that went for $20,000 a year ago would be about $19,020 now if it moved with the index. The real price depends on the car, the miles and where you shop.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+ "originality_element": "used vs new with a dollar example",
+ "recompute": [
+  {
+   "fn": "pct_of",
+   "args": [
+    20000,
+    4.9
+   ],
+   "expect": 980
+  }
+ ],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "h1": "PASS",
+  "d1": "PASS",
+  "d2": "PASS"
+ },
+ "chips": [
+  "New vehicles: +0.8%",
+  "$20,000 -> about $19,020"
+ ],
+ "id": "2026-12-28T1230",
+ "image": "queue/packets/2026-12-28T1230.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "Used car prices are down from a year ago -4.9% Used cars and trucks, 12 months to Nov 2026 On a hypothetical $20,000 used car a year ago, that pace is about $980 less.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "used cars and trucks -4.9% y/y",
+   "type": "SOURCED",
+   "value": -4.9,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Used cars and trucks 2.613 | -4.9 | -2.0 | 0.7 | -1.2 | -1.6",
+   "fetched_at": "2026-12-28T10:47:58+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "new vehicles +0.8% y/y",
+   "type": "SOURCED",
+   "value": 0.8,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: New vehicles 3.726 | 0.8 | 0.0 | 0.2 | 0.2 | 0.2",
+   "fetched_at": "2026-12-28T10:47:58+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "h1",
+   "text": "example $20,000 used car a year ago",
+   "type": "HYPOTHETICAL",
+   "value": 20000,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [],
+   "formula": "",
+   "assumptions": "Illustrative price only"
+  },
+  {
+   "id": "d1",
+   "text": "$980 lower",
+   "type": "DERIVED",
+   "value": 980,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "h1",
+    "c1"
+   ],
+   "formula": "wallet.pct_of v1",
+   "assumptions": ""
+  },
+  {
+   "id": "d2",
+   "text": "$19,020 now",
+   "type": "DERIVED",
+   "value": 19020,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "h1",
+    "d1"
+   ],
+   "formula": "subtract v1",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "83fb2e97a7006333886cec1b7eee65a72b027959bd7c80294d084ce02c1bbb96"
+}

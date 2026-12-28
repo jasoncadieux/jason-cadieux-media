@@ -1,0 +1,152 @@
+{
+ "slot_id": "2026-12-28T17:30",
+ "platform": "facebook",
+ "tag": "HOUSING",
+ "headline": "Water, sewer and trash costs are climbing",
+ "big": "+5.6%",
+ "label": "Water, sewer and trash collection, 12 months to Nov 2026",
+ "meaning": "On a hypothetical $100 monthly bill a year ago, that pace adds $5.60.",
+ "note": "National index. Your city or hauler sets your actual rate.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "Water and trash bills are rising faster than prices overall.\n\nThe Bureau of Labor Statistics has water, sewer and trash collection up 5.6% from a year ago, against 3.7% for everything. Trash pickup alone is up 6.9%, and water and sewer service 5.0%. If your bill was $100 a month a year ago, 5.6% would make it $105.60. Your city or hauler sets what you really pay.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+ "originality_element": "household utility bills set against all prices",
+ "recompute": [
+  {
+   "fn": "pct_of",
+   "args": [
+    100,
+    5.6
+   ],
+   "expect": 5.6
+  }
+ ],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "c4": "PASS",
+  "h1": "PASS",
+  "d1": "PASS"
+ },
+ "chips": [
+  "Trash pickup: +6.9%",
+  "Water and sewer: +5.0%",
+  "All prices: +3.7%"
+ ],
+ "id": "2026-12-28T1730",
+ "image": "queue/packets/2026-12-28T1730.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "Water, sewer and trash costs are climbing +5.6% Water, sewer and trash collection, 12 months to Nov 2026 On a hypothetical $100 monthly bill a year ago, that pace adds $5.60.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "water, sewer and trash +5.6% y/y",
+   "type": "SOURCED",
+   "value": 5.6,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Water and sewer and trash collection services 1.148 | 5.6 | 0.6 | 0.2 | 0.6 | 0.6",
+   "fetched_at": "2026-12-28T10:47:58+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "garbage and trash collection +6.9% y/y",
+   "type": "SOURCED",
+   "value": 6.9,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Garbage and trash collection 0.366 | 6.9 | 0.7 | 0.3 | 1.3 | 0.7",
+   "fetched_at": "2026-12-28T10:47:58+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "water and sewerage maintenance +5.0% y/y",
+   "type": "SOURCED",
+   "value": 5.0,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Water and sewerage maintenance 0.782 | 5.0 | 0.6 | 0.2 | 0.3 | 0.6",
+   "fetched_at": "2026-12-28T10:47:58+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c4",
+   "text": "all items +3.7% y/y",
+   "type": "SOURCED",
+   "value": 3.7,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "'Over the last 12 months, the all items index increased 3.7 percent before seasonal adjustment.'",
+   "fetched_at": "2026-12-28T10:47:58+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "h1",
+   "text": "example $100 monthly bill a year ago",
+   "type": "HYPOTHETICAL",
+   "value": 100,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [],
+   "formula": "",
+   "assumptions": "Illustrative bill only"
+  },
+  {
+   "id": "d1",
+   "text": "$5.60 more, $105.60",
+   "type": "DERIVED",
+   "value": 5.6,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "h1",
+    "c1"
+   ],
+   "formula": "wallet.pct_of v1",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "d318346173dc9bd6de5b6d7789122b7118f92c065fd66879d217854b75c1348c"
+}

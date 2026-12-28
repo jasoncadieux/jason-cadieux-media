@@ -1,0 +1,91 @@
+{
+ "slot_id": "2026-12-28T20:00",
+ "platform": "facebook",
+ "tag": "MONEY",
+ "headline": "Side sales can be taxable without a 1099-K",
+ "big": "$20,000",
+ "label": "Where apps and marketplaces generally start sending 1099-K (with more than 200 transactions)",
+ "meaning": "If you sold things or did gigs, keep your own records. A missing form doesn't erase the income.",
+ "note": "Payment card companies issue a 1099-K for any amount.",
+ "source": "Source: IRS, IR-2026-149, Dec 7, 2026",
+ "caption": "No 1099-K doesn't mean no tax.\n\nThe IRS says all income from part-time work, gigs and sales of goods or services is taxable. Payment apps and online marketplaces generally send a 1099-K only when payments for goods and services exceed $20,000 and there are more than 200 transactions in the year. Card payment companies send one for any amount. So keep your own records.\n\nSource: IRS, IR-2026-149.",
+ "first_comment": "Source: https://www.irs.gov/newsroom/irs-reminder-get-ready-now-for-2027-filing-season",
+ "originality_element": "form threshold set against what is taxable",
+ "recompute": [],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS"
+ },
+ "chips": [
+  "More than 200 transactions",
+  "Card companies: any amount"
+ ],
+ "id": "2026-12-28T2000",
+ "image": "queue/packets/2026-12-28T2000.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "Side sales can be taxable without a 1099-K $20,000 Where apps and marketplaces generally start sending 1099-K (with more than 200 transactions) If you sold things or did gigs, keep your own records. A missing form doesn't erase the income.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "all gig and sales income is taxable",
+   "type": "SOURCED",
+   "value": null,
+   "unit": "",
+   "period": "tax year 2026",
+   "source_id": "irs.newsroom",
+   "evidence": "'All income from part-time work, gig activities or sales of goods and services is taxable.'",
+   "fetched_at": "2026-12-28T10:47:58+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "apps/marketplaces 1099-K above $20,000 and 200 transactions",
+   "type": "SOURCED",
+   "value": 20000,
+   "unit": "USD",
+   "period": "tax year 2026",
+   "source_id": "irs.newsroom",
+   "evidence": "'Payment apps and online marketplaces generally issue Form 1099-K when payments for goods and services exceed $20,000 and more than 200 transactions occur for the year.'",
+   "fetched_at": "2026-12-28T10:47:58+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "card companies issue 1099-K for any amount",
+   "type": "SOURCED",
+   "value": null,
+   "unit": "",
+   "period": "tax year 2026",
+   "source_id": "irs.newsroom",
+   "evidence": "'Form 1099-K, Payment Card and Third Party Network Transactions, is issued by payment card companies for any amount.'",
+   "fetched_at": "2026-12-28T10:47:58+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "4613da386c0a465d7a9f69e868c8868c3101b240e8c60bd429a21ea841fa2a16"
+}

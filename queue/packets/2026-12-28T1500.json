@@ -1,0 +1,139 @@
+{
+ "slot_id": "2026-12-28T15:00",
+ "platform": "facebook",
+ "tag": "EXPLAINER",
+ "headline": "Down payment math on the median new home",
+ "big": "$82,360",
+ "label": "20% of $411,800, the median new house sold in Nov 2026",
+ "meaning": "10% down would be $41,180 and 3.5% down would be $14,413, before closing costs.",
+ "note": "Median price is a preliminary national estimate. Closing costs not included.",
+ "source": "Source: U.S. Census Bureau and HUD, New Residential Sales, Nov 2026",
+ "caption": "20% down on a mid-priced new home is about $82,000.\n\nCensus and HUD put the median price of a new house sold in November at $411,800, meaning half sold for more and half for less. The math on that price: 3.5% down is $14,413, 10% is $41,180 and 20% is $82,360. Closing costs come on top. It's a preliminary national figure, so homes near you may cost a lot more or less.\n\nSource: U.S. Census Bureau and HUD, New Residential Sales, Nov 2026.",
+ "first_comment": "Source: https://www.census.gov/construction/nrs/pdf/newressales.pdf",
+ "originality_element": "Wallet Math: three down payment sizes on the latest median",
+ "recompute": [
+  {
+   "fn": "pct_of",
+   "args": [
+    411800,
+    3.5
+   ],
+   "expect": 14413
+  },
+  {
+   "fn": "pct_of",
+   "args": [
+    411800,
+    10
+   ],
+   "expect": 41180
+  },
+  {
+   "fn": "pct_of",
+   "args": [
+    411800,
+    20
+   ],
+   "expect": 82360
+  }
+ ],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "d1": "PASS",
+  "d2": "PASS",
+  "d3": "PASS"
+ },
+ "chips": [
+  "3.5%: $14,413",
+  "10%: $41,180",
+  "20%: $82,360"
+ ],
+ "id": "2026-12-28T1500",
+ "image": "queue/packets/2026-12-28T1500.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "Down payment math on the median new home $82,360 20% of $411,800, the median new house sold in Nov 2026 10% down would be $41,180 and 3.5% down would be $14,413, before closing costs.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "median new house price $411,800",
+   "type": "SOURCED",
+   "value": 411800,
+   "unit": "USD",
+   "period": "Nov 2026",
+   "source_id": "census.new_res_sales",
+   "evidence": "'The median sales price of new houses sold in November 2026 was $411,800.'",
+   "fetched_at": "2026-12-28T10:47:58+00:00",
+   "status": "preliminary",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "d1",
+   "text": "3.5% = $14,413",
+   "type": "DERIVED",
+   "value": 14413,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1"
+   ],
+   "formula": "wallet.pct_of v1",
+   "assumptions": ""
+  },
+  {
+   "id": "d2",
+   "text": "10% = $41,180",
+   "type": "DERIVED",
+   "value": 41180,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1"
+   ],
+   "formula": "wallet.pct_of v1",
+   "assumptions": ""
+  },
+  {
+   "id": "d3",
+   "text": "20% = $82,360",
+   "type": "DERIVED",
+   "value": 82360,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1"
+   ],
+   "formula": "wallet.pct_of v1",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "053a37f91c4ef14f4009be886898cd3c9b8882d5e11f3fdebaf3dc9bce5f010f"
+}
