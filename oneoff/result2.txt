@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/home/runner/work/jason-cadieux-media/jason-cadieux-media/oneoff/delete.py", line 34, in <module>
+    main()
+  File "/home/runner/work/jason-cadieux-media/jason-cadieux-media/oneoff/delete.py", line 18, in main
+    old = pub.http("GET", OLD, t, {"fields": f})
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/jason-cadieux-media/jason-cadieux-media/oneoff/../engine/meta_publisher.py", line 41, in _http
+    raise RuntimeError(f"Graph {method} {path.split('?')[0]} failed: HTTP {e.code} {msg}") from None
+RuntimeError: Graph GET 1408862238987005_122117419377561110 failed: HTTP 400 OAuthException 10: (#10) This endpoint requires the 'pages_read_user_content' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details.
