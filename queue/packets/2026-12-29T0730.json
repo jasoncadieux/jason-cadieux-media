@@ -1,0 +1,168 @@
+{
+ "slot_id": "2026-12-29T07:30",
+ "platform": "facebook",
+ "tag": "MONEY",
+ "headline": "The IRS business mileage rate goes up for 2027",
+ "big": "76.5\u00a2",
+ "label": "Per business mile, starting Jan. 1, 2027",
+ "meaning": "On a hypothetical 1,000 business miles, that comes to $765.",
+ "note": "Using the standard rate is optional. Employees generally can't deduct unreimbursed work travel.",
+ "source": "Source: IRS, IR-2026-155, Dec 28, 2026",
+ "caption": "The IRS business mileage rate goes up Jan. 1.\n\nFor business driving it will be 76.5 cents a mile in 2027, half a cent more than the 76 cents in place since July. Using it is optional. On a hypothetical 1,000 business miles, that comes to $765. If you're an employee, unreimbursed work travel generally still isn't deductible.\n\nSource: IRS, IR-2026-155.",
+ "first_comment": "Source: https://www.irs.gov/newsroom/irs-sets-an-increase-in-the-business-standard-mileage-rate-to-76-point-5-cents-per-mile-for-2027",
+ "originality_element": "2027 rate set against both 2026 rates",
+ "recompute": [
+  {
+   "fn": "pct_of",
+   "args": [
+    1000,
+    76.5
+   ],
+   "expect": 765
+  }
+ ],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "c4": "PASS",
+  "c5": "PASS",
+  "h1": "PASS",
+  "d1": "PASS"
+ },
+ "chips": [
+  "Jan-Jun 2026: 72.5\u00a2",
+  "Jul-Dec 2026: 76\u00a2",
+  "2027: 76.5\u00a2"
+ ],
+ "id": "2026-12-29T0730",
+ "image": "queue/packets/2026-12-29T0730.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "The IRS business mileage rate goes up for 2027 76.5\u00a2 Per business mile, starting Jan. 1, 2027 On a hypothetical 1,000 business miles, that comes to $765.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "2027 business rate 76.5 cents from Jan 1",
+   "type": "SOURCED",
+   "value": 76.5,
+   "unit": "cents/mile",
+   "period": "2027",
+   "source_id": "irs.newsroom",
+   "evidence": "IR-2026-155: 'setting the new rate at 76.5 cents per mile', 'up .5 cents from July 2026'; 'Beginning Jan. 1, 2027'",
+   "fetched_at": "2026-12-29T10:50:01+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "76 cents July-Dec 2026",
+   "type": "SOURCED",
+   "value": 76,
+   "unit": "cents/mile",
+   "period": "Jul-Dec 2026",
+   "source_id": "irs.newsroom",
+   "evidence": "IR-2026-155: 76.5 is 'up .5 cents from July 2026' (76 cents in effect July 1 to Dec. 31, 2026)",
+   "fetched_at": "2026-12-29T10:50:01+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "72.5 cents Jan-Jun 2026",
+   "type": "SOURCED",
+   "value": 72.5,
+   "unit": "cents/mile",
+   "period": "Jan-Jun 2026",
+   "source_id": "irs.newsroom",
+   "evidence": "IR-2026-155: the rate was 72.5 cents for January 1 to June 30, 2026",
+   "fetched_at": "2026-12-29T10:50:01+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c4",
+   "text": "use is optional",
+   "type": "SOURCED",
+   "value": null,
+   "unit": "",
+   "period": "2027",
+   "source_id": "irs.newsroom",
+   "evidence": "'Use of the standard mileage rates is optional.'",
+   "fetched_at": "2026-12-29T10:50:01+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c5",
+   "text": "unreimbursed employee travel generally not deductible",
+   "type": "SOURCED",
+   "value": null,
+   "unit": "",
+   "period": "2027",
+   "source_id": "irs.newsroom",
+   "evidence": "'taxpayers cannot claim a miscellaneous itemized deduction for unreimbursed employee travel expenses.' (release lists limited exceptions)",
+   "fetched_at": "2026-12-29T10:50:01+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "h1",
+   "text": "example 1,000 business miles",
+   "type": "HYPOTHETICAL",
+   "value": 1000,
+   "unit": "miles",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [],
+   "formula": "",
+   "assumptions": "Illustrative amount only"
+  },
+  {
+   "id": "d1",
+   "text": "1,000 miles x 76.5 cents = $765",
+   "type": "DERIVED",
+   "value": 765,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "h1",
+    "c1"
+   ],
+   "formula": "wallet.pct_of v1",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "fc0274f0593e280be6f433b8810830f7ffb6843f0ec22f2a8366d4639bafeac4"
+}

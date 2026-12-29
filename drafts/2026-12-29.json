@@ -1,0 +1,638 @@
+{
+ "posts": [
+  {
+   "slot_id": "2026-12-29T07:30",
+   "platform": "facebook",
+   "tag": "MONEY",
+   "headline": "The IRS business mileage rate goes up for 2027",
+   "big": "76.5¢",
+   "label": "Per business mile, starting Jan. 1, 2027",
+   "meaning": "On a hypothetical 1,000 business miles, that comes to $765.",
+   "note": "Using the standard rate is optional. Employees generally can't deduct unreimbursed work travel.",
+   "source": "Source: IRS, IR-2026-155, Dec 28, 2026",
+   "caption": "The IRS business mileage rate goes up Jan. 1.\n\nFor business driving it will be 76.5 cents a mile in 2027, half a cent more than the 76 cents in place since July. Using it is optional. On a hypothetical 1,000 business miles, that comes to $765. If you're an employee, unreimbursed work travel generally still isn't deductible.\n\nSource: IRS, IR-2026-155.",
+   "first_comment": "Source: https://www.irs.gov/newsroom/irs-sets-an-increase-in-the-business-standard-mileage-rate-to-76-point-5-cents-per-mile-for-2027",
+   "originality_element": "2027 rate set against both 2026 rates",
+   "recompute": [
+    {
+     "fn": "pct_of",
+     "args": [
+      1000,
+      76.5
+     ],
+     "expect": 765
+    }
+   ],
+   "claims": [
+    {
+     "id": "c1",
+     "text": "2027 business rate 76.5 cents from Jan 1",
+     "type": "SOURCED",
+     "value": 76.5,
+     "unit": "cents/mile",
+     "period": "2027",
+     "source_id": "irs.newsroom",
+     "evidence": "IR-2026-155: 'setting the new rate at 76.5 cents per mile', 'up .5 cents from July 2026'; 'Beginning Jan. 1, 2027'",
+     "fetched_at": "2026-12-29T10:50:01+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "76 cents July-Dec 2026",
+     "type": "SOURCED",
+     "value": 76,
+     "unit": "cents/mile",
+     "period": "Jul-Dec 2026",
+     "source_id": "irs.newsroom",
+     "evidence": "IR-2026-155: 76.5 is 'up .5 cents from July 2026' (76 cents in effect July 1 to Dec. 31, 2026)",
+     "fetched_at": "2026-12-29T10:50:01+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "72.5 cents Jan-Jun 2026",
+     "type": "SOURCED",
+     "value": 72.5,
+     "unit": "cents/mile",
+     "period": "Jan-Jun 2026",
+     "source_id": "irs.newsroom",
+     "evidence": "IR-2026-155: the rate was 72.5 cents for January 1 to June 30, 2026",
+     "fetched_at": "2026-12-29T10:50:01+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c4",
+     "text": "use is optional",
+     "type": "SOURCED",
+     "value": null,
+     "unit": "",
+     "period": "2027",
+     "source_id": "irs.newsroom",
+     "evidence": "'Use of the standard mileage rates is optional.'",
+     "fetched_at": "2026-12-29T10:50:01+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c5",
+     "text": "unreimbursed employee travel generally not deductible",
+     "type": "SOURCED",
+     "value": null,
+     "unit": "",
+     "period": "2027",
+     "source_id": "irs.newsroom",
+     "evidence": "'taxpayers cannot claim a miscellaneous itemized deduction for unreimbursed employee travel expenses.' (release lists limited exceptions)",
+     "fetched_at": "2026-12-29T10:50:01+00:00",
+     "status": "final"
+    },
+    {
+     "id": "h1",
+     "text": "example 1,000 business miles",
+     "type": "HYPOTHETICAL",
+     "value": 1000,
+     "unit": "miles",
+     "assumptions": "Illustrative amount only"
+    },
+    {
+     "id": "d1",
+     "text": "1,000 miles x 76.5 cents = $765",
+     "type": "DERIVED",
+     "value": 765,
+     "unit": "USD",
+     "inputs": [
+      "h1",
+      "c1"
+     ],
+     "formula": "wallet.pct_of v1"
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS",
+    "c5": "PASS",
+    "h1": "PASS",
+    "d1": "PASS"
+   },
+   "chips": [
+    "Jan-Jun 2026: 72.5¢",
+    "Jul-Dec 2026: 76¢",
+    "2027: 76.5¢"
+   ]
+  },
+  {
+   "slot_id": "2026-12-29T10:00",
+   "platform": "facebook",
+   "tag": "HOUSING",
+   "headline": "Big appliances cost a bit less than last year",
+   "big": "-0.6%",
+   "label": "Major appliances, 12 months to Nov 2026",
+   "meaning": "On a hypothetical $1,000 appliance a year ago, that's about $6 less.",
+   "note": "National index. Up 0.9% in November alone (seasonally adjusted).",
+   "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+   "caption": "Big appliances are a touch cheaper than a year ago.\n\nThe Bureau of Labor Statistics has major appliances down 0.6% over the year to November, while prices overall rose 3.7%. On a hypothetical $1,000 appliance, that's about $6 less. Lately it has been climbing though, up 0.9% in November alone (seasonally adjusted).\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+   "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+   "originality_element": "appliances set against all prices and the latest month",
+   "recompute": [
+    {
+     "fn": "pct_of",
+     "args": [
+      1000,
+      0.6
+     ],
+     "expect": 6
+    }
+   ],
+   "claims": [
+    {
+     "id": "c1",
+     "text": "major appliances -0.6% y/y",
+     "type": "SOURCED",
+     "value": -0.6,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Major appliances 0.064 | -0.6 | -0.2 | 0.0 | 1.4 | 0.9",
+     "fetched_at": "2026-12-29T10:50:01+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "major appliances +0.9% SA in Nov",
+     "type": "SOURCED",
+     "value": 0.9,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Major appliances 0.064 | -0.6 | -0.2 | 0.0 | 1.4 | 0.9",
+     "fetched_at": "2026-12-29T10:50:01+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "all items +3.7% y/y",
+     "type": "SOURCED",
+     "value": 3.7,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: All items 100.000 | 3.7 | -0.4 | 0.6 | 0.4 | -0.1",
+     "fetched_at": "2026-12-29T10:50:01+00:00",
+     "status": "final"
+    },
+    {
+     "id": "h1",
+     "text": "example $1,000 appliance a year ago",
+     "type": "HYPOTHETICAL",
+     "value": 1000,
+     "unit": "USD",
+     "assumptions": "Illustrative amount only"
+    },
+    {
+     "id": "d1",
+     "text": "0.6% of $1,000 = $6 less",
+     "type": "DERIVED",
+     "value": 6,
+     "unit": "USD",
+     "inputs": [
+      "h1",
+      "c1"
+     ],
+     "formula": "wallet.pct_of v1"
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "h1": "PASS",
+    "d1": "PASS"
+   },
+   "chips": [
+    "All prices: +3.7%",
+    "Nov (seasonally adj.): +0.9%"
+   ]
+  },
+  {
+   "slot_id": "2026-12-29T12:30",
+   "platform": "facebook",
+   "tag": "MONEY",
+   "headline": "Seafood rose more than chicken over the year",
+   "big": "+5.5%",
+   "label": "Fish and seafood, 12 months to Nov 2026",
+   "meaning": "On a hypothetical $40 of seafood a year ago, that's $2.20 more.",
+   "note": "National averages. Prices at your store may differ.",
+   "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+   "caption": "Seafood prices jumped. Chicken barely moved.\n\nPlanning food for New Year's Eve? The Bureau of Labor Statistics has fish and seafood up 5.5% from a year ago and chicken up 0.4%. Beef and veal land in between at 3.3%. On a hypothetical $40 of seafood last year, 5.5% is $2.20 more. Your own counter may be different.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+   "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+   "originality_element": "three proteins compared",
+   "recompute": [
+    {
+     "fn": "pct_of",
+     "args": [
+      40,
+      5.5
+     ],
+     "expect": 2.2
+    }
+   ],
+   "claims": [
+    {
+     "id": "c1",
+     "text": "fish and seafood +5.5% y/y",
+     "type": "SOURCED",
+     "value": 5.5,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Fish and seafood 0.316 | 5.5 | 1.3 | 0.1 | 0.1 | 1.3",
+     "fetched_at": "2026-12-29T10:50:01+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "chicken +0.4% y/y",
+     "type": "SOURCED",
+     "value": 0.4,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Chicken 0.279 | 0.4 | 0.3 | 1.3 | 0.5 | 0.7",
+     "fetched_at": "2026-12-29T10:50:01+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "beef and veal +3.3% y/y",
+     "type": "SOURCED",
+     "value": 3.3,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Beef and veal 0.627 | 3.3 | 0.6 | -1.0 | 0.9 | 1.4",
+     "fetched_at": "2026-12-29T10:50:01+00:00",
+     "status": "final"
+    },
+    {
+     "id": "h1",
+     "text": "example $40 of seafood a year ago",
+     "type": "HYPOTHETICAL",
+     "value": 40,
+     "unit": "USD",
+     "assumptions": "Illustrative amount only"
+    },
+    {
+     "id": "d1",
+     "text": "5.5% of $40 = $2.20",
+     "type": "DERIVED",
+     "value": 2.2,
+     "unit": "USD",
+     "inputs": [
+      "h1",
+      "c1"
+     ],
+     "formula": "wallet.pct_of v1"
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "h1": "PASS",
+    "d1": "PASS"
+   },
+   "chips": [
+    "Chicken: +0.4%",
+    "Beef and veal: +3.3%"
+   ]
+  },
+  {
+   "slot_id": "2026-12-29T15:00",
+   "platform": "facebook",
+   "tag": "EXPLAINER",
+   "headline": "What 5.2% more for laundry adds up to",
+   "big": "$54.08",
+   "label": "Extra over 52 weeks on a hypothetical $20 a week last year",
+   "meaning": "That's $1.04 more each week at the 5.2% national pace.",
+   "note": "Laundry and dry cleaning services, national index. Local prices vary.",
+   "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+   "caption": "Laundry and dry cleaning cost more than last year.\n\nThe Bureau of Labor Statistics has laundry and dry cleaning services up 5.2% from a year ago, more than the 3.7% for prices overall. Here's the math on a hypothetical $20 a week last year: 5.2% is $1.04 more each week, or $54.08 if that holds for 52 weeks. Your laundromat or cleaner may have raised prices more or less than that.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+   "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+   "originality_element": "Wallet Math: weekly and yearly cost of the increase",
+   "recompute": [
+    {
+     "fn": "pct_of",
+     "args": [
+      20,
+      5.2
+     ],
+     "expect": 1.04
+    },
+    {
+     "fn": "pct_of",
+     "args": [
+      1040,
+      5.2
+     ],
+     "expect": 54.08
+    }
+   ],
+   "claims": [
+    {
+     "id": "c1",
+     "text": "laundry and dry cleaning services +5.2% y/y",
+     "type": "SOURCED",
+     "value": 5.2,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Laundry and dry cleaning services 0.130 | 5.2 | 0.0 | 0.5 | 0.1 | 0.0",
+     "fetched_at": "2026-12-29T10:50:01+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "all items +3.7% y/y",
+     "type": "SOURCED",
+     "value": 3.7,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: All items 100.000 | 3.7 | -0.4 | 0.6 | 0.4 | -0.1",
+     "fetched_at": "2026-12-29T10:50:01+00:00",
+     "status": "final"
+    },
+    {
+     "id": "h1",
+     "text": "example $20 a week a year ago",
+     "type": "HYPOTHETICAL",
+     "value": 20,
+     "unit": "USD",
+     "assumptions": "Illustrative amount only"
+    },
+    {
+     "id": "d1",
+     "text": "$1.04 more a week",
+     "type": "DERIVED",
+     "value": 1.04,
+     "unit": "USD",
+     "inputs": [
+      "h1",
+      "c1"
+     ],
+     "formula": "wallet.pct_of v1"
+    },
+    {
+     "id": "d2",
+     "text": "$54.08 over 52 weeks",
+     "type": "DERIVED",
+     "value": 54.08,
+     "unit": "USD",
+     "inputs": [
+      "d1"
+     ],
+     "formula": "wallet.pct_of v1"
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "h1": "PASS",
+    "d1": "PASS",
+    "d2": "PASS"
+   },
+   "chips": [
+    "5.2% vs 3.7% overall",
+    "$1.04 more a week"
+   ]
+  },
+  {
+   "slot_id": "2026-12-29T17:30",
+   "platform": "facebook",
+   "tag": "HOUSING",
+   "headline": "Some new homes sell before construction starts",
+   "big": "78,000",
+   "label": "New single-family houses sold before being started, annual pace, Nov 2026",
+   "meaning": "Close to half of November's sales were for homes that weren't finished yet.",
+   "note": "Seasonally adjusted survey estimates, preliminary and subject to revision.",
+   "source": "Source: U.S. Census Bureau and HUD, New Residential Sales, Nov 2026",
+   "caption": "Some new homes sell before anyone breaks ground.\n\nCensus and HUD put November's sales at a pace of 562,000 new single-family houses a year. About 78,000 of those hadn't been started, roughly 1 in 7. Another 187,000 were still under construction, and 297,000 were finished. Put the first two together and close to half weren't done when they sold. These are early estimates and can change.\n\nSource: U.S. Census Bureau and HUD, New Residential Sales, Nov 2026.",
+   "first_comment": "Source: https://www.census.gov/construction/nrs/pdf/newressales.pdf",
+   "originality_element": "new houses sold split by stage of construction",
+   "recompute": [],
+   "claims": [
+    {
+     "id": "c1",
+     "text": "562,000 new houses sold annual rate",
+     "type": "SOURCED",
+     "value": 562000,
+     "unit": "houses (SAAR)",
+     "period": "Nov 2026",
+     "source_id": "census.new_res_sales",
+     "evidence": "Table 3a Nov 2026 (p): Sold total 562 | not started 78 | under construction 187 | completed 297 (thousands, SAAR)",
+     "fetched_at": "2026-12-29T10:50:01+00:00",
+     "status": "preliminary"
+    },
+    {
+     "id": "c2",
+     "text": "78,000 not started",
+     "type": "SOURCED",
+     "value": 78000,
+     "unit": "houses (SAAR)",
+     "period": "Nov 2026",
+     "source_id": "census.new_res_sales",
+     "evidence": "Table 3a Nov 2026 (p): Sold, not started 78",
+     "fetched_at": "2026-12-29T10:50:01+00:00",
+     "status": "preliminary"
+    },
+    {
+     "id": "c3",
+     "text": "187,000 under construction",
+     "type": "SOURCED",
+     "value": 187000,
+     "unit": "houses (SAAR)",
+     "period": "Nov 2026",
+     "source_id": "census.new_res_sales",
+     "evidence": "Table 3a Nov 2026 (p): Sold, under construction 187",
+     "fetched_at": "2026-12-29T10:50:01+00:00",
+     "status": "preliminary"
+    },
+    {
+     "id": "c4",
+     "text": "297,000 completed",
+     "type": "SOURCED",
+     "value": 297000,
+     "unit": "houses (SAAR)",
+     "period": "Nov 2026",
+     "source_id": "census.new_res_sales",
+     "evidence": "Table 3a Nov 2026 (p): Sold, completed 297",
+     "fetched_at": "2026-12-29T10:50:01+00:00",
+     "status": "preliminary"
+    },
+    {
+     "id": "d1",
+     "text": "78/562 = 13.9%, about 1 in 7",
+     "type": "DERIVED",
+     "value": 13.9,
+     "unit": "%",
+     "inputs": [
+      "c2",
+      "c1"
+     ],
+     "formula": "share: part/total*100 v1"
+    },
+    {
+     "id": "d2",
+     "text": "(78+187)/562 = 47.2%, close to half",
+     "type": "DERIVED",
+     "value": 47.2,
+     "unit": "%",
+     "inputs": [
+      "c2",
+      "c3",
+      "c1"
+     ],
+     "formula": "share: part/total*100 v1"
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS",
+    "d1": "PASS",
+    "d2": "PASS"
+   },
+   "chips": [
+    "Under construction: 187,000",
+    "Finished: 297,000"
+   ]
+  },
+  {
+   "slot_id": "2026-12-29T20:00",
+   "platform": "facebook",
+   "tag": "MONEY",
+   "headline": "Apples cost more than last year, bananas don't",
+   "big": "+7.4%",
+   "label": "Apples, 12 months to Nov 2026",
+   "meaning": "Bananas slipped 1.3% while fresh fruit overall rose 5.5%.",
+   "note": "National averages. Season and store change what you pay.",
+   "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+   "caption": "Apples are up. Bananas are down a little.\n\nOver the year to November, the Bureau of Labor Statistics has apples up 7.4% and bananas down 1.3%. Citrus fruits rose 3.3%, and all fresh fruit together is up 5.5%, ahead of the 3.7% for prices overall. On a hypothetical $20 of fresh fruit last year, that's about $1.10 more.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+   "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+   "originality_element": "fruit by fruit comparison",
+   "recompute": [
+    {
+     "fn": "pct_of",
+     "args": [
+      20,
+      5.5
+     ],
+     "expect": 1.1
+    }
+   ],
+   "claims": [
+    {
+     "id": "c1",
+     "text": "apples +7.4% y/y",
+     "type": "SOURCED",
+     "value": 7.4,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Apples 0.075 | 7.4 | -0.3 | 1.0 | -1.6 | 1.5",
+     "fetched_at": "2026-12-29T10:50:01+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "bananas -1.3% y/y",
+     "type": "SOURCED",
+     "value": -1.3,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Bananas 0.058 | -1.3 | -0.3 | 1.0 | -0.2 | -0.3",
+     "fetched_at": "2026-12-29T10:50:01+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "citrus fruits +3.3% y/y",
+     "type": "SOURCED",
+     "value": 3.3,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Citrus fruits 0.079 | 3.3 | -3.2 | -0.9 | -0.4 | -3.3",
+     "fetched_at": "2026-12-29T10:50:01+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c4",
+     "text": "fresh fruits +5.5% y/y",
+     "type": "SOURCED",
+     "value": 5.5,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Fresh fruits 0.534 | 5.5 | 1.8 | 0.8 | -0.4 | 0.9",
+     "fetched_at": "2026-12-29T10:50:01+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c5",
+     "text": "all items +3.7% y/y",
+     "type": "SOURCED",
+     "value": 3.7,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: All items 100.000 | 3.7 | -0.4 | 0.6 | 0.4 | -0.1",
+     "fetched_at": "2026-12-29T10:50:01+00:00",
+     "status": "final"
+    },
+    {
+     "id": "h1",
+     "text": "example $20 of fresh fruit a year ago",
+     "type": "HYPOTHETICAL",
+     "value": 20,
+     "unit": "USD",
+     "assumptions": "Illustrative amount only"
+    },
+    {
+     "id": "d1",
+     "text": "5.5% of $20 = $1.10",
+     "type": "DERIVED",
+     "value": 1.1,
+     "unit": "USD",
+     "inputs": [
+      "h1",
+      "c4"
+     ],
+     "formula": "wallet.pct_of v1"
+    }
+   ],
+   "question": false,
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS",
+    "c5": "PASS",
+    "h1": "PASS",
+    "d1": "PASS"
+   },
+   "chips": [
+    "Bananas: -1.3%",
+    "Citrus: +3.3%",
+    "All fresh fruit: +5.5%"
+   ]
+  }
+ ]
+}

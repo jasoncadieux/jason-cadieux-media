@@ -1,0 +1,135 @@
+{
+ "slot_id": "2026-12-29T12:30",
+ "platform": "facebook",
+ "tag": "MONEY",
+ "headline": "Seafood rose more than chicken over the year",
+ "big": "+5.5%",
+ "label": "Fish and seafood, 12 months to Nov 2026",
+ "meaning": "On a hypothetical $40 of seafood a year ago, that's $2.20 more.",
+ "note": "National averages. Prices at your store may differ.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "Seafood prices jumped. Chicken barely moved.\n\nPlanning food for New Year's Eve? The Bureau of Labor Statistics has fish and seafood up 5.5% from a year ago and chicken up 0.4%. Beef and veal land in between at 3.3%. On a hypothetical $40 of seafood last year, 5.5% is $2.20 more. Your own counter may be different.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+ "originality_element": "three proteins compared",
+ "recompute": [
+  {
+   "fn": "pct_of",
+   "args": [
+    40,
+    5.5
+   ],
+   "expect": 2.2
+  }
+ ],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "h1": "PASS",
+  "d1": "PASS"
+ },
+ "chips": [
+  "Chicken: +0.4%",
+  "Beef and veal: +3.3%"
+ ],
+ "id": "2026-12-29T1230",
+ "image": "queue/packets/2026-12-29T1230.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "Seafood rose more than chicken over the year +5.5% Fish and seafood, 12 months to Nov 2026 On a hypothetical $40 of seafood a year ago, that's $2.20 more.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "fish and seafood +5.5% y/y",
+   "type": "SOURCED",
+   "value": 5.5,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Fish and seafood 0.316 | 5.5 | 1.3 | 0.1 | 0.1 | 1.3",
+   "fetched_at": "2026-12-29T10:50:01+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "chicken +0.4% y/y",
+   "type": "SOURCED",
+   "value": 0.4,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Chicken 0.279 | 0.4 | 0.3 | 1.3 | 0.5 | 0.7",
+   "fetched_at": "2026-12-29T10:50:01+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "beef and veal +3.3% y/y",
+   "type": "SOURCED",
+   "value": 3.3,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Beef and veal 0.627 | 3.3 | 0.6 | -1.0 | 0.9 | 1.4",
+   "fetched_at": "2026-12-29T10:50:01+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "h1",
+   "text": "example $40 of seafood a year ago",
+   "type": "HYPOTHETICAL",
+   "value": 40,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [],
+   "formula": "",
+   "assumptions": "Illustrative amount only"
+  },
+  {
+   "id": "d1",
+   "text": "5.5% of $40 = $2.20",
+   "type": "DERIVED",
+   "value": 2.2,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "h1",
+    "c1"
+   ],
+   "formula": "wallet.pct_of v1",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "159d0642ef54f49ed4826d7570880a96dc2b8773d552c4aa877ce27d6356860e"
+}

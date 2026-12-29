@@ -1,0 +1,135 @@
+{
+ "slot_id": "2026-12-29T10:00",
+ "platform": "facebook",
+ "tag": "HOUSING",
+ "headline": "Big appliances cost a bit less than last year",
+ "big": "-0.6%",
+ "label": "Major appliances, 12 months to Nov 2026",
+ "meaning": "On a hypothetical $1,000 appliance a year ago, that's about $6 less.",
+ "note": "National index. Up 0.9% in November alone (seasonally adjusted).",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "Big appliances are a touch cheaper than a year ago.\n\nThe Bureau of Labor Statistics has major appliances down 0.6% over the year to November, while prices overall rose 3.7%. On a hypothetical $1,000 appliance, that's about $6 less. Lately it has been climbing though, up 0.9% in November alone (seasonally adjusted).\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+ "originality_element": "appliances set against all prices and the latest month",
+ "recompute": [
+  {
+   "fn": "pct_of",
+   "args": [
+    1000,
+    0.6
+   ],
+   "expect": 6
+  }
+ ],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "h1": "PASS",
+  "d1": "PASS"
+ },
+ "chips": [
+  "All prices: +3.7%",
+  "Nov (seasonally adj.): +0.9%"
+ ],
+ "id": "2026-12-29T1000",
+ "image": "queue/packets/2026-12-29T1000.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "Big appliances cost a bit less than last year -0.6% Major appliances, 12 months to Nov 2026 On a hypothetical $1,000 appliance a year ago, that's about $6 less.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "major appliances -0.6% y/y",
+   "type": "SOURCED",
+   "value": -0.6,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Major appliances 0.064 | -0.6 | -0.2 | 0.0 | 1.4 | 0.9",
+   "fetched_at": "2026-12-29T10:50:01+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "major appliances +0.9% SA in Nov",
+   "type": "SOURCED",
+   "value": 0.9,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Major appliances 0.064 | -0.6 | -0.2 | 0.0 | 1.4 | 0.9",
+   "fetched_at": "2026-12-29T10:50:01+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "all items +3.7% y/y",
+   "type": "SOURCED",
+   "value": 3.7,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: All items 100.000 | 3.7 | -0.4 | 0.6 | 0.4 | -0.1",
+   "fetched_at": "2026-12-29T10:50:01+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "h1",
+   "text": "example $1,000 appliance a year ago",
+   "type": "HYPOTHETICAL",
+   "value": 1000,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [],
+   "formula": "",
+   "assumptions": "Illustrative amount only"
+  },
+  {
+   "id": "d1",
+   "text": "0.6% of $1,000 = $6 less",
+   "type": "DERIVED",
+   "value": 6,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "h1",
+    "c1"
+   ],
+   "formula": "wallet.pct_of v1",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "6da21d18642da3be1916e88d8411cc7a718cf6bc5019ba268009165ab7fdf174"
+}

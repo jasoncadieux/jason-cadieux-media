@@ -1,0 +1,145 @@
+{
+ "slot_id": "2026-12-29T15:00",
+ "platform": "facebook",
+ "tag": "EXPLAINER",
+ "headline": "What 5.2% more for laundry adds up to",
+ "big": "$54.08",
+ "label": "Extra over 52 weeks on a hypothetical $20 a week last year",
+ "meaning": "That's $1.04 more each week at the 5.2% national pace.",
+ "note": "Laundry and dry cleaning services, national index. Local prices vary.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "Laundry and dry cleaning cost more than last year.\n\nThe Bureau of Labor Statistics has laundry and dry cleaning services up 5.2% from a year ago, more than the 3.7% for prices overall. Here's the math on a hypothetical $20 a week last year: 5.2% is $1.04 more each week, or $54.08 if that holds for 52 weeks. Your laundromat or cleaner may have raised prices more or less than that.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+ "originality_element": "Wallet Math: weekly and yearly cost of the increase",
+ "recompute": [
+  {
+   "fn": "pct_of",
+   "args": [
+    20,
+    5.2
+   ],
+   "expect": 1.04
+  },
+  {
+   "fn": "pct_of",
+   "args": [
+    1040,
+    5.2
+   ],
+   "expect": 54.08
+  }
+ ],
+ "question": false,
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "h1": "PASS",
+  "d1": "PASS",
+  "d2": "PASS"
+ },
+ "chips": [
+  "5.2% vs 3.7% overall",
+  "$1.04 more a week"
+ ],
+ "id": "2026-12-29T1500",
+ "image": "queue/packets/2026-12-29T1500.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "What 5.2% more for laundry adds up to $54.08 Extra over 52 weeks on a hypothetical $20 a week last year That's $1.04 more each week at the 5.2% national pace.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "laundry and dry cleaning services +5.2% y/y",
+   "type": "SOURCED",
+   "value": 5.2,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: Laundry and dry cleaning services 0.130 | 5.2 | 0.0 | 0.5 | 0.1 | 0.0",
+   "fetched_at": "2026-12-29T10:50:01+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "all items +3.7% y/y",
+   "type": "SOURCED",
+   "value": 3.7,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "Table 2 (Nov 2026), cells: relative importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov: All items 100.000 | 3.7 | -0.4 | 0.6 | 0.4 | -0.1",
+   "fetched_at": "2026-12-29T10:50:01+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "h1",
+   "text": "example $20 a week a year ago",
+   "type": "HYPOTHETICAL",
+   "value": 20,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [],
+   "formula": "",
+   "assumptions": "Illustrative amount only"
+  },
+  {
+   "id": "d1",
+   "text": "$1.04 more a week",
+   "type": "DERIVED",
+   "value": 1.04,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "h1",
+    "c1"
+   ],
+   "formula": "wallet.pct_of v1",
+   "assumptions": ""
+  },
+  {
+   "id": "d2",
+   "text": "$54.08 over 52 weeks",
+   "type": "DERIVED",
+   "value": 54.08,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "d1"
+   ],
+   "formula": "wallet.pct_of v1",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "dafcf2cdbf84988b50f33643657601a583721a2ab28fe0f8841b3e75d0b05991"
+}
