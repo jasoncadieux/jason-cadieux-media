@@ -1,0 +1,91 @@
+{
+ "slot_id": "2026-12-30T12:30",
+ "platform": "facebook",
+ "question": false,
+ "recompute": [],
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS"
+ },
+ "tag": "MONEY",
+ "headline": "K-12 tuition rose more than college tuition",
+ "big": "+4.9%",
+ "label": "Elementary and high school tuition and fees, 12 months to Nov 2026",
+ "meaning": "College tuition and fees rose 3.7%, the same as prices overall.",
+ "note": "National averages. Individual schools vary.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "Grade school and high school tuition rose faster than college.\n\nOver the year to November, the Bureau of Labor Statistics has elementary and high school tuition and fees up 4.9%. College tuition and fees rose 3.7%, right in line with prices overall. These are national averages, so your school's bill may look different.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+ "originality_element": "K-12 and college tuition compared",
+ "chips": [
+  "College: +3.7%",
+  "All prices: +3.7%"
+ ],
+ "id": "2026-12-30T1230",
+ "image": "queue/packets/2026-12-30T1230.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "K-12 tuition rose more than college tuition +4.9% Elementary and high school tuition and fees, 12 months to Nov 2026 College tuition and fees rose 3.7%, the same as prices overall.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "elementary and high school tuition and fees +4.9% y/y",
+   "type": "SOURCED",
+   "value": 4.9,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "CPI Table 2, Nov 2026 (rel. importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov): Elementary and high school tuition and fees 0.410 | 4.9 | 0.0",
+   "fetched_at": "2026-12-30T10:55:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "college tuition and fees +3.7% y/y",
+   "type": "SOURCED",
+   "value": 3.7,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "CPI Table 2, Nov 2026 (rel. importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov): College tuition and fees 1.348 | 3.7 | -0.1",
+   "fetched_at": "2026-12-30T10:55:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "all items +3.7% y/y",
+   "type": "SOURCED",
+   "value": 3.7,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "CPI Table 2, Nov 2026 (rel. importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov): All items 100.000 | 3.7",
+   "fetched_at": "2026-12-30T10:55:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "b19ca5d7c50ae2badaa659ebb95b619a77c19636e5fc66efb7cf37431fe42ebe"
+}

@@ -1,0 +1,161 @@
+{
+ "slot_id": "2026-12-30T15:00",
+ "platform": "facebook",
+ "question": false,
+ "recompute": [
+  {
+   "fn": "pct_of",
+   "args": [
+    500,
+    4.7
+   ],
+   "expect": 23.5
+  },
+  {
+   "fn": "pct_of",
+   "args": [
+    26000,
+    4.7
+   ],
+   "expect": 1222
+  }
+ ],
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "h1": "PASS",
+  "d1": "PASS",
+  "d2": "PASS"
+ },
+ "tag": "EXPLAINER",
+ "headline": "What 4.7% more for home health care adds up to",
+ "big": "$1,222",
+ "label": "Extra over 52 weeks if the difference holds, on a hypothetical $500 a week a year ago",
+ "meaning": "That's $23.50 more each week at the 4.7% national one-year increase.",
+ "note": "National index. Local agency rates vary.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "Home health care costs more than it did a year ago.\n\nThe Bureau of Labor Statistics has home health care up 4.7% over the year to November, ahead of the 3.7% for prices overall. Here's the math on a hypothetical $500 a week last year: 4.7% is $23.50 more each week, or $1,222 if that holds for 52 weeks. Nursing homes and adult day services rose 4.9%.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+ "originality_element": "Wallet Math: weekly and yearly cost of the increase",
+ "chips": [
+  "Nursing homes, adult day: +4.9%",
+  "All prices: +3.7%"
+ ],
+ "id": "2026-12-30T1500",
+ "image": "queue/packets/2026-12-30T1500.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "What 4.7% more for home health care adds up to $1,222 Extra over 52 weeks if the difference holds, on a hypothetical $500 a week a year ago That's $23.50 more each week at the 4.7% national one-year increase.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "home health care +4.7% y/y",
+   "type": "SOURCED",
+   "value": 4.7,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "CPI Table 2, Nov 2026 (rel. importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov): Home health care 0.228 | 4.7 | 1.7",
+   "fetched_at": "2026-12-30T10:55:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "nursing homes and adult day services +4.9% y/y",
+   "type": "SOURCED",
+   "value": 4.9,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "CPI Table 2, Nov 2026 (rel. importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov): Nursing homes and adult day services 0.222 | 4.9 | 0.0",
+   "fetched_at": "2026-12-30T10:55:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "all items +3.7% y/y",
+   "type": "SOURCED",
+   "value": 3.7,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "CPI Table 2, Nov 2026 (rel. importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov): All items 100.000 | 3.7",
+   "fetched_at": "2026-12-30T10:55:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "h1",
+   "text": "example $500 a week a year ago",
+   "type": "HYPOTHETICAL",
+   "value": 500,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [],
+   "formula": "",
+   "assumptions": "Illustrative amount only"
+  },
+  {
+   "id": "d1",
+   "text": "4.7% of 500 = 23.50",
+   "type": "DERIVED",
+   "value": 23.5,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "h1",
+    "c1"
+   ],
+   "formula": "wallet.pct_of v1",
+   "assumptions": ""
+  },
+  {
+   "id": "d2",
+   "text": "23.50 x 52 = 1,222",
+   "type": "DERIVED",
+   "value": 1222,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "d1"
+   ],
+   "formula": "wallet.pct_of v1",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "8fe61552158d4f38be836a470b2197ab7405fc742ec4e8c39632c7832a9175b1"
+}

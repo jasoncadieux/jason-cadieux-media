@@ -1,0 +1,110 @@
+{
+ "slot_id": "2026-12-30T07:30",
+ "platform": "facebook",
+ "question": false,
+ "recompute": [],
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "d1": "PASS"
+ },
+ "tag": "MONEY",
+ "headline": "The top earned income tax credit goes up for 2027",
+ "big": "$8,496",
+ "label": "Maximum EITC, tax year 2027, three or more qualifying children",
+ "meaning": "That's $265 more than the 2026 maximum of $8,231.",
+ "note": "What you can get depends on income, filing status and number of children.",
+ "source": "Source: IRS, IR-2026-133",
+ "caption": "The top earned income tax credit gets a bit bigger.\n\nFor tax year 2027, the returns filed in 2028, the IRS puts the maximum at $8,496, up from $8,231 for 2026. That's $265 more. The top amount is for people with three or more qualifying children, and what you actually get depends on your income and filing status.\n\nSource: IRS, IR-2026-133.",
+ "first_comment": "Source: https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts",
+ "originality_element": "2027 maximum set against 2026",
+ "chips": [
+  "2026: $8,231",
+  "2027: $8,496"
+ ],
+ "id": "2026-12-30T0730",
+ "image": "queue/packets/2026-12-30T0730.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "The top earned income tax credit goes up for 2027 $8,496 Maximum EITC, tax year 2027, three or more qualifying children That's $265 more than the 2026 maximum of $8,231.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "2027 maximum EITC $8,496 for three or more qualifying children",
+   "type": "SOURCED",
+   "value": 8496,
+   "unit": "USD",
+   "period": "TY2027",
+   "source_id": "irs.newsroom",
+   "evidence": "IR-2026-133: 'The tax year 2027 maximum Earned Income Tax Credit (EITC) amount is $8,496 for qualifying taxpayers who have three or more qualifying children, up from $8,231 for tax year 2026.'",
+   "fetched_at": "2026-12-30T10:55:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "2026 maximum $8,231",
+   "type": "SOURCED",
+   "value": 8231,
+   "unit": "USD",
+   "period": "TY2026",
+   "source_id": "irs.newsroom",
+   "evidence": "IR-2026-133: 'up from $8,231 for tax year 2026.'",
+   "fetched_at": "2026-12-30T10:55:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "tax year 2027 adjustments apply to returns filed in 2028",
+   "type": "SOURCED",
+   "value": 2028,
+   "unit": "year",
+   "period": "TY2027",
+   "source_id": "irs.newsroom",
+   "evidence": "IR-2026-133: 'The tax year 2027 adjustments described below generally apply to tax returns filed in 2028.'",
+   "fetched_at": "2026-12-30T10:55:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "d1",
+   "text": "8496 - 8231 = 265",
+   "type": "DERIVED",
+   "value": 265,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "c2"
+   ],
+   "formula": "difference v1",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "51cde13ae67601ae549c0c281da24afc9c71601f3ed907647a9505f7ce1d08d6"
+}

@@ -1,0 +1,135 @@
+{
+ "slot_id": "2026-12-30T10:00",
+ "platform": "facebook",
+ "question": false,
+ "recompute": [
+  {
+   "fn": "pct_of",
+   "args": [
+    300,
+    151.9
+   ],
+   "expect": 455.7
+  }
+ ],
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "h1": "PASS",
+  "d1": "PASS"
+ },
+ "tag": "HOUSING",
+ "headline": "Heating oil fell in November but is still way up",
+ "big": "+51.9%",
+ "label": "Fuel oil, 12 months to Nov 2026",
+ "meaning": "A hypothetical $300 fill a year ago would be $455.70 at that rate.",
+ "note": "National index, not seasonally adjusted. Your dealer's price can differ.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "Heating oil got cheaper in November. It's still way up.\n\nThe Bureau of Labor Statistics has fuel oil down 11.7% from October to November, but 51.9% higher than a year earlier. Prices overall rose 3.7% over that year. A hypothetical $300 fill last November would be $455.70 at that rate. Your dealer's price may have moved more or less than that.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+ "originality_element": "one-month drop set against the yearly rise",
+ "chips": [
+  "Oct to Nov: -11.7%",
+  "All prices, 1 year: +3.7%"
+ ],
+ "id": "2026-12-30T1000",
+ "image": "queue/packets/2026-12-30T1000.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "Heating oil fell in November but is still way up +51.9% Fuel oil, 12 months to Nov 2026 A hypothetical $300 fill a year ago would be $455.70 at that rate.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "fuel oil +51.9% y/y",
+   "type": "SOURCED",
+   "value": 51.9,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "CPI Table 2, Nov 2026 (rel. importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov): Fuel oil 0.139 | 51.9 | -11.7 | ... | -12.0",
+   "fetched_at": "2026-12-30T10:55:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "fuel oil -11.7% Oct to Nov, not seasonally adjusted",
+   "type": "SOURCED",
+   "value": -11.7,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "CPI Table 2, Nov 2026 (rel. importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov): Fuel oil unadj Oct-Nov -11.7",
+   "fetched_at": "2026-12-30T10:55:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "all items +3.7% y/y",
+   "type": "SOURCED",
+   "value": 3.7,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "CPI Table 2, Nov 2026 (rel. importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov): All items 100.000 | 3.7 | -0.4",
+   "fetched_at": "2026-12-30T10:55:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "h1",
+   "text": "example $300 fill a year ago",
+   "type": "HYPOTHETICAL",
+   "value": 300,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [],
+   "formula": "",
+   "assumptions": "Illustrative amount only"
+  },
+  {
+   "id": "d1",
+   "text": "300 x 1.519 = 455.70",
+   "type": "DERIVED",
+   "value": 455.7,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "h1",
+    "c1"
+   ],
+   "formula": "wallet.pct_of v1",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "d44fa6dc646534111200b56b865c1d4592999f49b9d1972e1df5e06af89c80f5"
+}

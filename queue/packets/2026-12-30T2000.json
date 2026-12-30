@@ -1,0 +1,135 @@
+{
+ "slot_id": "2026-12-30T20:00",
+ "platform": "facebook",
+ "question": false,
+ "recompute": [
+  {
+   "fn": "pct_of",
+   "args": [
+    10,
+    19.2
+   ],
+   "expect": 1.92
+  }
+ ],
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "h1": "PASS",
+  "d1": "PASS"
+ },
+ "tag": "MONEY",
+ "headline": "Newspapers and magazines cost a lot more than last year",
+ "big": "+19.2%",
+ "label": "Newspapers and magazines, 12 months to Nov 2026",
+ "meaning": "Recreational books were about flat, down 0.1%.",
+ "note": "National index. Your subscriptions may differ.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "Newspapers and magazines got pricier. Recreational books didn't.\n\nThe Bureau of Labor Statistics has newspapers and magazines up 19.2% from a year ago. Recreational books slipped 0.1%, and prices overall rose 3.7%. On a hypothetical $10 a month for subscriptions last year, 19.2% comes to $1.92 more each month.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+ "originality_element": "periodicals against books",
+ "chips": [
+  "Recreational books: -0.1%",
+  "All prices: +3.7%"
+ ],
+ "id": "2026-12-30T2000",
+ "image": "queue/packets/2026-12-30T2000.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "Newspapers and magazines cost a lot more than last year +19.2% Newspapers and magazines, 12 months to Nov 2026 Recreational books were about flat, down 0.1%.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "newspapers and magazines +19.2% y/y",
+   "type": "SOURCED",
+   "value": 19.2,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "CPI Table 2, Nov 2026 (rel. importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov): Newspapers and magazines 0.061 | 19.2 | -0.9",
+   "fetched_at": "2026-12-30T10:55:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "recreational books -0.1% y/y",
+   "type": "SOURCED",
+   "value": -0.1,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "CPI Table 2, Nov 2026 (rel. importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov): Recreational books 0.058 | -0.1 | 3.5",
+   "fetched_at": "2026-12-30T10:55:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "all items +3.7% y/y",
+   "type": "SOURCED",
+   "value": 3.7,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "CPI Table 2, Nov 2026 (rel. importance | unadj Nov25-Nov26 | unadj Oct-Nov | SA Aug-Sep | SA Sep-Oct | SA Oct-Nov): All items 100.000 | 3.7",
+   "fetched_at": "2026-12-30T10:55:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "h1",
+   "text": "example $10 a month a year ago",
+   "type": "HYPOTHETICAL",
+   "value": 10,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [],
+   "formula": "",
+   "assumptions": "Illustrative amount only"
+  },
+  {
+   "id": "d1",
+   "text": "19.2% of 10 = 1.92",
+   "type": "DERIVED",
+   "value": 1.92,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "h1",
+    "c1"
+   ],
+   "formula": "wallet.pct_of v1",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "5fc912294ecfccbfb75598f45b5e9aa8be63b5475d4ebb21e39dd2d8efa9209a"
+}
