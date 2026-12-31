@@ -1,0 +1,489 @@
+{
+ "posts": [
+  {
+   "slot_id": "2026-12-31T07:30",
+   "platform": "facebook",
+   "question": false,
+   "recompute": [],
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS"
+   },
+   "tag": "MONEY",
+   "headline": "A new retirement match starts tomorrow",
+   "big": "Up to $1,000",
+   "label": "Saver's Match per eligible person, per year, starting with 2027",
+   "meaning": "It matches up to 50% of the first $2,000 an eligible saver puts in.",
+   "note": "For eligible low- and moderate-income savers. 2026 contributions don't count.",
+   "source": "Source: IRS, IR-2026-148",
+   "caption": "A new retirement match starts tomorrow.\n\nIt's called the Saver's Match. The IRS says eligible low- and moderate-income savers can get a match of up to 50% on the first $2,000 they contribute, so up to $1,000 a year. It counts for contributions from 2027 on, not 2026. You claim it on your 2027 return, filed in 2028.\n\nSource: IRS, IR-2026-148.",
+   "first_comment": "Source: https://www.irs.gov/newsroom/irs-reminder-savers-match-begins-in-2027",
+   "originality_element": "start date eve of the new match",
+   "chips": [
+    "Starts with 2027 contributions",
+    "Claimed in 2028"
+   ],
+   "claims": [
+    {
+     "id": "c1",
+     "text": "match up to 50% of first $2,000",
+     "type": "SOURCED",
+     "value": 50,
+     "unit": "%",
+     "period": "2027",
+     "source_id": "irs.newsroom",
+     "evidence": "IR-2026-148 (Dec. 3, 2026): 'up to 50% of the first $2,000 in qualifying contributions'; for eligible low- and moderate-income taxpayers",
+     "fetched_at": "2026-12-31T10:50:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "maximum $1,000 per eligible individual per year",
+     "type": "SOURCED",
+     "value": 1000,
+     "unit": "USD",
+     "period": "2027",
+     "source_id": "irs.newsroom",
+     "evidence": "IR-2026-148: maximum $1,000 per eligible individual per year",
+     "fetched_at": "2026-12-31T10:50:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "does not apply to 2026 contributions; claimed on 2027 return filed 2028",
+     "type": "SOURCED",
+     "value": 2027,
+     "unit": "year",
+     "period": "2027",
+     "source_id": "irs.newsroom",
+     "evidence": "IR-2026-148: 'The Saver's Match does not apply to contributions made for 2026.' Claimed 'when they file their 2027 federal tax return in 2028'",
+     "fetched_at": "2026-12-31T10:50:00+00:00",
+     "status": "final"
+    }
+   ]
+  },
+  {
+   "slot_id": "2026-12-31T10:00",
+   "platform": "facebook",
+   "question": false,
+   "recompute": [],
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS"
+   },
+   "tag": "HOUSING",
+   "headline": "Midwest new home sales: no clear change",
+   "big": "74,000",
+   "label": "New houses sold in the Midwest, Jan-Nov 2026",
+   "meaning": "Same rounded count as a year earlier. Nationally, sales are down 6.0%.",
+   "note": "Preliminary survey estimates, not seasonally adjusted. Midwest change +0.3%, 90% margin of error ±7.2 points.",
+   "source": "Source: U.S. Census Bureau and HUD, New Residential Sales, Nov 2026",
+   "caption": "Midwest new home sales show no clear change so far this year.\n\nCensus and HUD estimate 74,000 new single-family houses were sold there from January through November, the same rounded count as a year earlier. The change works out to 0.3%, with a margin of error of 7.2 points, so it isn't clear whether sales rose or fell. Across the whole country, sales for those months are down 6.0%.\n\nSource: U.S. Census Bureau and HUD, New Residential Sales, Nov 2026.",
+   "first_comment": "Source: https://www.census.gov/construction/nrs/pdf/newressales.pdf",
+   "originality_element": "Midwest year-to-date against the national figure",
+   "chips": [
+    "Midwest: +0.3%",
+    "U.S. total: -6.0%"
+   ],
+   "claims": [
+    {
+     "id": "c1",
+     "text": "Midwest year-to-date sales 74,000 in 2026",
+     "type": "SOURCED",
+     "value": 74000,
+     "unit": "houses",
+     "period": "Jan-Nov 2026",
+     "source_id": "census.new_res_sales",
+     "evidence": "Table 1b (p): 2026 Year to date: US 584 | NE 25 | MW 74 | South 366 | West 119",
+     "fetched_at": "2026-12-31T10:50:00+00:00",
+     "status": "preliminary"
+    },
+    {
+     "id": "c2",
+     "text": "Midwest year-to-date sales 74,000 in 2025",
+     "type": "SOURCED",
+     "value": 74000,
+     "unit": "houses",
+     "period": "Jan-Nov 2025",
+     "source_id": "census.new_res_sales",
+     "evidence": "Table 1b: 2025 Year to date: US 622 | NE 29 | MW 74 | South 381 | West 138",
+     "fetched_at": "2026-12-31T10:50:00+00:00",
+     "status": "preliminary"
+    },
+    {
+     "id": "c3",
+     "text": "Midwest +0.3% +/-7.2",
+     "type": "SOURCED",
+     "value": 0.3,
+     "unit": "%",
+     "period": "Jan-Nov 2026",
+     "source_id": "census.new_res_sales",
+     "evidence": "Table 1b Year to date percent change: Midwest 0.3% | 90% CI +/-7.2",
+     "fetched_at": "2026-12-31T10:50:00+00:00",
+     "status": "preliminary"
+    },
+    {
+     "id": "c4",
+     "text": "U.S. -6.0% year to date",
+     "type": "SOURCED",
+     "value": -6.0,
+     "unit": "%",
+     "period": "Jan-Nov 2026",
+     "source_id": "census.new_res_sales",
+     "evidence": "Table 1b Year to date percent change: United States -6.0% (+/-3.6)",
+     "fetched_at": "2026-12-31T10:50:00+00:00",
+     "status": "preliminary"
+    }
+   ]
+  },
+  {
+   "slot_id": "2026-12-31T12:30",
+   "platform": "facebook",
+   "question": false,
+   "recompute": [],
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS"
+   },
+   "tag": "MONEY",
+   "headline": "Car rental prices barely moved in a year",
+   "big": "+0.2%",
+   "label": "Car and truck rental, 12 months to Nov 2026",
+   "meaning": "Prices overall rose 3.7% over the same year.",
+   "note": "National index. Your quote depends on place, dates and vehicle.",
+   "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+   "caption": "Car rental prices barely moved over the past year.\n\nThe Bureau of Labor Statistics index for car and truck rental is up 0.2% over the 12 months to November. Prices overall rose 3.7%, and parking and other fees rose 1.3%. That's a national average, so your own quote can be very different depending on where and when you book.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+   "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+   "originality_element": "rental against parking and all prices",
+   "chips": [
+    "All prices: +3.7%",
+    "Parking and other fees: +1.3%"
+   ],
+   "claims": [
+    {
+     "id": "c1",
+     "text": "car and truck rental +0.2% y/y",
+     "type": "SOURCED",
+     "value": 0.2,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "CPI Table 2, Nov 2026: Car and truck rental 0.144 | 0.2 | -3.8 | 5.4 | -5.7 | -3.1",
+     "fetched_at": "2026-12-31T10:50:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "parking and other fees +1.3% y/y",
+     "type": "SOURCED",
+     "value": 1.3,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "CPI Table 2, Nov 2026: Parking and other fees 0.190 | 1.3 | -2.4 | -0.9 | 2.7 | -2.4",
+     "fetched_at": "2026-12-31T10:50:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "all items +3.7% y/y",
+     "type": "SOURCED",
+     "value": 3.7,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "CPI Table 2, Nov 2026: All items 100.000 | 3.7",
+     "fetched_at": "2026-12-31T10:50:00+00:00",
+     "status": "final"
+    }
+   ]
+  },
+  {
+   "slot_id": "2026-12-31T15:00",
+   "platform": "facebook",
+   "question": false,
+   "recompute": [
+    {
+     "fn": "pct_of",
+     "args": [
+      25500,
+      3.8461538461538463
+     ],
+     "expect": 980.77
+    },
+    {
+     "fn": "pct_of",
+     "args": [
+      24500,
+      3.8461538461538463
+     ],
+     "expect": 942.31
+    },
+    {
+     "fn": "pct_of",
+     "args": [
+      1000,
+      3.8461538461538463
+     ],
+     "expect": 38.46
+    }
+   ],
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "h1": "PASS",
+    "d1": "PASS",
+    "d2": "PASS",
+    "d3": "PASS"
+   },
+   "tag": "EXPLAINER",
+   "headline": "The 2027 401(k) max, paycheck by paycheck",
+   "big": "$980.77",
+   "label": "$25,500 split over 26 paychecks",
+   "meaning": "This year's $24,500 limit works out to $942.31, so the gap is $38.46 a check.",
+   "note": "Even contributions over 26 paychecks. Catch-up amounts not included. Plan rules vary.",
+   "source": "Source: IRS, IR-2026-136",
+   "caption": "The 401(k) limit goes up tomorrow.\n\nFor 2027 the IRS puts the employee limit at $25,500, up from $24,500. Split evenly over 26 paychecks, that's $980.77 each, compared with $942.31 for this year's limit, a difference of $38.46. That's only the ceiling, and your plan may have its own rules. Catch-up amounts for people 50 and older come on top.\n\nSource: IRS, IR-2026-136.",
+   "first_comment": "Source: https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+   "originality_element": "annual limit turned into a per-paycheck amount",
+   "chips": [
+    "2026 limit: $24,500",
+    "2027 limit: $25,500"
+   ],
+   "claims": [
+    {
+     "id": "c1",
+     "text": "2027 401(k) employee limit $25,500",
+     "type": "SOURCED",
+     "value": 25500,
+     "unit": "USD",
+     "period": "2027",
+     "source_id": "irs.newsroom",
+     "evidence": "IR-2026-136: '$25,500, up from $24,500 for 2026.'",
+     "fetched_at": "2026-12-31T10:50:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "2026 limit $24,500",
+     "type": "SOURCED",
+     "value": 24500,
+     "unit": "USD",
+     "period": "2026",
+     "source_id": "irs.newsroom",
+     "evidence": "IR-2026-136: '$25,500, up from $24,500 for 2026.'",
+     "fetched_at": "2026-12-31T10:50:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "catch-up for age 50+ is in addition to the limit",
+     "type": "SOURCED",
+     "value": 8500,
+     "unit": "USD",
+     "period": "2027",
+     "source_id": "irs.newsroom",
+     "evidence": "IR-2026-136: catch-up for 50 and over '$8,500, up from $8,000 for 2026', up to $34,000 in all",
+     "fetched_at": "2026-12-31T10:50:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "h1",
+     "text": "26 paychecks a year",
+     "type": "HYPOTHETICAL",
+     "value": 26,
+     "unit": "paychecks",
+     "assumptions": "Even contributions, paid every two weeks"
+    },
+    {
+     "id": "d1",
+     "text": "25,500 / 26 = 980.77",
+     "type": "DERIVED",
+     "value": 980.77,
+     "unit": "USD",
+     "inputs": [
+      "c1",
+      "h1"
+     ],
+     "formula": "wallet.pct_of v1"
+    },
+    {
+     "id": "d2",
+     "text": "24,500 / 26 = 942.31",
+     "type": "DERIVED",
+     "value": 942.31,
+     "unit": "USD",
+     "inputs": [
+      "c2",
+      "h1"
+     ],
+     "formula": "wallet.pct_of v1"
+    },
+    {
+     "id": "d3",
+     "text": "difference 38.46 per paycheck",
+     "type": "DERIVED",
+     "value": 38.46,
+     "unit": "USD",
+     "inputs": [
+      "d1",
+      "d2"
+     ],
+     "formula": "wallet.pct_of v1"
+    }
+   ]
+  },
+  {
+   "slot_id": "2026-12-31T17:30",
+   "platform": "facebook",
+   "question": false,
+   "recompute": [],
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS"
+   },
+   "tag": "HOUSING",
+   "headline": "The average new house price, now and a year ago",
+   "big": "$525,200",
+   "label": "Average sales price of new houses sold, Nov 2026",
+   "meaning": "2.4% lower on paper, but the margin of error is ±7.7 points.",
+   "note": "Preliminary survey estimates. Prices also shift with the mix of homes sold.",
+   "source": "Source: U.S. Census Bureau and HUD, New Residential Sales, Nov 2026",
+   "caption": "The average new house sold for $525,200 in November.\n\nA year earlier the average was $537,900, according to Census and HUD. That's 2.4% lower, but the margin of error is 7.7 points, so it isn't clear prices really fell. The mix of homes sold, by size and region for example, moves this number too.\n\nSource: U.S. Census Bureau and HUD, New Residential Sales, Nov 2026.",
+   "first_comment": "Source: https://www.census.gov/construction/nrs/pdf/newressales.pdf",
+   "originality_element": "average price year over year with its margin of error",
+   "bars": [
+    [
+     "Nov 2025",
+     537900
+    ],
+    [
+     "Nov 2026",
+     525200
+    ]
+   ],
+   "bar_fmt": "money_plain",
+   "chart_source": "census.new_res_sales",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "average price Nov 2026 $525,200",
+     "type": "SOURCED",
+     "value": 525200,
+     "unit": "USD",
+     "period": "Nov 2026",
+     "source_id": "census.new_res_sales",
+     "evidence": "'The average sales price of new houses sold in November 2026 was $525,200.'",
+     "fetched_at": "2026-12-31T10:50:00+00:00",
+     "status": "preliminary"
+    },
+    {
+     "id": "c2",
+     "text": "average price Nov 2025 $537,900",
+     "type": "SOURCED",
+     "value": 537900,
+     "unit": "USD",
+     "period": "Nov 2025",
+     "source_id": "census.new_res_sales",
+     "evidence": "'...below the November 2025 price of $537,900.'",
+     "fetched_at": "2026-12-31T10:50:00+00:00",
+     "status": "preliminary"
+    },
+    {
+     "id": "c3",
+     "text": "-2.4% +/-7.7",
+     "type": "SOURCED",
+     "value": -2.4,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "census.new_res_sales",
+     "evidence": "'This ... is 2.4 percent (±7.7 percent)* below the November 2025 price'",
+     "fetched_at": "2026-12-31T10:50:00+00:00",
+     "status": "preliminary"
+    },
+    {
+     "id": "c4",
+     "text": "price changes reflect the mix of houses sold",
+     "type": "SOURCED",
+     "value": null,
+     "unit": "",
+     "period": "Nov 2026",
+     "source_id": "census.new_res_sales",
+     "evidence": "Explanatory Notes: 'Changes in sales price data reflect changes in the distribution of houses by region, size, etc., as well as changes in the prices of houses with identical characteristics.'",
+     "fetched_at": "2026-12-31T10:50:00+00:00",
+     "status": "preliminary"
+    }
+   ]
+  },
+  {
+   "slot_id": "2026-12-31T20:00",
+   "platform": "facebook",
+   "question": false,
+   "recompute": [],
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS"
+   },
+   "tag": "MONEY",
+   "headline": "Ice cream prices are flat from a year ago",
+   "big": "0.0%",
+   "label": "Ice cream and related products, 12 months to Nov 2026",
+   "meaning": "Prices overall rose 3.7% over the same year.",
+   "note": "National average index. Brands and store prices differ.",
+   "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+   "caption": "Ice cream prices are flat from a year ago.\n\nIf it's on the menu tonight, here's a small one to end the year. The Bureau of Labor Statistics index for ice cream and related products shows 0.0% change over the 12 months to November, while prices overall rose 3.7%. Before seasonal adjustment, it did go up 1.2% from October to November. Happy New Year.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+   "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+   "originality_element": "New Year's Eve dessert against all prices",
+   "chips": [
+    "All prices: +3.7%",
+    "Oct to Nov: +1.2%"
+   ],
+   "claims": [
+    {
+     "id": "c1",
+     "text": "ice cream and related products 0.0% y/y",
+     "type": "SOURCED",
+     "value": 0.0,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "CPI Table 2, Nov 2026: Ice cream and related products 0.107 | 0.0 | 1.2 | -1.3 | 1.0 | 0.7",
+     "fetched_at": "2026-12-31T10:50:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "ice cream +1.2% Oct to Nov, unadjusted",
+     "type": "SOURCED",
+     "value": 1.2,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "CPI Table 2, Nov 2026: Ice cream and related products, unadjusted Oct-Nov 2026: 1.2",
+     "fetched_at": "2026-12-31T10:50:00+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "all items +3.7% y/y",
+     "type": "SOURCED",
+     "value": 3.7,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "CPI Table 2, Nov 2026: All items 100.000 | 3.7",
+     "fetched_at": "2026-12-31T10:50:00+00:00",
+     "status": "final"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "slot_id": "2026-12-31T12:30",
+ "platform": "facebook",
+ "question": false,
+ "recompute": [],
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS"
+ },
+ "tag": "MONEY",
+ "headline": "Car rental prices barely moved in a year",
+ "big": "+0.2%",
+ "label": "Car and truck rental, 12 months to Nov 2026",
+ "meaning": "Prices overall rose 3.7% over the same year.",
+ "note": "National index. Your quote depends on place, dates and vehicle.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "Car rental prices barely moved over the past year.\n\nThe Bureau of Labor Statistics index for car and truck rental is up 0.2% over the 12 months to November. Prices overall rose 3.7%, and parking and other fees rose 1.3%. That's a national average, so your own quote can be very different depending on where and when you book.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+ "originality_element": "rental against parking and all prices",
+ "chips": [
+  "All prices: +3.7%",
+  "Parking and other fees: +1.3%"
+ ],
+ "id": "2026-12-31T1230",
+ "image": "queue/packets/2026-12-31T1230.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "Car rental prices barely moved in a year +0.2% Car and truck rental, 12 months to Nov 2026 Prices overall rose 3.7% over the same year.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "car and truck rental +0.2% y/y",
+   "type": "SOURCED",
+   "value": 0.2,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "CPI Table 2, Nov 2026: Car and truck rental 0.144 | 0.2 | -3.8 | 5.4 | -5.7 | -3.1",
+   "fetched_at": "2026-12-31T10:50:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "parking and other fees +1.3% y/y",
+   "type": "SOURCED",
+   "value": 1.3,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "CPI Table 2, Nov 2026: Parking and other fees 0.190 | 1.3 | -2.4 | -0.9 | 2.7 | -2.4",
+   "fetched_at": "2026-12-31T10:50:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "all items +3.7% y/y",
+   "type": "SOURCED",
+   "value": 3.7,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "CPI Table 2, Nov 2026: All items 100.000 | 3.7",
+   "fetched_at": "2026-12-31T10:50:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "0a8abbb9a65c5e9ac689bfbd95440a8d37852cf20053b84fdd5c6e086e3adcd1"
+}

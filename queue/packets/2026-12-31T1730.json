@@ -1,0 +1,115 @@
+{
+ "slot_id": "2026-12-31T17:30",
+ "platform": "facebook",
+ "question": false,
+ "recompute": [],
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "c4": "PASS"
+ },
+ "tag": "HOUSING",
+ "headline": "The average new house price, now and a year ago",
+ "big": "$525,200",
+ "label": "Average sales price of new houses sold, Nov 2026",
+ "meaning": "2.4% lower on paper, but the margin of error is \u00b17.7 points.",
+ "note": "Preliminary survey estimates. Prices also shift with the mix of homes sold.",
+ "source": "Source: U.S. Census Bureau and HUD, New Residential Sales, Nov 2026",
+ "caption": "The average new house sold for $525,200 in November.\n\nA year earlier the average was $537,900, according to Census and HUD. That's 2.4% lower, but the margin of error is 7.7 points, so it isn't clear prices really fell. The mix of homes sold, by size and region for example, moves this number too.\n\nSource: U.S. Census Bureau and HUD, New Residential Sales, Nov 2026.",
+ "first_comment": "Source: https://www.census.gov/construction/nrs/pdf/newressales.pdf",
+ "originality_element": "average price year over year with its margin of error",
+ "bars": [
+  [
+   "Nov 2025",
+   537900
+  ],
+  [
+   "Nov 2026",
+   525200
+  ]
+ ],
+ "bar_fmt": "money_plain",
+ "chart_source": "census.new_res_sales",
+ "id": "2026-12-31T1730",
+ "image": "queue/packets/2026-12-31T1730.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "The average new house price, now and a year ago $525,200 Average sales price of new houses sold, Nov 2026 2.4% lower on paper, but the margin of error is \u00b17.7 points.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "average price Nov 2026 $525,200",
+   "type": "SOURCED",
+   "value": 525200,
+   "unit": "USD",
+   "period": "Nov 2026",
+   "source_id": "census.new_res_sales",
+   "evidence": "'The average sales price of new houses sold in November 2026 was $525,200.'",
+   "fetched_at": "2026-12-31T10:50:00+00:00",
+   "status": "preliminary",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "average price Nov 2025 $537,900",
+   "type": "SOURCED",
+   "value": 537900,
+   "unit": "USD",
+   "period": "Nov 2025",
+   "source_id": "census.new_res_sales",
+   "evidence": "'...below the November 2025 price of $537,900.'",
+   "fetched_at": "2026-12-31T10:50:00+00:00",
+   "status": "preliminary",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "-2.4% +/-7.7",
+   "type": "SOURCED",
+   "value": -2.4,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "census.new_res_sales",
+   "evidence": "'This ... is 2.4 percent (\u00b17.7 percent)* below the November 2025 price'",
+   "fetched_at": "2026-12-31T10:50:00+00:00",
+   "status": "preliminary",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c4",
+   "text": "price changes reflect the mix of houses sold",
+   "type": "SOURCED",
+   "value": null,
+   "unit": "",
+   "period": "Nov 2026",
+   "source_id": "census.new_res_sales",
+   "evidence": "Explanatory Notes: 'Changes in sales price data reflect changes in the distribution of houses by region, size, etc., as well as changes in the prices of houses with identical characteristics.'",
+   "fetched_at": "2026-12-31T10:50:00+00:00",
+   "status": "preliminary",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "5c2e008cf73e74956239f02807ba43dff7c86529815ff15ed8e88d00d2182823"
+}

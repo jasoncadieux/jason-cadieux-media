@@ -1,0 +1,91 @@
+{
+ "slot_id": "2026-12-31T07:30",
+ "platform": "facebook",
+ "question": false,
+ "recompute": [],
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS"
+ },
+ "tag": "MONEY",
+ "headline": "A new retirement match starts tomorrow",
+ "big": "Up to $1,000",
+ "label": "Saver's Match per eligible person, per year, starting with 2027",
+ "meaning": "It matches up to 50% of the first $2,000 an eligible saver puts in.",
+ "note": "For eligible low- and moderate-income savers. 2026 contributions don't count.",
+ "source": "Source: IRS, IR-2026-148",
+ "caption": "A new retirement match starts tomorrow.\n\nIt's called the Saver's Match. The IRS says eligible low- and moderate-income savers can get a match of up to 50% on the first $2,000 they contribute, so up to $1,000 a year. It counts for contributions from 2027 on, not 2026. You claim it on your 2027 return, filed in 2028.\n\nSource: IRS, IR-2026-148.",
+ "first_comment": "Source: https://www.irs.gov/newsroom/irs-reminder-savers-match-begins-in-2027",
+ "originality_element": "start date eve of the new match",
+ "chips": [
+  "Starts with 2027 contributions",
+  "Claimed in 2028"
+ ],
+ "id": "2026-12-31T0730",
+ "image": "queue/packets/2026-12-31T0730.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "A new retirement match starts tomorrow Up to $1,000 Saver's Match per eligible person, per year, starting with 2027 It matches up to 50% of the first $2,000 an eligible saver puts in.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "match up to 50% of first $2,000",
+   "type": "SOURCED",
+   "value": 50,
+   "unit": "%",
+   "period": "2027",
+   "source_id": "irs.newsroom",
+   "evidence": "IR-2026-148 (Dec. 3, 2026): 'up to 50% of the first $2,000 in qualifying contributions'; for eligible low- and moderate-income taxpayers",
+   "fetched_at": "2026-12-31T10:50:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "maximum $1,000 per eligible individual per year",
+   "type": "SOURCED",
+   "value": 1000,
+   "unit": "USD",
+   "period": "2027",
+   "source_id": "irs.newsroom",
+   "evidence": "IR-2026-148: maximum $1,000 per eligible individual per year",
+   "fetched_at": "2026-12-31T10:50:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "does not apply to 2026 contributions; claimed on 2027 return filed 2028",
+   "type": "SOURCED",
+   "value": 2027,
+   "unit": "year",
+   "period": "2027",
+   "source_id": "irs.newsroom",
+   "evidence": "IR-2026-148: 'The Saver's Match does not apply to contributions made for 2026.' Claimed 'when they file their 2027 federal tax return in 2028'",
+   "fetched_at": "2026-12-31T10:50:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "56bb0f21fa21ebd0af7a94821783639fbd867a1e4997f6f76b81c8839ce68ba4"
+}

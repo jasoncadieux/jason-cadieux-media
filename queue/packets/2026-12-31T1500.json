@@ -1,0 +1,189 @@
+{
+ "slot_id": "2026-12-31T15:00",
+ "platform": "facebook",
+ "question": false,
+ "recompute": [
+  {
+   "fn": "pct_of",
+   "args": [
+    25500,
+    3.8461538461538463
+   ],
+   "expect": 980.77
+  },
+  {
+   "fn": "pct_of",
+   "args": [
+    24500,
+    3.8461538461538463
+   ],
+   "expect": 942.31
+  },
+  {
+   "fn": "pct_of",
+   "args": [
+    1000,
+    3.8461538461538463
+   ],
+   "expect": 38.46
+  }
+ ],
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS",
+  "h1": "PASS",
+  "d1": "PASS",
+  "d2": "PASS",
+  "d3": "PASS"
+ },
+ "tag": "EXPLAINER",
+ "headline": "The 2027 401(k) max, paycheck by paycheck",
+ "big": "$980.77",
+ "label": "$25,500 split over 26 paychecks",
+ "meaning": "This year's $24,500 limit works out to $942.31, so the gap is $38.46 a check.",
+ "note": "Even contributions over 26 paychecks. Catch-up amounts not included. Plan rules vary.",
+ "source": "Source: IRS, IR-2026-136",
+ "caption": "The 401(k) limit goes up tomorrow.\n\nFor 2027 the IRS puts the employee limit at $25,500, up from $24,500. Split evenly over 26 paychecks, that's $980.77 each, compared with $942.31 for this year's limit, a difference of $38.46. That's only the ceiling, and your plan may have its own rules. Catch-up amounts for people 50 and older come on top.\n\nSource: IRS, IR-2026-136.",
+ "first_comment": "Source: https://www.irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500",
+ "originality_element": "annual limit turned into a per-paycheck amount",
+ "chips": [
+  "2026 limit: $24,500",
+  "2027 limit: $25,500"
+ ],
+ "id": "2026-12-31T1500",
+ "image": "queue/packets/2026-12-31T1500.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "The 2027 401(k) max, paycheck by paycheck $980.77 $25,500 split over 26 paychecks This year's $24,500 limit works out to $942.31, so the gap is $38.46 a check.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "2027 401(k) employee limit $25,500",
+   "type": "SOURCED",
+   "value": 25500,
+   "unit": "USD",
+   "period": "2027",
+   "source_id": "irs.newsroom",
+   "evidence": "IR-2026-136: '$25,500, up from $24,500 for 2026.'",
+   "fetched_at": "2026-12-31T10:50:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "2026 limit $24,500",
+   "type": "SOURCED",
+   "value": 24500,
+   "unit": "USD",
+   "period": "2026",
+   "source_id": "irs.newsroom",
+   "evidence": "IR-2026-136: '$25,500, up from $24,500 for 2026.'",
+   "fetched_at": "2026-12-31T10:50:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "catch-up for age 50+ is in addition to the limit",
+   "type": "SOURCED",
+   "value": 8500,
+   "unit": "USD",
+   "period": "2027",
+   "source_id": "irs.newsroom",
+   "evidence": "IR-2026-136: catch-up for 50 and over '$8,500, up from $8,000 for 2026', up to $34,000 in all",
+   "fetched_at": "2026-12-31T10:50:00+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "h1",
+   "text": "26 paychecks a year",
+   "type": "HYPOTHETICAL",
+   "value": 26,
+   "unit": "paychecks",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [],
+   "formula": "",
+   "assumptions": "Even contributions, paid every two weeks"
+  },
+  {
+   "id": "d1",
+   "text": "25,500 / 26 = 980.77",
+   "type": "DERIVED",
+   "value": 980.77,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "h1"
+   ],
+   "formula": "wallet.pct_of v1",
+   "assumptions": ""
+  },
+  {
+   "id": "d2",
+   "text": "24,500 / 26 = 942.31",
+   "type": "DERIVED",
+   "value": 942.31,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c2",
+    "h1"
+   ],
+   "formula": "wallet.pct_of v1",
+   "assumptions": ""
+  },
+  {
+   "id": "d3",
+   "text": "difference 38.46 per paycheck",
+   "type": "DERIVED",
+   "value": 38.46,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "d1",
+    "d2"
+   ],
+   "formula": "wallet.pct_of v1",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "14dd9acc580836162a5f458993742674a7e7f3b9b8581677112d08076afe0e17"
+}
