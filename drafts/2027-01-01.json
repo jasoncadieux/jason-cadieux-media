@@ -1,0 +1,478 @@
+{
+ "posts": [
+  {
+   "slot_id": "2027-01-01T07:30",
+   "platform": "facebook",
+   "question": false,
+   "recompute": [],
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS"
+   },
+   "tag": "MONEY",
+   "headline": "Coffee rose less than prices overall",
+   "big": "+2.5%",
+   "label": "Coffee, 12 months to Nov 2026",
+   "meaning": "Prices overall rose 3.7% over the same year.",
+   "note": "National average indexes for coffee bought for home; instant and roasted use smaller samples. Store prices differ.",
+   "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+   "caption": "Coffee costs a bit more than it did a year ago.\n\nHappy New Year. If the first pot of 2027 is on, here's where coffee stands. The Bureau of Labor Statistics index for coffee bought for home is up 2.5% over the 12 months to November, while prices overall rose 3.7%. Instant coffee went up more, 6.7%. Roasted coffee, only 1.1%.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+   "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+   "originality_element": "instant against roasted coffee and all prices",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "coffee +2.5% y/y",
+     "type": "SOURCED",
+     "value": 2.5,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "CPI Table 2, Nov 2026 (unadjusted 12-month % change): Coffee 2.5",
+     "fetched_at": "2027-01-01T10:48:57+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "instant coffee +6.7% y/y",
+     "type": "SOURCED",
+     "value": 6.7,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "CPI Table 2, Nov 2026 (unadjusted 12-month % change): Instant coffee 6.7",
+     "fetched_at": "2027-01-01T10:48:57+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "roasted coffee +1.1% y/y",
+     "type": "SOURCED",
+     "value": 1.1,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "CPI Table 2, Nov 2026 (unadjusted 12-month % change): Roasted coffee 1.1",
+     "fetched_at": "2027-01-01T10:48:57+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c4",
+     "text": "all items +3.7% y/y",
+     "type": "SOURCED",
+     "value": 3.7,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "CPI Table 2, Nov 2026 (unadjusted 12-month % change): All items 3.7",
+     "fetched_at": "2027-01-01T10:48:57+00:00",
+     "status": "final"
+    }
+   ],
+   "chips": [
+    "Instant: +6.7%",
+    "Roasted: +1.1%",
+    "All prices: +3.7%"
+   ]
+  },
+  {
+   "slot_id": "2027-01-01T10:00",
+   "platform": "facebook",
+   "question": false,
+   "recompute": [],
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS"
+   },
+   "tag": "HOUSING",
+   "headline": "Cleaning products rose less than prices overall",
+   "big": "+2.4%",
+   "label": "Household cleaning products, 12 months to Nov 2026",
+   "meaning": "Prices overall rose 3.7% over the same year.",
+   "note": "National average index. Your store's prices can differ.",
+   "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+   "caption": "Cleaning products went up less than prices overall.\n\nStarting the year with a clean house? The Bureau of Labor Statistics has household cleaning products up 2.4% over the 12 months to November. Household paper products are also up 2.4%. Prices overall rose 3.7%. These are national averages, so the shelf where you shop can look different.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+   "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+   "originality_element": "cleaning and paper goods against all prices",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "household cleaning products +2.4% y/y",
+     "type": "SOURCED",
+     "value": 2.4,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "CPI Table 2, Nov 2026 (unadjusted 12-month % change): Household cleaning products 2.4",
+     "fetched_at": "2027-01-01T10:48:57+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "household paper products +2.4% y/y",
+     "type": "SOURCED",
+     "value": 2.4,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "CPI Table 2, Nov 2026 (unadjusted 12-month % change): Household paper products 2.4",
+     "fetched_at": "2027-01-01T10:48:57+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "all items +3.7% y/y",
+     "type": "SOURCED",
+     "value": 3.7,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "CPI Table 2, Nov 2026 (unadjusted 12-month % change): All items 3.7",
+     "fetched_at": "2027-01-01T10:48:57+00:00",
+     "status": "final"
+    }
+   ],
+   "chips": [
+    "Paper products: +2.4%",
+    "All prices: +3.7%"
+   ]
+  },
+  {
+   "slot_id": "2027-01-01T12:30",
+   "platform": "facebook",
+   "question": false,
+   "recompute": [
+    {
+     "fn": "pct_of",
+     "args": [
+      7800,
+      6.2
+     ],
+     "expect": 483.6
+    }
+   ],
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS",
+    "d1": "PASS"
+   },
+   "tag": "MONEY",
+   "headline": "The Social Security tax limit is higher this year",
+   "big": "$192,300",
+   "label": "Top pay subject to Social Security tax in 2027",
+   "meaning": "Below $184,500 of pay, the higher limit changes nothing for you.",
+   "note": "Employee share is 6.2% up to the limit. Medicare tax has no limit.",
+   "source": "Source: Social Security Administration, 2027 COLA fact sheet",
+   "caption": "More pay is subject to Social Security tax in 2027.\n\nThe limit is now $192,300, up from $184,500 last year, according to the Social Security Administration. Employees pay 6.2% up to that limit. So someone earning $192,300 or more can pay up to $483.60 more this year than under the old limit. If you earn less than $184,500, this change doesn't touch your Social Security tax.\n\nSource: Social Security Administration, 2027 COLA fact sheet.",
+   "first_comment": "Source: https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "originality_element": "who is affected by the higher limit and who is not",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "2027 taxable maximum $192,300",
+     "type": "SOURCED",
+     "value": 192300,
+     "unit": "USD",
+     "period": "2027",
+     "source_id": "ssa.press",
+     "evidence": "2027 COLA fact sheet: Maximum Taxable Earnings, Social Security (OASDI only): $184,500 (2026), $192,300 (2027)",
+     "fetched_at": "2027-01-01T10:48:57+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "2026 taxable maximum $184,500",
+     "type": "SOURCED",
+     "value": 184500,
+     "unit": "USD",
+     "period": "2026",
+     "source_id": "ssa.press",
+     "evidence": "2027 COLA fact sheet: $184,500 (2026)",
+     "fetched_at": "2027-01-01T10:48:57+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "employee OASDI rate 6.2%",
+     "type": "SOURCED",
+     "value": 6.2,
+     "unit": "%",
+     "period": "2027",
+     "source_id": "ssa.press",
+     "evidence": "2027 COLA fact sheet: 7.65% is 6.2% OASDI plus 1.45% Medicare HI",
+     "fetched_at": "2027-01-01T10:48:57+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c4",
+     "text": "Medicare has no limit",
+     "type": "SOURCED",
+     "value": null,
+     "unit": "",
+     "period": "2027",
+     "source_id": "ssa.press",
+     "evidence": "2027 COLA fact sheet: Medicare (HI only) No Limit",
+     "fetched_at": "2027-01-01T10:48:57+00:00",
+     "status": "final"
+    },
+    {
+     "id": "d1",
+     "text": "maximum added tax 483.60",
+     "type": "DERIVED",
+     "value": 483.6,
+     "unit": "USD",
+     "inputs": [
+      "c1",
+      "c2",
+      "c3"
+     ],
+     "formula": "wallet.pct_of v1"
+    }
+   ],
+   "bars": [
+    [
+     "2026 limit",
+     184500
+    ],
+    [
+     "2027 limit",
+     192300
+    ]
+   ],
+   "bar_fmt": "money_plain",
+   "chart_source": "ssa.press"
+  },
+  {
+   "slot_id": "2027-01-01T15:00",
+   "platform": "facebook",
+   "question": false,
+   "recompute": [
+    {
+     "fn": "pct_of",
+     "args": [
+      1500,
+      3.6
+     ],
+     "expect": 54
+    },
+    {
+     "fn": "pct_of",
+     "args": [
+      54,
+      1200
+     ],
+     "expect": 648
+    }
+   ],
+   "verifier": {
+    "c1": "PASS",
+    "h1": "PASS",
+    "d1": "PASS",
+    "d2": "PASS"
+   },
+   "tag": "EXPLAINER",
+   "headline": "What a 3.6% raise adds to a $1,500 benefit",
+   "big": "$54",
+   "label": "More per month on a hypothetical $1,500 benefit",
+   "meaning": "Over twelve months that comes to $648.",
+   "note": "Hypothetical benefit, before any deductions or rounding.",
+   "source": "Source: Social Security Administration, Oct. 14, 2026",
+   "caption": "Social Security's 3.6% raise starts this month.\n\nIt begins with benefits payable in January, the Social Security Administration says. Say a monthly benefit is $1,500. At 3.6%, that's about $54 more a month, or $648 over twelve months. Deductions and rounding can change what actually shows up, so go by your own notice.\n\nSource: Social Security Administration, Oct. 14, 2026.",
+   "first_comment": "Source: https://www.ssa.gov/news/en/press/releases/2026-10-14.html",
+   "originality_element": "household scenario with a stated hypothetical benefit",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "3.6% COLA",
+     "type": "SOURCED",
+     "value": 3.6,
+     "unit": "%",
+     "period": "2027",
+     "source_id": "ssa.press",
+     "evidence": "Oct. 14, 2026 release: 'Nearly 72 million Social Security beneficiaries will see a 3.6 percent cost-of-living adjustment' beginning in January 2027",
+     "fetched_at": "2027-01-01T10:48:57+00:00",
+     "status": "final"
+    },
+    {
+     "id": "h1",
+     "text": "$1,500 monthly benefit",
+     "type": "HYPOTHETICAL",
+     "value": 1500,
+     "unit": "USD",
+     "assumptions": "Hypothetical monthly benefit, before deductions"
+    },
+    {
+     "id": "d1",
+     "text": "1,500 x 3.6% = 54 a month",
+     "type": "DERIVED",
+     "value": 54.0,
+     "unit": "USD",
+     "inputs": [
+      "c1",
+      "h1"
+     ],
+     "formula": "wallet.pct_of v1"
+    },
+    {
+     "id": "d2",
+     "text": "54 x 12 = 648",
+     "type": "DERIVED",
+     "value": 648.0,
+     "unit": "USD",
+     "inputs": [
+      "d1"
+     ],
+     "formula": "wallet.pct_of v1"
+    }
+   ],
+   "chips": [
+    "Hypothetical benefit: $1,500",
+    "Over 12 months: $648"
+   ]
+  },
+  {
+   "slot_id": "2027-01-01T17:30",
+   "platform": "facebook",
+   "question": false,
+   "recompute": [],
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS"
+   },
+   "tag": "HOUSING",
+   "headline": "Some home sale profit can be free of federal tax",
+   "big": "$250,000",
+   "label": "Up to this much gain on a main home may be excluded (not filing jointly)",
+   "meaning": "Married couples filing jointly may be able to exclude up to $500,000.",
+   "note": "Federal tax. Generally: owned and lived in 2 of the last 5 years, and no exclusion on another sale in the past 2 years. Other conditions apply.",
+   "source": "Source: IRS Tax Tip 2023-81",
+   "caption": "Part of the profit from selling your home can be free of federal income tax.\n\nThe IRS says you may be able to exclude up to $250,000 of gain on your main home, or up to $500,000 if you're married filing jointly. In general you need to have owned it and lived in it for at least two of the past five years, and other conditions can apply. Selling at a loss? That loss isn't deductible.\n\nSource: IRS Tax Tip 2023-81.",
+   "first_comment": "Source: https://www.irs.gov/newsroom/tax-considerations-when-selling-a-home",
+   "originality_element": "who qualifies for the exclusion and what doesn't count",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "exclude up to $250,000 of gain",
+     "type": "SOURCED",
+     "value": 250000,
+     "unit": "USD",
+     "period": "current rule",
+     "source_id": "irs.newsroom",
+     "evidence": "IRS Tax Tip 2023-81: homeowners selling a main home may exclude 'up to $250,000' of capital gain",
+     "fetched_at": "2027-01-01T10:48:57+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "joint filers up to $500,000",
+     "type": "SOURCED",
+     "value": 500000,
+     "unit": "USD",
+     "period": "current rule",
+     "source_id": "irs.newsroom",
+     "evidence": "IRS Tax Tip 2023-81: married couples filing jointly may exclude 'up to $500,000'",
+     "fetched_at": "2027-01-01T10:48:57+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "owned and lived in at least 2 of past 5 years",
+     "type": "SOURCED",
+     "value": 2,
+     "unit": "years",
+     "period": "current rule",
+     "source_id": "irs.newsroom",
+     "evidence": "IRS Tax Tip 2023-81: over the five-year period ending on the sale date, owned the home and lived in it as main home for at least two years",
+     "fetched_at": "2027-01-01T10:48:57+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c4",
+     "text": "loss on main home not deductible",
+     "type": "SOURCED",
+     "value": null,
+     "unit": "",
+     "period": "current rule",
+     "source_id": "irs.newsroom",
+     "evidence": "IRS Tax Tip 2023-81: 'This loss is not deductible.'",
+     "fetched_at": "2027-01-01T10:48:57+00:00",
+     "status": "final"
+    }
+   ],
+   "chips": [
+    "Joint filers: up to $500,000",
+    "Owned and lived in: 2 of 5 years"
+   ]
+  },
+  {
+   "slot_id": "2027-01-01T20:00",
+   "platform": "facebook",
+   "question": false,
+   "recompute": [],
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS"
+   },
+   "tag": "MONEY",
+   "headline": "Tax prep fees barely moved in a year",
+   "big": "-0.3%",
+   "label": "Tax return prep and other accounting fees, 12 months to Nov 2026",
+   "meaning": "Prices overall rose 3.7% over the same year.",
+   "note": "National average index, includes other accounting fees, based on a smaller BLS sample. Your preparer's price can differ.",
+   "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+   "caption": "Tax prep fees barely moved over the past year.\n\nFiling season is coming, so this one's worth a look. The Bureau of Labor Statistics index for tax return preparation and other accounting fees is down 0.3% over the 12 months to November, while prices overall rose 3.7%. It did go up 1.7% from October to November. What one preparer charges can be very different.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+   "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+   "originality_element": "fees against all prices, with the latest monthly move",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "tax prep and accounting fees -0.3% y/y",
+     "type": "SOURCED",
+     "value": -0.3,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "CPI Table 2, Nov 2026 (unadjusted 12-month % change): Tax return preparation and other accounting fees -0.3",
+     "fetched_at": "2027-01-01T10:48:57+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "+1.7% Oct to Nov unadjusted",
+     "type": "SOURCED",
+     "value": 1.7,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "CPI Table 2: Tax return preparation and other accounting fees, unadjusted Oct-Nov 2026: 1.7",
+     "fetched_at": "2027-01-01T10:48:57+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "all items +3.7% y/y",
+     "type": "SOURCED",
+     "value": 3.7,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "CPI Table 2, Nov 2026 (unadjusted 12-month % change): All items 3.7",
+     "fetched_at": "2027-01-01T10:48:57+00:00",
+     "status": "final"
+    }
+   ],
+   "chips": [
+    "All prices: +3.7%",
+    "Oct to Nov: +1.7%"
+   ]
+  }
+ ]
+}

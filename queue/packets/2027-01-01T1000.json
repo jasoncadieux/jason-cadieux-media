@@ -1,0 +1,91 @@
+{
+ "slot_id": "2027-01-01T10:00",
+ "platform": "facebook",
+ "question": false,
+ "recompute": [],
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS"
+ },
+ "tag": "HOUSING",
+ "headline": "Cleaning products rose less than prices overall",
+ "big": "+2.4%",
+ "label": "Household cleaning products, 12 months to Nov 2026",
+ "meaning": "Prices overall rose 3.7% over the same year.",
+ "note": "National average index. Your store's prices can differ.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "Cleaning products went up less than prices overall.\n\nStarting the year with a clean house? The Bureau of Labor Statistics has household cleaning products up 2.4% over the 12 months to November. Household paper products are also up 2.4%. Prices overall rose 3.7%. These are national averages, so the shelf where you shop can look different.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+ "originality_element": "cleaning and paper goods against all prices",
+ "chips": [
+  "Paper products: +2.4%",
+  "All prices: +3.7%"
+ ],
+ "id": "2027-01-01T1000",
+ "image": "queue/packets/2027-01-01T1000.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "Cleaning products rose less than prices overall +2.4% Household cleaning products, 12 months to Nov 2026 Prices overall rose 3.7% over the same year.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "household cleaning products +2.4% y/y",
+   "type": "SOURCED",
+   "value": 2.4,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "CPI Table 2, Nov 2026 (unadjusted 12-month % change): Household cleaning products 2.4",
+   "fetched_at": "2027-01-01T10:48:57+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "household paper products +2.4% y/y",
+   "type": "SOURCED",
+   "value": 2.4,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "CPI Table 2, Nov 2026 (unadjusted 12-month % change): Household paper products 2.4",
+   "fetched_at": "2027-01-01T10:48:57+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "all items +3.7% y/y",
+   "type": "SOURCED",
+   "value": 3.7,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "CPI Table 2, Nov 2026 (unadjusted 12-month % change): All items 3.7",
+   "fetched_at": "2027-01-01T10:48:57+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "6921bd59416419a4e79ab28702aa55315606c39fd04640c4df01812841689ec7"
+}

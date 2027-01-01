@@ -1,0 +1,129 @@
+{
+ "slot_id": "2027-01-01T15:00",
+ "platform": "facebook",
+ "question": false,
+ "recompute": [
+  {
+   "fn": "pct_of",
+   "args": [
+    1500,
+    3.6
+   ],
+   "expect": 54
+  },
+  {
+   "fn": "pct_of",
+   "args": [
+    54,
+    1200
+   ],
+   "expect": 648
+  }
+ ],
+ "verifier": {
+  "c1": "PASS",
+  "h1": "PASS",
+  "d1": "PASS",
+  "d2": "PASS"
+ },
+ "tag": "EXPLAINER",
+ "headline": "What a 3.6% raise adds to a $1,500 benefit",
+ "big": "$54",
+ "label": "More per month on a hypothetical $1,500 benefit",
+ "meaning": "Over twelve months that comes to $648.",
+ "note": "Hypothetical benefit, before any deductions or rounding.",
+ "source": "Source: Social Security Administration, Oct. 14, 2026",
+ "caption": "Social Security's 3.6% raise starts this month.\n\nIt begins with benefits payable in January, the Social Security Administration says. Say a monthly benefit is $1,500. At 3.6%, that's about $54 more a month, or $648 over twelve months. Deductions and rounding can change what actually shows up, so go by your own notice.\n\nSource: Social Security Administration, Oct. 14, 2026.",
+ "first_comment": "Source: https://www.ssa.gov/news/en/press/releases/2026-10-14.html",
+ "originality_element": "household scenario with a stated hypothetical benefit",
+ "chips": [
+  "Hypothetical benefit: $1,500",
+  "Over 12 months: $648"
+ ],
+ "id": "2027-01-01T1500",
+ "image": "queue/packets/2027-01-01T1500.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "What a 3.6% raise adds to a $1,500 benefit $54 More per month on a hypothetical $1,500 benefit Over twelve months that comes to $648.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "3.6% COLA",
+   "type": "SOURCED",
+   "value": 3.6,
+   "unit": "%",
+   "period": "2027",
+   "source_id": "ssa.press",
+   "evidence": "Oct. 14, 2026 release: 'Nearly 72 million Social Security beneficiaries will see a 3.6 percent cost-of-living adjustment' beginning in January 2027",
+   "fetched_at": "2027-01-01T10:48:57+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "h1",
+   "text": "$1,500 monthly benefit",
+   "type": "HYPOTHETICAL",
+   "value": 1500,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [],
+   "formula": "",
+   "assumptions": "Hypothetical monthly benefit, before deductions"
+  },
+  {
+   "id": "d1",
+   "text": "1,500 x 3.6% = 54 a month",
+   "type": "DERIVED",
+   "value": 54.0,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "c1",
+    "h1"
+   ],
+   "formula": "wallet.pct_of v1",
+   "assumptions": ""
+  },
+  {
+   "id": "d2",
+   "text": "54 x 12 = 648",
+   "type": "DERIVED",
+   "value": 648.0,
+   "unit": "USD",
+   "period": "",
+   "source_id": "",
+   "evidence": "",
+   "fetched_at": "",
+   "status": "",
+   "inputs": [
+    "d1"
+   ],
+   "formula": "wallet.pct_of v1",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "22469252c66d90d29edcc15e92624425529137f06cc7a2ba3f3243a78c2a25a1"
+}
