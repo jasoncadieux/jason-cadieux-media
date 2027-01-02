@@ -1,0 +1,572 @@
+{
+ "posts": [
+  {
+   "slot_id": "2027-01-02T07:30",
+   "platform": "facebook",
+   "question": false,
+   "recompute": [],
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS"
+   },
+   "tag": "MONEY",
+   "headline": "Sports gear rose less than prices overall",
+   "big": "+2.7%",
+   "label": "Sports equipment, 12 months to Nov 2026",
+   "meaning": "Prices overall rose 3.7% over the same year.",
+   "note": "National average index. Bikes are tracked separately. Store prices differ.",
+   "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+   "caption": "Sports gear rose less than prices overall.\n\nIf working out is on your list this year, here's where equipment stands. The Bureau of Labor Statistics index for sports equipment is up 2.7% over the 12 months to November, while prices overall rose 3.7%. From October to November it actually slipped 0.8%. It's a national average, and the store near you can look different.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+   "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+   "originality_element": "sports equipment against all prices, with the latest monthly move",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "sports equipment +2.7% y/y",
+     "type": "SOURCED",
+     "value": 2.7,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "CPI Table 2, Nov 2026 (unadjusted 12-month % change): Sports equipment 2.7",
+     "fetched_at": "2027-01-02T10:48:10+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "sports equipment -0.8% Oct-Nov unadjusted",
+     "type": "SOURCED",
+     "value": -0.8,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "CPI Table 2: Sports equipment, unadjusted Oct-Nov 2026: -0.8",
+     "fetched_at": "2027-01-02T10:48:10+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "all items +3.7% y/y",
+     "type": "SOURCED",
+     "value": 3.7,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "CPI Table 2, Nov 2026 (unadjusted 12-month % change): All items 3.7",
+     "fetched_at": "2027-01-02T10:48:10+00:00",
+     "status": "final"
+    }
+   ],
+   "chips": [
+    "All prices: +3.7%",
+    "Oct to Nov: -0.8%"
+   ]
+  },
+  {
+   "slot_id": "2027-01-02T10:00",
+   "platform": "facebook",
+   "question": false,
+   "recompute": [],
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS",
+    "d1": "PASS"
+   },
+   "tag": "HOUSING",
+   "headline": "Floor coverings got cheaper. Window coverings didn't.",
+   "big": "-2.5%",
+   "label": "Floor coverings, 12 months to Nov 2026",
+   "meaning": "Window coverings went the other way, up 1.8%.",
+   "note": "National average indexes. Prices for your own project can differ.",
+   "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+   "caption": "Floor coverings cost a bit less than a year ago.\n\nThe Bureau of Labor Statistics index for floor coverings is down 2.5% over the 12 months to November, and nearly all of that drop came from October to November, when it fell 2.4%. Window coverings went the other way, up 1.8% over the year. Prices overall rose 3.7%. What you're quoted for your own place can be very different.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+   "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+   "originality_element": "floor coverings against window coverings and all prices",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "floor coverings -2.5% y/y",
+     "type": "SOURCED",
+     "value": -2.5,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "CPI Table 2, Nov 2026 (unadjusted 12-month % change): Floor coverings -2.5",
+     "fetched_at": "2027-01-02T10:48:10+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "floor coverings -2.4% Oct-Nov unadjusted",
+     "type": "SOURCED",
+     "value": -2.4,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "CPI Table 2: Floor coverings, unadjusted Oct-Nov 2026: -2.4",
+     "fetched_at": "2027-01-02T10:48:10+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "window coverings +1.8% y/y",
+     "type": "SOURCED",
+     "value": 1.8,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "CPI Table 2, Nov 2026 (unadjusted 12-month % change): Window coverings 1.8",
+     "fetched_at": "2027-01-02T10:48:10+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c4",
+     "text": "all items +3.7% y/y",
+     "type": "SOURCED",
+     "value": 3.7,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "CPI Table 2, Nov 2026 (unadjusted 12-month % change): All items 3.7",
+     "fetched_at": "2027-01-02T10:48:10+00:00",
+     "status": "final"
+    },
+    {
+     "id": "d1",
+     "text": "nearly all of the 12-month drop came Oct-Nov (about -0.1% before)",
+     "type": "DERIVED",
+     "value": -0.1,
+     "unit": "%",
+     "inputs": [
+      "c1",
+      "c2"
+     ],
+     "formula": "(1-0.025)/(1-0.024)-1"
+    }
+   ],
+   "chips": [
+    "Floors, Oct to Nov: -2.4%",
+    "All prices: +3.7%"
+   ]
+  },
+  {
+   "slot_id": "2027-01-02T12:30",
+   "platform": "facebook",
+   "question": false,
+   "recompute": [],
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS"
+   },
+   "tag": "MONEY",
+   "headline": "Nonprescription drugs cost a bit less than a year ago",
+   "big": "-0.4%",
+   "label": "Nonprescription drugs, 12 months to Nov 2026",
+   "meaning": "Prices overall rose 3.7% over the same year.",
+   "note": "National average index. One brand or store can differ a lot.",
+   "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+   "caption": "Over-the-counter medicine costs a bit less than a year ago.\n\nIt's cold season, so you may be standing in that aisle soon. The Bureau of Labor Statistics index for nonprescription drugs is down 0.4% over the 12 months to November, while prices overall rose 3.7%. It's a small drop, and the index did tick up 0.2% from October to November. One brand or pharmacy can be a different story.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+   "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+   "originality_element": "over-the-counter drugs against all prices, with the latest monthly move",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "nonprescription drugs -0.4% y/y",
+     "type": "SOURCED",
+     "value": -0.4,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "CPI Table 2, Nov 2026 (unadjusted 12-month % change): Nonprescription drugs -0.4",
+     "fetched_at": "2027-01-02T10:48:10+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "nonprescription drugs +0.2% Oct-Nov unadjusted",
+     "type": "SOURCED",
+     "value": 0.2,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "CPI Table 2: Nonprescription drugs, unadjusted Oct-Nov 2026: 0.2",
+     "fetched_at": "2027-01-02T10:48:10+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "all items +3.7% y/y",
+     "type": "SOURCED",
+     "value": 3.7,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.cpi.news_release",
+     "evidence": "CPI Table 2, Nov 2026 (unadjusted 12-month % change): All items 3.7",
+     "fetched_at": "2027-01-02T10:48:10+00:00",
+     "status": "final"
+    }
+   ],
+   "chips": [
+    "All prices: +3.7%",
+    "Oct to Nov: +0.2%"
+   ]
+  },
+  {
+   "slot_id": "2027-01-02T15:00",
+   "platform": "facebook",
+   "question": false,
+   "recompute": [
+    {
+     "fn": "pct_of",
+     "args": [
+      5000,
+      50
+     ],
+     "expect": 2500
+    }
+   ],
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS",
+    "h1": "PASS",
+    "d1": "PASS",
+    "d2": "PASS"
+   },
+   "tag": "EXPLAINER",
+   "headline": "How the Social Security earnings limit works",
+   "big": "$2,500",
+   "label": "Withheld in this example: $30,560 earned in 2027, under full retirement age",
+   "meaning": "Earn $25,560 or less and nothing is withheld under this test.",
+   "note": "Hypothetical example. A different limit applies in the year you reach full retirement age, and none from that month on. Assumes yearly benefits of at least $2,500.",
+   "source": "Source: Social Security Administration, 2027 COLA fact sheet",
+   "caption": "Collecting Social Security early and still working? There's a limit.\n\nIf you're under full retirement age for all of 2027, the limit is $25,560. Social Security withholds $1 in benefits for every $2 you earn above it. Say you earn $30,560 from work. That's $5,000 over, so $2,500 of your benefits would be withheld, assuming they add up to at least that. A different limit applies in the year you reach full retirement age, and from the month you get there, there's none.\n\nSource: Social Security Administration, 2027 COLA fact sheet.",
+   "first_comment": "Source: https://www.ssa.gov/news/en/cola/factsheets/2027.html",
+   "originality_element": "worked example of the withholding rule with stated hypothetical earnings",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "2027 limit under full retirement age $25,560",
+     "type": "SOURCED",
+     "value": 25560,
+     "unit": "USD",
+     "period": "2027",
+     "source_id": "ssa.press",
+     "evidence": "2027 COLA fact sheet, Retirement Earnings Test: Under full retirement age $25,560/yr ($2,130/mo) in 2027",
+     "fetched_at": "2027-01-02T10:48:10+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "$1 withheld for every $2 above the limit",
+     "type": "SOURCED",
+     "value": 2,
+     "unit": "USD",
+     "period": "2027",
+     "source_id": "ssa.press",
+     "evidence": "2027 COLA fact sheet, Retirement Earnings Test: 'One dollar in benefits will be withheld for every $2 in earnings above the limit.'",
+     "fetched_at": "2027-01-02T10:48:10+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "different limit in the year full retirement age is reached",
+     "type": "SOURCED",
+     "value": 67920,
+     "unit": "USD",
+     "period": "2027",
+     "source_id": "ssa.press",
+     "evidence": "2027 COLA fact sheet, Retirement Earnings Test: Year individual reaches full retirement age $67,920/yr in 2027; applies only to earnings for months prior to attaining full retirement age",
+     "fetched_at": "2027-01-02T10:48:10+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c4",
+     "text": "no limit from the month full retirement age is attained",
+     "type": "SOURCED",
+     "value": null,
+     "unit": "",
+     "period": "2027",
+     "source_id": "ssa.press",
+     "evidence": "2027 COLA fact sheet, Retirement Earnings Test: Beginning the month full retirement age is attained: None",
+     "fetched_at": "2027-01-02T10:48:10+00:00",
+     "status": "final"
+    },
+    {
+     "id": "h1",
+     "text": "$30,560 of earnings in 2027",
+     "type": "HYPOTHETICAL",
+     "value": 30560,
+     "unit": "USD",
+     "assumptions": "Hypothetical earnings from work; under full retirement age for all of 2027; yearly benefits of at least $2,500"
+    },
+    {
+     "id": "d1",
+     "text": "30,560 - 25,560 = 5,000 over",
+     "type": "DERIVED",
+     "value": 5000.0,
+     "unit": "USD",
+     "inputs": [
+      "h1",
+      "c1"
+     ],
+     "formula": "subtraction v1"
+    },
+    {
+     "id": "d2",
+     "text": "half of 5,000 = 2,500 withheld",
+     "type": "DERIVED",
+     "value": 2500.0,
+     "unit": "USD",
+     "inputs": [
+      "d1",
+      "c2"
+     ],
+     "formula": "wallet.pct_of v1"
+    }
+   ],
+   "chips": [
+    "2027 limit: $25,560",
+    "Over the limit: $5,000"
+   ]
+  },
+  {
+   "slot_id": "2027-01-02T17:30",
+   "platform": "facebook",
+   "question": false,
+   "recompute": [],
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS",
+    "c5": "PASS"
+   },
+   "tag": "HOUSING",
+   "headline": "Some home costs aren't deductible on your federal return",
+   "big": "HOA fees",
+   "label": "Not deductible on your federal income tax, the IRS says",
+   "meaning": "Property taxes and mortgage interest can count, within limits, if you itemize.",
+   "note": "Federal income tax rules for homeowners.",
+   "source": "Source: IRS Tax Tip 2026-42",
+   "caption": "Your HOA fee isn't a federal tax deduction.\n\nSame goes for fire or comprehensive home insurance, home repairs, and the part of your payment that pays down the loan. The IRS lists all of those as not deductible. Property taxes and mortgage interest can be deducted, within limits, but only if you itemize instead of taking the standard deduction. Good to know before you start piling up receipts.\n\nSource: IRS Tax Tip 2026-42.",
+   "first_comment": "Source: https://www.irs.gov/newsroom/homeowners-should-review-any-tax-benefits-for-homeownership",
+   "originality_element": "which home costs do and don't count, in one place",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "HOA and condo fees not deductible",
+     "type": "SOURCED",
+     "value": null,
+     "unit": "",
+     "period": "current rule",
+     "source_id": "irs.newsroom",
+     "evidence": "IRS Tax Tip 2026-42 (May 21, 2026): not deductible: 'Homeowners' association fees, condominium association fees or common charges'",
+     "fetched_at": "2027-01-02T10:48:10+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c2",
+     "text": "fire and comprehensive insurance not deductible",
+     "type": "SOURCED",
+     "value": null,
+     "unit": "",
+     "period": "current rule",
+     "source_id": "irs.newsroom",
+     "evidence": "IRS Tax Tip 2026-42 (May 21, 2026): not deductible: 'Insurance including fire and comprehensive coverage and title insurance'",
+     "fetched_at": "2027-01-02T10:48:10+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c3",
+     "text": "home repairs not deductible",
+     "type": "SOURCED",
+     "value": null,
+     "unit": "",
+     "period": "current rule",
+     "source_id": "irs.newsroom",
+     "evidence": "IRS Tax Tip 2026-42 (May 21, 2026): not deductible: 'Home repairs'",
+     "fetched_at": "2027-01-02T10:48:10+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c4",
+     "text": "principal payments not deductible",
+     "type": "SOURCED",
+     "value": null,
+     "unit": "",
+     "period": "current rule",
+     "source_id": "irs.newsroom",
+     "evidence": "IRS Tax Tip 2026-42 (May 21, 2026): not deductible: 'The amount applied to reduce the principal of the mortgage'",
+     "fetched_at": "2027-01-02T10:48:10+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c5",
+     "text": "property taxes and mortgage interest deductible within limits if itemizing",
+     "type": "SOURCED",
+     "value": null,
+     "unit": "",
+     "period": "current rule",
+     "source_id": "irs.newsroom",
+     "evidence": "IRS Tax Tip 2026-42 (May 21, 2026): deductible, requires itemizing: 'State and local real estate taxes, subject to a ... limit'; 'Home mortgage interest, within the allowed limits'",
+     "fetched_at": "2027-01-02T10:48:10+00:00",
+     "status": "final"
+    }
+   ],
+   "chips": [
+    "Home repairs: no",
+    "Loan principal: no",
+    "Fire insurance: no"
+   ]
+  },
+  {
+   "slot_id": "2027-01-02T20:00",
+   "platform": "facebook",
+   "question": false,
+   "recompute": [],
+   "verifier": {
+    "c1": "PASS",
+    "c2": "PASS",
+    "c3": "PASS",
+    "c4": "PASS",
+    "c5": "PASS",
+    "c6": "PASS",
+    "c7": "PASS",
+    "c8": "PASS",
+    "c9": "PASS"
+   },
+   "tag": "MONEY",
+   "headline": "Job growth stalled in November",
+   "big": "-6,000",
+   "label": "Change in U.S. payroll jobs, Nov 2026",
+   "meaning": "The unemployment rate changed little, at 4.0%.",
+   "note": "Seasonally adjusted. Recent months can still be revised.",
+   "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 Employment Situation",
+   "caption": "Job growth stalled in November.\n\nU.S. payrolls were essentially unchanged, down 6,000, according to the Bureau of Labor Statistics. Every major industry showed little or no change. Health care added 17,000 jobs and manufacturing 13,000, while transportation and warehousing was down 13,000 and retail down 6,000. September and October were revised down by 78,000 combined. The December report is due Friday, January 8.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 Employment Situation.",
+   "first_comment": "Source: https://www.bls.gov/news.release/empsit.nr0.htm",
+   "originality_element": "where jobs moved, the revisions and the next release date",
+   "claims": [
+    {
+     "id": "c1",
+     "text": "payrolls essentially unchanged, -6,000",
+     "type": "SOURCED",
+     "value": -6000,
+     "unit": "jobs",
+     "period": "Nov 2026",
+     "source_id": "bls.empsit.news_release",
+     "evidence": "Employment Situation, Nov 2026 (released Dec 4, 2026): 'Total nonfarm payroll employment was essentially unchanged in November (-6,000)'",
+     "fetched_at": "2027-01-02T10:48:10+00:00",
+     "status": "preliminary"
+    },
+    {
+     "id": "c2",
+     "text": "unemployment rate 4.0%, changed little",
+     "type": "SOURCED",
+     "value": 4.0,
+     "unit": "%",
+     "period": "Nov 2026",
+     "source_id": "bls.empsit.news_release",
+     "evidence": "Employment Situation, Nov 2026 (released Dec 4, 2026): 'the unemployment rate changed little at 4.0 percent'",
+     "fetched_at": "2027-01-02T10:48:10+00:00",
+     "status": "preliminary"
+    },
+    {
+     "id": "c3",
+     "text": "health care +17,000",
+     "type": "SOURCED",
+     "value": 17000,
+     "unit": "jobs",
+     "period": "Nov 2026",
+     "source_id": "bls.empsit.news_release",
+     "evidence": "Employment Situation, Nov 2026 (released Dec 4, 2026): 'Health care employment continued to trend up in November (+17,000)'",
+     "fetched_at": "2027-01-02T10:48:10+00:00",
+     "status": "preliminary"
+    },
+    {
+     "id": "c4",
+     "text": "manufacturing +13,000",
+     "type": "SOURCED",
+     "value": 13000,
+     "unit": "jobs",
+     "period": "Nov 2026",
+     "source_id": "bls.empsit.news_release",
+     "evidence": "Employment Situation, Nov 2026 (released Dec 4, 2026): 'Employment in manufacturing continued to trend up in November (+13,000)'",
+     "fetched_at": "2027-01-02T10:48:10+00:00",
+     "status": "preliminary"
+    },
+    {
+     "id": "c5",
+     "text": "transportation and warehousing -13,000, little changed",
+     "type": "SOURCED",
+     "value": -13000,
+     "unit": "jobs",
+     "period": "Nov 2026",
+     "source_id": "bls.empsit.news_release",
+     "evidence": "Employment Situation, Nov 2026 (released Dec 4, 2026): 'Transportation and warehousing employment was little changed in November (-13,000).'",
+     "fetched_at": "2027-01-02T10:48:10+00:00",
+     "status": "preliminary"
+    },
+    {
+     "id": "c6",
+     "text": "retail trade -6,000, changed little",
+     "type": "SOURCED",
+     "value": -6000,
+     "unit": "jobs",
+     "period": "Nov 2026",
+     "source_id": "bls.empsit.news_release",
+     "evidence": "Employment Situation, Nov 2026 (released Dec 4, 2026): 'employment in retail trade changed little (-6,000)'",
+     "fetched_at": "2027-01-02T10:48:10+00:00",
+     "status": "preliminary"
+    },
+    {
+     "id": "c7",
+     "text": "Sep and Oct revised down 78,000 combined",
+     "type": "SOURCED",
+     "value": -78000,
+     "unit": "jobs",
+     "period": "Sep-Oct 2026",
+     "source_id": "bls.empsit.news_release",
+     "evidence": "Employment Situation, Nov 2026 (released Dec 4, 2026): 'employment in September and October combined is 78,000 lower than previously reported'",
+     "fetched_at": "2027-01-02T10:48:10+00:00",
+     "status": "revised"
+    },
+    {
+     "id": "c8",
+     "text": "December report due Jan. 8, 2027",
+     "type": "SOURCED",
+     "value": null,
+     "unit": "",
+     "period": "Dec 2026",
+     "source_id": "bls.empsit.news_release",
+     "evidence": "Employment Situation, Nov 2026 (released Dec 4, 2026): 'The Employment Situation for December 2026 is scheduled to be published on Friday, January 8, 2027'",
+     "fetched_at": "2027-01-02T10:48:10+00:00",
+     "status": "final"
+    },
+    {
+     "id": "c9",
+     "text": "all major industries showed little or no change",
+     "type": "SOURCED",
+     "value": null,
+     "unit": "",
+     "period": "Nov 2026",
+     "source_id": "bls.empsit.news_release",
+     "evidence": "Employment Situation, Nov 2026 (released Dec 4, 2026): 'Employment in all major industries showed little or no change over the month.'",
+     "fetched_at": "2027-01-02T10:48:10+00:00",
+     "status": "preliminary"
+    }
+   ],
+   "chips": [
+    "Health care: +17,000",
+    "Manufacturing: +13,000",
+    "Transport and warehousing: -13,000",
+    "Retail: -6,000"
+   ]
+  }
+ ]
+}

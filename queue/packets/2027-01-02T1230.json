@@ -1,0 +1,91 @@
+{
+ "slot_id": "2027-01-02T12:30",
+ "platform": "facebook",
+ "question": false,
+ "recompute": [],
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS"
+ },
+ "tag": "MONEY",
+ "headline": "Nonprescription drugs cost a bit less than a year ago",
+ "big": "-0.4%",
+ "label": "Nonprescription drugs, 12 months to Nov 2026",
+ "meaning": "Prices overall rose 3.7% over the same year.",
+ "note": "National average index. One brand or store can differ a lot.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "Over-the-counter medicine costs a bit less than a year ago.\n\nIt's cold season, so you may be standing in that aisle soon. The Bureau of Labor Statistics index for nonprescription drugs is down 0.4% over the 12 months to November, while prices overall rose 3.7%. It's a small drop, and the index did tick up 0.2% from October to November. One brand or pharmacy can be a different story.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+ "originality_element": "over-the-counter drugs against all prices, with the latest monthly move",
+ "chips": [
+  "All prices: +3.7%",
+  "Oct to Nov: +0.2%"
+ ],
+ "id": "2027-01-02T1230",
+ "image": "queue/packets/2027-01-02T1230.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "Nonprescription drugs cost a bit less than a year ago -0.4% Nonprescription drugs, 12 months to Nov 2026 Prices overall rose 3.7% over the same year.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "nonprescription drugs -0.4% y/y",
+   "type": "SOURCED",
+   "value": -0.4,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "CPI Table 2, Nov 2026 (unadjusted 12-month % change): Nonprescription drugs -0.4",
+   "fetched_at": "2027-01-02T10:48:10+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "nonprescription drugs +0.2% Oct-Nov unadjusted",
+   "type": "SOURCED",
+   "value": 0.2,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "CPI Table 2: Nonprescription drugs, unadjusted Oct-Nov 2026: 0.2",
+   "fetched_at": "2027-01-02T10:48:10+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "all items +3.7% y/y",
+   "type": "SOURCED",
+   "value": 3.7,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "CPI Table 2, Nov 2026 (unadjusted 12-month % change): All items 3.7",
+   "fetched_at": "2027-01-02T10:48:10+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "fac1735d71c411aa2f3d5fd64cf927704ca1ef29fc80c7ce76516d3e8d6d5369"
+}

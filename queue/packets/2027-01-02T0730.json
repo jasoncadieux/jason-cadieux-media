@@ -1,0 +1,91 @@
+{
+ "slot_id": "2027-01-02T07:30",
+ "platform": "facebook",
+ "question": false,
+ "recompute": [],
+ "verifier": {
+  "c1": "PASS",
+  "c2": "PASS",
+  "c3": "PASS"
+ },
+ "tag": "MONEY",
+ "headline": "Sports gear rose less than prices overall",
+ "big": "+2.7%",
+ "label": "Sports equipment, 12 months to Nov 2026",
+ "meaning": "Prices overall rose 3.7% over the same year.",
+ "note": "National average index. Bikes are tracked separately. Store prices differ.",
+ "source": "Source: U.S. Bureau of Labor Statistics, Nov 2026 CPI",
+ "caption": "Sports gear rose less than prices overall.\n\nIf working out is on your list this year, here's where equipment stands. The Bureau of Labor Statistics index for sports equipment is up 2.7% over the 12 months to November, while prices overall rose 3.7%. From October to November it actually slipped 0.8%. It's a national average, and the store near you can look different.\n\nSource: U.S. Bureau of Labor Statistics, Nov 2026 CPI.",
+ "first_comment": "Source: https://www.bls.gov/news.release/cpi.t02.htm",
+ "originality_element": "sports equipment against all prices, with the latest monthly move",
+ "chips": [
+  "All prices: +3.7%",
+  "Oct to Nov: -0.8%"
+ ],
+ "id": "2027-01-02T0730",
+ "image": "queue/packets/2027-01-02T0730.png",
+ "rendered_from_claims": true,
+ "just_in": false,
+ "source_age_h": 99,
+ "card_text": "Sports gear rose less than prices overall +2.7% Sports equipment, 12 months to Nov 2026 Prices overall rose 3.7% over the same year.",
+ "claims": [
+  {
+   "id": "c1",
+   "text": "sports equipment +2.7% y/y",
+   "type": "SOURCED",
+   "value": 2.7,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "CPI Table 2, Nov 2026 (unadjusted 12-month % change): Sports equipment 2.7",
+   "fetched_at": "2027-01-02T10:48:10+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c2",
+   "text": "sports equipment -0.8% Oct-Nov unadjusted",
+   "type": "SOURCED",
+   "value": -0.8,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "CPI Table 2: Sports equipment, unadjusted Oct-Nov 2026: -0.8",
+   "fetched_at": "2027-01-02T10:48:10+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  },
+  {
+   "id": "c3",
+   "text": "all items +3.7% y/y",
+   "type": "SOURCED",
+   "value": 3.7,
+   "unit": "%",
+   "period": "Nov 2026",
+   "source_id": "bls.cpi.news_release",
+   "evidence": "CPI Table 2, Nov 2026 (unadjusted 12-month % change): All items 3.7",
+   "fetched_at": "2027-01-02T10:48:10+00:00",
+   "status": "final",
+   "inputs": [],
+   "formula": "",
+   "assumptions": ""
+  }
+ ],
+ "gates": {
+  "G1": "PASS",
+  "G2": "PASS",
+  "G3": "PASS",
+  "G4": "PASS",
+  "G5": "PASS",
+  "G6": "PASS",
+  "G7": "PASS",
+  "G8": "PASS",
+  "publish": true
+ },
+ "status": "VALIDATED",
+ "content_hash": "8a3813c3f6e9e9dfcab95c2c79d0de7d485d8cad0133d1c7eb6534213ae5aa15"
+}
