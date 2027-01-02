@@ -851,7 +851,15 @@
    "content_hash": "0eb5eb6ad9dbcffe6eda45b5298735ca8bfe66003de7267ee4a1c7a3a66ae7fc",
    "epoch": 2,
    "status": "SCHEDULED"
+  },
+  {
+   "attempt_id": "5e68127b9427470da7518daaf40281c3",
+   "op": "publish_news",
+   "slot": "2027-01-02T12:30",
+   "content_hash": "fac1735d71c411aa2f3d5fd64cf927704ca1ef29fc80c7ce76516d3e8d6d5369",
+   "epoch": 2,
+   "status": "SCHEDULED"
   }
  ],
- "version": 318
+ "version": 321
 }
